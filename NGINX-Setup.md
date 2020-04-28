@@ -37,41 +37,41 @@ Below you can find both sample config files for NGINX. You can use this same con
 ```/etc/nginx/nginx.conf```
 
 
-  user www-data;
-  worker_processes auto;
-  pid /run/nginx.pid;
-  include /etc/nginx/modules-enabled/*.conf;
+    user www-data;
+    worker_processes auto;
+    pid /run/nginx.pid;
+    include /etc/nginx/modules-enabled/*.conf;
 
-  events {
-      worker_connections 768;
-  }
+    events {
+        worker_connections 768;
+    }
 
 
-  http {
+    http {
 
-      include /etc/nginx/mime.types;
-      include /etc/nginx/conf.d/*.conf;
-      include /etc/nginx/sites-enabled/*;
+        include /etc/nginx/mime.types;
+        include /etc/nginx/conf.d/*.conf;
+        include /etc/nginx/sites-enabled/*;
 
-      access_log /var/log/nginx/access.log;
-      default_type application/octet-stream;
-      error_log /var/log/nginx/error.log;
-      keepalive_timeout 65;
+        access_log /var/log/nginx/access.log;
+        default_type application/octet-stream;
+        error_log /var/log/nginx/error.log;
+        keepalive_timeout 65;
 
-      tcp_nopush on;
-      tcp_nodelay on;
-      types_hash_max_size 2048;
+        tcp_nopush on;
+        tcp_nodelay on;
+        types_hash_max_size 2048;
 
-      sendfile on;
-      server_names_hash_bucket_size 64;
-      server_name_in_redirect off;
-      server_tokens off;
+        sendfile on;
+        server_names_hash_bucket_size 64;
+        server_name_in_redirect off;
+        server_tokens off;
 
-      ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
-      ssl_prefer_server_ciphers on;
+        ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
+        ssl_prefer_server_ciphers on;
 
-      # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
-  }
+        # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
+    }
 
 
 
