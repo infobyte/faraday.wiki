@@ -34,7 +34,8 @@ For further information about certificates, follow this [link](https://www.digit
 
 Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
 
-```/etc/nginx/nginx.conf```
+
+    # /etc/nginx/nginx.conf
 
 
     user www-data;
@@ -75,7 +76,8 @@ Below you can find both sample config files for NGINX. You can use this same con
 
 
 
-```/etc/nginx/sites-available/faraday```
+
+    # /etc/nginx/sites-available/faraday
 
     server {
         listen 443 ssl; # managed by Certbot
@@ -112,7 +114,8 @@ Below you can find both sample config files for NGINX. You can use this same con
         listen [::]:80 ;
         return 404;
     }
-```
+
+
 
 ### Troubleshooting
 
