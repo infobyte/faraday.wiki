@@ -32,7 +32,7 @@ For further information about certificates, follow this [link](https://www.digit
 
 #### Sample Configuration Files
 
-Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.          
+Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
 
 ```/etc/nginx/nginx.conf```
 
@@ -73,58 +73,47 @@ Below you can find both sample config files for NGINX. You can use this same con
       # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
   }
 
-        # config to enable HSTS(HTTP Strict Transport Security) https://developer.mozilla.org/en-US/docs/Security/HTTP_Strict_Transport_Security
-        # to avoid ssl stripping https://en.wikipedia.org/wiki/SSL_stripping#SSL_stripping
-        add_header Strict-Transport-Security "max-age=31536000; includeSubdomains;";
+
+
+```/etc/nginx/sites-available/faraday```
+
+    server {
+        listen 443 ssl; # managed by Certbot
+        listen [::]:443 ssl ipv6only=on; # managed by Certbot
+        server_name {__your_server_name__};
+        client_max_body_size 50M;
+        ssl_session_cache shared:SSL:50m;
+        ssl_certificate           /etc/ssl/certs/nginx.crt;
+        ssl_certificate_key       /etc/ssl/private/nginx.key;
 
         location / {
-                proxy_pass http://localhost:5985/;
-                proxy_redirect http:// $scheme://;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Forwarded-Ssl on;
-          }
+            proxy_pass http://localhost:5985/;
+            proxy_redirect http:// $scheme://;
+            proxy_set_header Host $host;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Ssl on;
         }
+
+        location /websockets {
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_pass http://localhost:9000/websockets;
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";
+        }
+    }
+    server {
+
+        server_name {__your_server_name__};
+        if ($host = {__your_server_name__}) {
+            return 301 https://$host$request_uri;
+        }
+        listen 80 ;
+        listen [::]:80 ;
+        return 404;
+    }
 ```
 
-`/etc/nginx/sites-available/faraday`
-```
-        server {
-            listen 443 ssl; # managed by Certbot
-            listen [::]:443 ssl ipv6only=on; # managed by Certbot
-            server_name {__your_server_name__};
-            client_max_body_size 50M;
-            ssl_session_cache shared:SSL:50m;
-            ssl_certificate           /etc/ssl/certs/nginx.crt;
-            ssl_certificate_key       /etc/ssl/private/nginx.key;
-
-            location / {
-                proxy_pass http://localhost:5985/;
-                proxy_redirect http:// $scheme://;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Forwarded-Ssl on;
-            }
-
-            location /websockets {
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_pass http://localhost:9000/websockets;
-                proxy_http_version 1.1;
-                proxy_set_header Upgrade $http_upgrade;
-                proxy_set_header Connection "upgrade";
-            }
-        }
-        server {
-    
-            server_name {__your_server_name__};
-            if ($host = {__your_server_name__}) {
-                return 301 https://$host$request_uri;
-            }
-            listen 80 ;
-            listen [::]:80 ;
-            return 404;
-        }
-```
 ### Troubleshooting
 
 To ensure that the issue is not with your certificates, test from the command line using
