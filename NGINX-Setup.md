@@ -34,9 +34,8 @@ For further information about certificates, follow this [link](https://www.digit
 
 Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
 
-
+```nginx
     # /etc/nginx/nginx.conf
-
 
     user www-data;
     worker_processes auto;
@@ -73,10 +72,9 @@ Below you can find both sample config files for NGINX. You can use this same con
 
         # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
     }
+```
 
-
-
-
+```nginx
     # /etc/nginx/sites-available/faraday
 
     server {
@@ -114,7 +112,7 @@ Below you can find both sample config files for NGINX. You can use this same con
         listen [::]:80 ;
         return 404;
     }
-
+```
 
 
 ### Troubleshooting
