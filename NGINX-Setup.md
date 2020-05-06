@@ -37,81 +37,81 @@ Below you can find both sample config files for NGINX. You can use this same con
 ```nginx
     # /etc/nginx/nginx.conf
 
-    user www-data;
-    worker_processes auto;
-    pid /run/nginx.pid;
-    include /etc/nginx/modules-enabled/*.conf;
+user www-data;
+worker_processes auto;
+pid /run/nginx.pid;
+include /etc/nginx/modules-enabled/*.conf;
 
-    events {
-        worker_connections 768;
-    }
+events {
+    worker_connections 768;
+}
 
 
-    http {
+http {
 
-        include /etc/nginx/mime.types;
-        include /etc/nginx/conf.d/*.conf;
-        include /etc/nginx/sites-enabled/*;
+    include /etc/nginx/mime.types;
+    include /etc/nginx/conf.d/*.conf;
+    include /etc/nginx/sites-enabled/*;
 
-        access_log /var/log/nginx/access.log;
-        default_type application/octet-stream;
-        error_log /var/log/nginx/error.log;
-        keepalive_timeout 65;
+    access_log /var/log/nginx/access.log;
+    default_type application/octet-stream;
+    error_log /var/log/nginx/error.log;
+    keepalive_timeout 65;
 
-        tcp_nopush on;
-        tcp_nodelay on;
-        types_hash_max_size 2048;
+    tcp_nopush on;
+    tcp_nodelay on;
+    types_hash_max_size 2048;
 
-        sendfile on;
-        server_names_hash_bucket_size 64;
-        server_name_in_redirect off;
-        server_tokens off;
+    sendfile on;
+    server_names_hash_bucket_size 64;
+    server_name_in_redirect off;
+    server_tokens off;
 
-        ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
-        ssl_prefer_server_ciphers on;
+    ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
+    ssl_prefer_server_ciphers on;
 
-        # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
-    }
+    # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
+}
 ```
 
 ```nginx
     # /etc/nginx/sites-available/faraday
 
-    server {
-        listen 443 ssl; # managed by Certbot
-        listen [::]:443 ssl ipv6only=on; # managed by Certbot
-        server_name {__your_server_name__};
-        client_max_body_size 50M;
-        ssl_session_cache shared:SSL:50m;
-        ssl_certificate           /etc/ssl/certs/nginx.crt;
-        ssl_certificate_key       /etc/ssl/private/nginx.key;
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl ipv6only=on;
+    server_name {__your_server_name__};
+    client_max_body_size 50M;
+    ssl_session_cache shared:SSL:50m;
+    ssl_certificate           /etc/ssl/certs/nginx.crt;
+    ssl_certificate_key       /etc/ssl/private/nginx.key;
 
-        location / {
-            proxy_pass http://localhost:5985/;
-            proxy_redirect http:// $scheme://;
-            proxy_set_header Host $host;
-            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header X-Forwarded-Ssl on;
-        }
-
-        location /websockets {
-            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_pass http://localhost:9000/websockets;
-            proxy_http_version 1.1;
-            proxy_set_header Upgrade $http_upgrade;
-            proxy_set_header Connection "upgrade";
-        }
+    location / {
+        proxy_pass http://localhost:5985/;
+        proxy_redirect http:// $scheme://;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Ssl on;
     }
-    server {
 
-        server_name {__your_server_name__};
-        if ($host = {__your_server_name__}) {
-            return 301 https://$host$request_uri;
-        }
-        listen 80 ;
-        listen [::]:80 ;
-        return 404;
+    location /websockets {
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass http://localhost:9000/websockets;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
     }
+}
+server {
+
+    server_name {__your_server_name__};
+    if ($host = {__your_server_name__}) {
+        return 301 https://$host$request_uri;
+    }
+    listen 80 ;
+    listen [::]:80 ;
+    return 404;
+}
 ```
 
 
