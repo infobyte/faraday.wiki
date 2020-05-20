@@ -32,101 +32,89 @@ For further information about certificates, follow this [link](https://www.digit
 
 #### Sample Configuration Files
 
-Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.          
+Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
 
-`/etc/nginx/nginx.conf`
+```nginx
+    # /etc/nginx/nginx.conf
 
-```
-        #don't send the nginx version number in error pages and Server header
-        server_tokens off;
+user www-data;
+worker_processes auto;
+pid /run/nginx.pid;
+include /etc/nginx/modules-enabled/*.conf;
 
-        add_header X-Content-Type-Options nosniff;
-        add_header X-XSS-Protection "1; mode=block";
-        add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'                                 
-        https://ssl.google-analytics.com https://assets.zendesk.com https://connect.facebook.net; img-src 'self'         
-        https://ssl.google-analytics.com https://s-static.ak.facebook.com https://assets.zendesk.com; style-src 
-        'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.zendesk.com; font-src 'self' 
-        https://themes.googleusercontent.com; frame-src https://assets.zendesk.com https://www.facebook.com 
-        https://s-static.ak.facebook.com https://tautt.zendesk.com; object-src 'none'";
+events {
+    worker_connections 768;
+}
 
-        server {
-        listen 443 ssl;
-        server_name _; #Change with the proper domain
 
-        client_max_body_size 50M;
-        ssl on;
-        ssl_certificate /etc/ssl/faraday.crt;
-        ssl_certificate_key /etc/ssl/faraday.key;
-        # enable session resumption to improve https performance
+http {
 
-        # http://vincent.bernat.im/en/blog/2011-ssl-session-reuse-rfc5077.html
-        ssl_session_cache shared:SSL:50m;
-        ssl_session_timeout 5m;
+    include /etc/nginx/mime.types;
+    include /etc/nginx/conf.d/*.conf;
+    include /etc/nginx/sites-enabled/*;
 
-        # enables server-side protection from BEAST attacks
-        # http://blog.ivanristic.com/2013/09/is-beast-still-a-threat.html
-        ssl_prefer_server_ciphers on;
+    access_log /var/log/nginx/access.log;
+    default_type application/octet-stream;
+    error_log /var/log/nginx/error.log;
+    keepalive_timeout 65;
 
-        # disable SSLv3(enabled by default since nginx 0.8.19) since it's less secure then TLS http://en.wikipedia.org/wiki/Secure_Sockets_Layer#SSL_3.0
-        ssl_protocols TLSv1.2;
+    tcp_nopush on;
+    tcp_nodelay on;
+    types_hash_max_size 2048;
 
-        # ciphers chosen for forward secrecy and compatibility
-        # http://blog.ivanristic.com/2013/08/configuring-apache-nginx-and-openssl-for-forward-secrecy.html
-        #ssl_ciphers 'AES128+EECDH:AES128+EDH';
-        ssl_ciphers "ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES256-SHA:ECDHE-RSA-AES128-SHA:DHE-RSA-AES256-SHA256:DHE-RSA-AES128-SHA256:DHE-RSA-AES256-SHA:DHE-RSA-AES128-SHA:ECDHE-RSA-DES-CBC3-SHA:EDH-RSA-DES-CBC3-SHA:AES256-GCM-SHA384:AES128-GCM-SHA256:AES256-SHA256:AES128-SHA256:AES256-SHA:AES128-SHA:DES-CBC3-SHA:HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4";
+    sendfile on;
+    server_names_hash_bucket_size 64;
+    server_name_in_redirect off;
+    server_tokens off;
 
-        # config to enable HSTS(HTTP Strict Transport Security) https://developer.mozilla.org/en-US/docs/Security/HTTP_Strict_Transport_Security
-        # to avoid ssl stripping https://en.wikipedia.org/wiki/SSL_stripping#SSL_stripping
-        add_header Strict-Transport-Security "max-age=31536000; includeSubdomains;";
+    ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
+    ssl_prefer_server_ciphers on;
 
-        location / {
-                proxy_pass http://localhost:5985/;
-                proxy_redirect http:// $scheme://;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Forwarded-Ssl on;
-          }
-        }
+    # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
+}
 ```
 
-`/etc/nginx/sites-available/faraday`
-```
-        server {
-            listen 443 ssl; # managed by Certbot
-            listen [::]:443 ssl ipv6only=on; # managed by Certbot
-            server_name {__your_server_name__};
-            client_max_body_size 50M;
-            ssl_session_cache shared:SSL:50m;
-            ssl_certificate           /etc/ssl/certs/nginx.crt;
-            ssl_certificate_key       /etc/ssl/private/nginx.key;
+```nginx
+    # /etc/nginx/sites-available/faraday
 
-            location / {
-                proxy_pass http://localhost:5985/;
-                proxy_redirect http:// $scheme://;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Forwarded-Ssl on;
-            }
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl ipv6only=on;
+    server_name {__your_server_name__};
+    client_max_body_size 50M;
+    ssl_session_cache shared:SSL:50m;
+    ssl_certificate           /etc/ssl/certs/nginx.crt;
+    ssl_certificate_key       /etc/ssl/private/nginx.key;
 
-            location /websockets {
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_pass http://localhost:9000/websockets;
-                proxy_http_version 1.1;
-                proxy_set_header Upgrade $http_upgrade;
-                proxy_set_header Connection "upgrade";
-            }
-        }
-        server {
-    
-            server_name {__your_server_name__};
-            if ($host = {__your_server_name__}) {
-                return 301 https://$host$request_uri;
-            }
-            listen 80 ;
-            listen [::]:80 ;
-            return 404;
-        }
+    location / {
+        proxy_pass http://localhost:5985/;
+        proxy_redirect http:// $scheme://;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Ssl on;
+    }
+
+    location /websockets {
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass http://localhost:9000/websockets;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+    }
+}
+server {
+
+    server_name {__your_server_name__};
+    if ($host = {__your_server_name__}) {
+        return 301 https://$host$request_uri;
+    }
+    listen 80 ;
+    listen [::]:80 ;
+    return 404;
+}
 ```
+
+
 ### Troubleshooting
 
 To ensure that the issue is not with your certificates, test from the command line using
