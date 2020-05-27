@@ -2,7 +2,7 @@ This plugin is a script developed in Java as a extender to the Burp Proxy API (P
 
 ### Installation
 
-To download Faraday's Burp extension, follow this [link](https://github.com/infobyte/faraday_burp/releases/download/v2.4/faraday-burp-v2.4.jar)
+To download Faraday's Burp extension, follow this [link](https://github.com/infobyte/faraday_burp/releases/download/2.5/faraday-burp-v2.5.jar)
 
 Once you have downloaded the extension, follow these steps:
 
