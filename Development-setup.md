@@ -43,10 +43,10 @@ Or if you wanna do it manually you can run the following command to install the 
 ```
 $ sudo apt update
 
-$ sudo apt install build-essential ipython python-setuptools \
-                python-pip python-dev libssl-dev \
+$ sudo apt install build-essential ipython python3-setuptools \
+                python3-pip python3-dev libssl-dev \
                 libffi-dev pkg-config libxml2-dev \
-                libxslt1-dev libfreetype6-dev libpng-dev postgresql
+                libxslt1-dev libfreetype6-dev libpng-dev postgresql libpq-dev
 
 ```
 **Warning**: If you already have **postgresql** installed, please corroborate the version is upper than 9.4.
@@ -75,7 +75,7 @@ Before installing Faraday, we need to create a virtualenv so Faraday runs in it.
 ```
 $ pip install virtualenv
 $ virtualenv -p python3 faraday_venv
-$ source faraday_env/bin/activate 
+$ source faraday_venv/bin/activate
 ```
 
 For more information about virtualenv, please follow this [link](https://virtualenv.pypa.io/en/latest/userguide/).
