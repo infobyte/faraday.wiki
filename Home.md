@@ -18,7 +18,7 @@ To read about the latest features check out the [release notes](https://github.c
 
 ## Getting Started!
 
-Check out our documentation for detailed information on how to [install Faraday](https://github.com/infobyte/faraday/wiki/Installation-Guide) in all of our supported platforms:
+Check out our documentation for detailed information on how to [install Faraday](https://github.com/infobyte/faraday/wiki/Install-Guide) in all of our supported platforms:
 
 ![Supported Os](https://raw.github.com/wiki/infobyte/faraday/images/platform/supported.png)
 
