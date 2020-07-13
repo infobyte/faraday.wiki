@@ -1,8 +1,10 @@
 # Technical introduction 
 
-Faraday is a web application, the [Server][server] is made with python using Flask and the [Frontend][frontend] is made 
-with ReactJS. It is deployed as a standard WSGI application. Its possible to interact with the Server with 
-[Faraday client][faraday_client] and you can automatize tool usage with [Faraday agent][faraday_agent].
+Faraday is a web application, the [Server][server] is made with python using
+ Flask and the frontend is made with AngularJS (we are moving to ReactJS).
+ It is deployed as a standard WSGI application. Its possible to interact
+ with the Server with [Faraday client][faraday_client] and you can
+ automatize tool usage with [Faraday agent][faraday_agent].
 
 
 ![Faraday architecture overview](./images/architecture/Faraday_Architecture.jpg)
