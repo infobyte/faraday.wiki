@@ -46,7 +46,7 @@ faraday-manage database-schema
 [server]: https://github.com/infobyte/faraday
 [faraday_client]: https://github.com/infobyte/faraday-client
 [faraday_agent]: https://github.com/infobyte/faraday_agent_dispatcher
-[api_docs]: https://apidocs.faradaysec.com
+[api_docs]: https://api.faradaysec.com
 [faraday_plugins]: https://github.com/infobyte/faraday_plugins
 [burp_addon]: https://github.com/infobyte/faraday_burp
 [zap_addon]: https://github.com/infobyte/faraday_zap
