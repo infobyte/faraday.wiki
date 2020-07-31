@@ -1,6 +1,5 @@
 ## Faraday Server API
-Faraday has one API on the server:
--  A **Server RESTful API** by default running on 127.0.0.1:5985
+Faraday has a **RESTful API** under `_api` url prefix where the server is configured.
 
 There are a number of examples on using this on our [[Faraday Plugin]] wiki page.
 
