@@ -23,6 +23,7 @@ Download the [latest tarball](https://github.com/infobyte/faraday/tarball/master
 ```
 $ git clone https://github.com/infobyte/faraday.git faraday-dev
 $ cd faraday-dev
+$ pip install .
 ```
 
 After doing so, make sure to [install system dependencies](#server-system-dependencies), [install Python dependencies](#server-python-dependencies) and [configure the Server](#server-configuration).
@@ -81,7 +82,7 @@ $ source faraday_venv/bin/activate
 For more information about virtualenv, please follow this [link](https://virtualenv.pypa.io/en/latest/userguide/).
 
 <a name="server-python-dependencies"></a>
-#### Installing Python 2 dependencies
+#### Installing Python 3 dependencies
 
 Once you have the required system dependencies, you just have to install the Python modules needed to run the server using:
 
@@ -114,7 +115,7 @@ you have sudo installed. Once you have installed it, run the command again.
 #### Manual PostgreSQL configuration
 
 If you need an advance configuration of the postgres database, like having a
-custom database name or run it in a separate host, the `./manage.py initdb`
+custom database name or run it in a separate host, the `faraday-manage initdb`
 command probably won't be enough for you, so you should configure it manually
 by doing something like this:
 
@@ -131,15 +132,15 @@ to the database:
 connection_string = postgresql+psycopg2://faraday_postgresql:YOURPASSWORD@localhost/faraday
 ```
 
-Then you should run `./manage.py create-tables` to create all the required
-tables to make faraday work, and `./manage.py createsuperuser` to create an
+Then you should run `faraday-manage create-tables` to create all the required
+tables to make faraday work, and `faraday-manage createsuperuser` to create an
 admin user.
 
 
 #### Manually importing from CouchDB
 
 If you were using Faraday 2.7.2 and setup the database manually instead of
-using the `./manage.py initdb`, you should run the following command to import
+using the `faraday-manage initdb`, you should run the following command to import
 the data from CouchDB:
 
 ```
@@ -220,7 +221,7 @@ Download the [latest tarball](https://github.com/infobyte/faraday/tarball/dev) o
 
 #### Requirements
 
-Faraday Client works under any modern Linux distribution or Mac OS X, and needs Python 2.6 or 2.7.
+Faraday Client works under any modern Linux distribution or Mac OS X, and needs Python 3.6+.
 
 The Python requirements for the client are stored in the [`requirements.txt` file](https://github.com/infobyte/faraday/blob/dev/requirements.txt). Some additional requirements are necessary for specific features to work, these are stored in the [`requirements_extras.txt` file](https://github.com/infobyte/faraday/blob/dev/requirements_extras.txt).
 
@@ -291,7 +292,7 @@ And search for the following **api_uri** tag and set it to the server URL, for e
 
 `<api_uri>http://127.0.0.1:5985</api_uri>`
 
-**If you are using SSL** you need to use https in your configuration. For example use https://192.168.0.20 when you are using an nginx server with SSL enabled and faraday-server is listening on 192.168.0.20. 
+**If you are using SSL** you need to use https in your configuration. For example use https://192.168.0.20 when you are using an nginx server with SSL enabled and faraday-server is listening on 192.168.0.20.
 
 #### Running
 
