@@ -85,7 +85,7 @@ Download both those packages and then:
 
 1. Unpack the **License Package** and place its contents in the `doc` directory. For example, using the path from **Step 1**, you should place the **License files** in `/home/user/Infobyte/faraday/doc`.
 
-Done! 
+Done!
 
 ### Installing Faraday's dependencies and other Python libraries via PIP
 
@@ -104,7 +104,7 @@ If you have issues building psycopg2:
 
 We need a few other packages from brew before we can use the client:
 
-    $ brew install vte3 
+    $ brew install vte3
     $ brew install pygobject3 --with-python@2
 
 #### Installing ZSH and curl
@@ -126,13 +126,13 @@ If you don't have CouchDB configured we assume this is a new installation, so a
 new user will be created.
 
 With CouchDB configured in the `server.ini` file, it will import all the data
-you had from the 2.7.2 version, including the users and its hashed passwords. 
+you had from the 2.7.2 version, including the users and its hashed passwords.
 
 If you want to manually import the data from CouchDB, follow this [step](https://github.com/infobyte/faraday/wiki/Installation-Corp/_edit#importing-from-couchdb)
 
 Keep in mind the following items:
 
-* This commmand must be executed only when you run Faraday for the first time. 
+* This commmand must be executed only when you run Faraday for the first time.
 * If at the moment you run this command, it throws an error, be sure you have sudo installed. Once you have installed it, run the command again.
 * If you can't login into to Faraday after running the command above due to invalid credentials, you can change your password through the PostgreSQL shell that Faraday has in it. Follow the next [instructions](https://github.com/infobyte/faraday/wiki/Troubleshooting#cant-login-after-importing-from-couch) in order to change your password and be able to login.
 * You should have the PostgreSQL service started. To start it, run this command:
@@ -196,11 +196,11 @@ Inside the folder _/faraday_, run:
 #### Running the Client without GUI
 
 Inside the folder _/faraday_, run:
- 
+
     $ faraday-client --gui=nogui
 
 Now in another terminal and inside the same folder as above, run:
- 
+
     $ ./faraday-terminal.zsh
 
 

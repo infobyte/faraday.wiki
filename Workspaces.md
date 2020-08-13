@@ -29,7 +29,7 @@ From the workspaces window click on **New** and complete
 ![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/new.png)
 
 ### GTK
-On the General view in the GTK interface click on the New Workspace icon 
+On the General view in the GTK interface click on the New Workspace icon
 ![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/gtk_new_workspace_icon.png)
 and complete the fields:
 
@@ -46,7 +46,7 @@ This is the right way to create a Workspace from command line:
 Inside the directory in which Faraday is installed, create a file named script.py, with the following code:
 
 ```
-#!/usr/bin/python2.7
+#!/usr/bin/env python3
 from persistence.server import server
 import time
 
@@ -63,7 +63,7 @@ server.create_workspace('workspacename', 'DESCRIPTION', date_today, date_today, 
 ```
 This script will create a workspace with the name "workspacename". (Don't forget to change the variables server.SERVER_URL, server.AUTH_USER, server.AUTH_PASS with your server's url, authorization username, and password! (for the Community version, it isn't necessary to include server.AUTH_USER / server.AUTH_PASSWORD))
 
-The see the various things you can do with scripting, take a look at (in your Faraday installation directory) ./persistence/server/server.py . 
+The see the various things you can do with scripting, take a look at (in your Faraday installation directory) ./persistence/server/server.py .
 
 And now, to import xml files to your newly created workspace run this in the terminal:
 ```
@@ -82,7 +82,7 @@ From the workspace window click on **Edit**
 ![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/edit.png)
 
 ### Deactivating Workspaces or making them Read-Only
-You can also activate/deactivate your Workspaces and/or mark them as Read-Only. This will affect the amount of active Workspaces in your license. For example, if your license has 5 concurrent Workspaces (default Professional version) and you need an extra one and don't need a previous one, all you need to do is deactivate the old one and now you can create a new Workspace for your project. 
+You can also activate/deactivate your Workspaces and/or mark them as Read-Only. This will affect the amount of active Workspaces in your license. For example, if your license has 5 concurrent Workspaces (default Professional version) and you need an extra one and don't need a previous one, all you need to do is deactivate the old one and now you can create a new Workspace for your project.
 
 ![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/activation.png)
 
