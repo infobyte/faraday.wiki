@@ -7,7 +7,7 @@ Faraday is a web application, the [Server][server] is made with python using
  automatize tool usage with [Faraday agent][faraday_agent].
 
 
-![Faraday architecture overview](imagesrchitecture/Faraday_Architecture.jpg)
+![Faraday architecture overview](images/architecture/Faraday_Architecture.jpg)
 
 
 
