@@ -114,55 +114,6 @@ To know how to run Faraday's multiple commands, please follow this [link](https:
 
 Instructions for Faraday's installation in Mac OSx are specified in this [installation guide](https://github.com/infobyte/faraday/wiki/Development-Installation-OSX).
 
-<a name="binary-files"></a>
-## Binary files
-
-#### Downloading Faraday
-
-1. Download Faraday's installer from our Github [project](https://github.com/infobyte/faraday/releases)
-
-2. Once you have downloaded the package, you need to unzip it:
-
-```
-$ unzip linux_binaries.zip
-```
-
-This binary package contains four executable files:
-
-* faraday-client
-* faraday-server
-* faraday-manage
-* faraday-fplugin
-
-3. In order to install Faraday, please run the file **faraday-server**:
-
-```
-$ ./faraday-server
-```
-
-Once the installation is completed, we can run every executable file as follow:
-
-* To run Faraday's Server:
-
-    ```
-    $ ./faraday-server
-    ```
-
-* To run Faraday's Client:
-    ```
-    $ ./faraday-client
-    ```
-
-* To run Faraday's Manage:
-    ```
-    $ ./faraday-manage
-    ```
-
-* To run Faraday's Plugin:
-    ```
-    $ ./faraday-fplugin
-    ```
-
 <a name="pypi"></a>
 ## Installation from PyPI
 
@@ -209,7 +160,7 @@ $ pip install git+git@github.com:infobyte/faraday.git
 ```
 $ git clone git@github.com:infobyte/faraday.git
 $ cd faraday-dev/
-$ python setup.py install
+$ pip install .
 ```
 
 #### After installation
