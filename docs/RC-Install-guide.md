@@ -14,38 +14,6 @@ It is recommended to install Faraday Server on the same instance as PostgreSQL a
 * [Installation from Git repo](#git-repo)
 
 
-<a name="linux"></a>
-## Debian/Ubuntu/Kali
-1. Download Faraday's installer from our [Github project](https://github.com/infobyte/faraday/releases).
-
-2. Install **postgresql >= 9.6** (locally or in a remote server). In order to install PostgreSQL, you can run the following command:
-
-`$ sudo apt install postgresql`
-
-
-3. After the installation is completed, verify that PostgreSQL version is higher or equal than 9.6 by running:
-
-`$ psql -c "SELECT version()" postgres`
-
-
-4. Go to your Download directory and run the following command:
-
-`$ sudo apt install ./yourInstallFileName.deb`
-
-
-5. If PostgreSQL is running in a remote machine please follow [these instructions](https://github.com/infobyte/faraday/wiki/Remote-PostgreSQL-database-configuration). If, instead, it is running locally, simply run:
-
-`$ sudo faraday-manage initdb`
-
-
-6. Start Faraday's server by running:
-
-`$ systemctl start faraday-server`
-
-
-To know how to run Faraday's multiple commands, please follow this [link](https://github.com/infobyte/faraday/wiki/How-to-run-Faraday).
-
-
 <a name="centos/redhat"></a>
 ## CentOS7/RedHat7
 
@@ -109,37 +77,6 @@ $ sudo faraday-manage initdb
 To know how to run Faraday's multiple commands, please follow this [link](https://github.com/infobyte/faraday/wiki/How-to-run-Faraday).
 
 
-<a name="macos"></a>
-## Mac OSx
-
-Instructions for Faraday's installation in Mac OSx are specified in this [installation guide](https://github.com/infobyte/faraday/wiki/Development-Installation-OSX).
-
-<a name="binary-files"></a>
-## Binary files
-
-#### Downloading Faraday
-
-1. Download Faraday's installer from our Github [project](https://github.com/infobyte/faraday/releases)
-
-2. Once you have downloaded the package, you need to unzip it:
-
-```
-$ unzip linux_binaries.zip
-```
-
-This binary package contains four executable files:
-
-* faraday-client
-* faraday-server
-* faraday-manage
-* faraday-fplugin
-
-3. In order to install Faraday, please run the file **faraday-server**:
-
-```
-$ ./faraday-server
-```
-
 Once the installation is completed, we can run every executable file as follow:
 
 * To run Faraday's Server:
@@ -162,55 +99,6 @@ Once the installation is completed, we can run every executable file as follow:
     ```
     $ ./faraday-fplugin
     ```
-
-<a name="pypi"></a>
-## Installation from PyPI
-
-You can install Faraday from PyPI by running the following command:
-
-```
-$ pip install faradaysec
-```
-
-#### After installation
-
-Once the installation is completed, we can start Faraday's server by running: 
-
-```
-$ faraday-server
-```
-
-To know how to run Faraday's multiple commands, please follow this [link](https://github.com/infobyte/faraday/wiki/How-to-run-Faraday).
-
-<a name="git-repo"></a>
-## Installation from Git repo
-
-In order to install Faraday's Community version, you can use pip to install Faraday or you can clone the repository.
-
-Before installing Faraday, we need to create a virtualenv so Faraday runs in it. In order to install and create a virtualenv, run the following commands:
-
-```
-$ pip install virtualenv
-$ virtualenv faraday_venv
-$ source faraday_env/bin/activate
-```
-
-For more information about virtualenv, please follow this [link](https://virtualenv.pypa.io/en/latest/userguide/).
-
-**Installing Faraday**
-
-* Installing using Pip
-```
-$ pip install git+git@github.com:infobyte/faraday.git
-```
-
-* Cloning the repository:
-
-```
-$ git clone git@github.com:infobyte/faraday.git
-$ cd faraday-dev/
-$ python setup.py install
-```
 
 #### After installation
 

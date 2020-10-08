@@ -16,8 +16,10 @@ theme:
 nav:
     - Home: index.md
     - Installation:
-        - Requirements: Requirements.md
-        - Installation: Install-Guide.md
+        - Requirements: requirements.md
+        - Debian/Ubuntu/Kali: DBK-Install-guide.md
+        - CentOS/RedHat: RC-Install-guide.md
+        - Binary/Git: BG-Install-guide.md
         - NGINX (SSL Config): NGINX-Setup.md
     - First Steps:
         - Workspace: Users.md
