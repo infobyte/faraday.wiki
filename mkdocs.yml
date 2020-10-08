@@ -12,9 +12,24 @@ theme:
     favicon: images/favicon.png
     language: en
     features:
-        - tabs
+        - navigation.tabs
 nav:
-    - Home: Home.md
+    - Home: index.md
+    - Installation:
+        - Requirements: Requirements.md
+        - Installation: Install-Guide.md
+        - NGINX (SSL Config): NGINX-Setup.md
+    - First Steps:
+        - Workspace: Users.md
+        - Hosts: Users.md
+        - Vulns: Users.md
+        - Users: Users.md
+        - Executive Repots: Users.md
+    - Using Faraday:
+        - Arch: Architecture.md
+    - FAQs:
+        - FAQs: FAQ.md
+        - Troubleshooting: Troubleshooting.md
 markdown_extensions:
     - admonition
     - pymdownx.details
