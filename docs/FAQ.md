@@ -38,7 +38,6 @@ http://www.eng.auburn.edu/~sjreeves/cm/improve.html
 ### What is Faraday?
 Faraday is a **multiuser integrated penetration test and vulnerability management environment**. It is to Penetration Testing what an IDE is to Development. The main purpose of Faraday is to re-use the available tools in the community to take advantage of them in a multiuser way.
 
-
 <a name="price"></a>
 ### Is Faraday free?
 Yes, we have a Community version which is totally free, you can [download it from Github](https://github.com/infobyte/faraday/archive/master.zip).We also have two Commercial versions, details about those in our [webpage](https://www.faradaysec.com/#download).

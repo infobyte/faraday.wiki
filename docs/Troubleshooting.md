@@ -49,7 +49,6 @@ If the Server is not running try:
 ```
 $ faraday-server
 ```
-[ [index] ](#index)
 
 <a name="import"></a>
 ### Faraday is not importing my report
@@ -58,8 +57,6 @@ First let's make sure there is a Plugin to parse it so make sure your tool is li
 You can also try to force Faraday to process a report with a certain plugin. For example, let's say you have a Metasploit report that Faraday is not detecting. You can change the report so that it ends with **\_faraday\_Metasploit** (first letter of the plugin in uppercase), so it ends up as **myreport_faraday_Metasploit.xml**, and then copy it to ```/home/faraday/.faraday/reports/{workspacename}``` in the Client. This of course works for any plugin, not only Metasploit.
 
 Keep in mind that Plugins don't run on the Server, so if you're trying to copy the report file, make sure you're doint it on the **Client**.
-
-[ [index] ](#index)
 
 <a name="remove-by-severity"></a>
 ### A plugin added too much information to my database
@@ -70,8 +67,6 @@ You can go to your [Status Report](https://github.com/infobyte/faraday/wiki/Stat
 
 If for any reason you don't want to or you can't access the WebUI (or maybe even you'd like to automatize this task) you can use our [Searcher](https://github.com/infobyte/faraday/wiki/Searcher).
 
-[ [index] ](#index)
-
 <a name="change-password"></a>
 ### How to reset Faraday Server password
 
@@ -80,9 +75,6 @@ If you forgot the password or you don't know your Faraday Server password, you c
 ```
 $ faraday-manage change-password
 ```
-
-[ [index] ](#index)
-
 <a name="faraday-server-access-problems"></a>
 ### Can't access Faraday Server remotely
 
@@ -101,23 +93,16 @@ If your Clients are on different machines than the Server, then you'll need to c
 bind_address=0.0.0.0
 ```
 
-[ [index] ](#index)
-
 <a name=osx-gtk-not-working></a>
 ### OSx GTK not working IP ERROR
 When using OSx it's necessary for the Client to assign the localhost address to your hostname.
 Inside a terminal run:
 
-
 `  hostname`
-
 
 And copy the result
 
 Go to your /etc/hosts file and assign 127.0.0.1 to your local machine hostname.
-
-
-[ [index] ](#index)
 
 <a name=osx-gtk-depencencies></a>
 ### OSx GTK not working AttributeError: 'module' object has no attribute 'require_version'
@@ -150,8 +135,6 @@ faraday-client
 This will throw an error and exit but before doing that the file user.xml will be created in your .faraday/config directory.
 Now run the server again, and enjoy faraday!
 
-[ [index] ](#index)
-
 <a name="updating-nginx-configuration"></a>
 ### Updating Nginx configuration
 
@@ -161,8 +144,6 @@ Please, make sure you have this settings on your Nginx config:
 
     proxy_pass http://localhost:5985/;
     proxy_redirect http:// $scheme://;
-
-[ [index] ](#index)
 
 <a name="backup-error"></a>
 ### Error while backing up the database
@@ -179,8 +160,6 @@ Run:
 `sudo -u postgres -i`
 
 And then try again.
-
-[ [index] ](#index)
 
 <a name='no-ports-available'></a>
 ### No ports available
@@ -201,8 +180,6 @@ Go into the file user.xml locates in /home/USERNAME/.faraday/config/
   <api_restful_con_info_port>9977</api_restful_con_info_port>
 
 Change localhost for 127.0.0.1 and try again.
-
-[ [index] ](#index)
 
 <a name='unicode-error'></a>
 ### UnicodeEncodeError: 'ascii' codec can't encode character
@@ -227,9 +204,6 @@ If you are using symbols not supported by ASCII, you need to change database's e
 
 Make sure the client encoding is set correctly during this process.
 
-
-[ [index] ](#index)
-
 <a name="database-encoding-incompatibility-initdb"></a>
 ### Database encoding incompatibility executing initdb
 
@@ -247,6 +221,5 @@ Once you get the solution above, you can try to initialize the database once mor
 ```
 faraday-manage initdb
 ``` 
-[ [index] ](#index)
 
 Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)
