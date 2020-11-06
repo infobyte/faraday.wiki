@@ -26,7 +26,7 @@ Designed for simplicity, users should notice no difference between their own ter
 
 Faraday crunches the data you load into different visualizations that are useful to managers and pentesters alike.
 
-![](/images/docs_auth.svg){: style="width:100%;"}
+![](images/docs_auth.svg){: style="width:100%;"}
 
 ## Getting Started!
 
@@ -38,10 +38,9 @@ Faraday is designed to **optimize Vulnerability Management**. Faraday normalizes
 
 You feed data to Faraday from your favorite tools through Plugins. Right now there are more than [80+ supported tools]()
 
-<figure>
-  <img src="/images/index/supported-tools.png"/>
-  <figcaption>Some of the leading security scanners we support</figcaption>
-</figure>
+| ![space-1.jpg](images/index/supported-tools.png) | 
+|:--:| 
+| *Some of the leading security scanners we support* |
 
 ## Actionable reporting and Vulnerability templates
 Every company has a different approach to reporting. Faraday provides a way for companies to export their data into their own compliance-ready formats.
