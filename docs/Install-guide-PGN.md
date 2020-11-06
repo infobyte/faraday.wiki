@@ -304,4 +304,4 @@ The, run the [Nix command](#installation-with-nix) again.
 
 [sudo user]:https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-18-04-quickstart
 [virtualenv]:https://virtualenv.pypa.io/en/latest/installation.html
-[first steps]:(/first_steps.md)
+[first steps]:(/first_steps/)
