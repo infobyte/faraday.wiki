@@ -1,8 +1,43 @@
+!!! error "Deprecated" 
+    We announced our decision to no longer maintain Faraday Client for our customers. We want to thank you for using it and provide feedback!
+    <br>
+    See how to move into [faraday-cli](/faraday-cli/)
+
 * [Intro](#intro)
 * [Interactive Mode](#interactive-mode)
 * [Available Commands](#available-commands)
 * [Adding New Commands](#adding-new-commands)
 * [Usage Examples](#usage-examples)
+
+
+### Faraday plugin
+
+Using our plugin you can perform various actions using the command line, for example:
+
+    $ cd faraday-dev/bin/
+    $ ./fplugin create_host 192.154.33.222 Android
+    1a7b2981c7becbcb3d5318056eb29a58817f5e67
+    $ ./fplugin filter_services http ssh -p 21 -a
+    Filtering services for ports: 21, 22, 80, 443, 8080, 8443
+
+    192.168.20.1    ssh     [22]    tcp open    None
+    192.168.20.1    http    [443]   tcp open    None
+    192.168.20.7    ssh     [22]    tcp open    Linux
+    192.168.20.7    http    [443]   tcp open    Linux
+    192.168.20.11   ssh     [22]    tcp open    Linux
+
+
+Read more about the [Faraday Plugin](https://github.com/infobyte/faraday/wiki/faraday-plugin).
+
+
+There are three Plugin types:
+
+   - **console** plugins: which intercept and interpret the output of the tools you execute.
+
+   - **report** plugins: which allows you to import previously generated XMLs.
+
+   - **online** plugins: which access Faraday's API or allow Faraday to connect to external APIs and databases.
+
 
 ## Intro
 

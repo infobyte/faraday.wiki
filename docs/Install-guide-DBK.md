@@ -4,10 +4,17 @@ Faraday's installers (.deb or .rpm) will install Faraday Server **as a service**
 
 It is recommended to install Faraday Server on the same instance as PostgreSQL and use a reverse proxy server when deploying to production. See [NGINX setup] for instructions.
 
+### System requirements
+
+Prior to installing, you should make sure that your system meets the [system requirements] for Faraday.
+
+!!! info ""
+    Install PostgreSQL on faraday's server same machine or remote machine
+
 <a name="linux"></a>
 ## Debian/Ubuntu/Kali
-1. Download Faraday's installer from our [Github project](https://github.com/infobyte/faraday/releases).
-2. Install **postgresql >= 9.6** (locally or in a remote server). In order to install PostgreSQL, you can run the following command:
+1. Download Faraday's installer from our [Github] or [Portal] (Paid Users)
+2. Install **postgresql >= 9.6** (locally or in a [remote server]). In order to install PostgreSQL, you can run the following command:
 <br/>
 `$ sudo apt install postgresql`
 <br/>
@@ -20,7 +27,7 @@ Once installed, add your user to the faraday group:
 `$ sudo usermod -G faraday $USERNAME`
 <br/>
 Relogin
-4. If PostgreSQL is running in a remote machine please follow [these instructions](https://github.com/infobyte/faraday/wiki/Remote-PostgreSQL-database-configuration). If, instead, it is running locally, simply run:
+4. If PostgreSQL is running in a remote machine please follow these [remote server] instructions. If, instead, it is running locally, simply run:
 <br/>
 `$ sudo faraday-manage initdb`
 <br/>
@@ -32,8 +39,6 @@ Relogin
 `$ sudo systemctl start faraday-server`
 <br/>
 
-To know how to run Faraday's multiple commands, please follow this [link](https://github.com/infobyte/faraday/wiki/How-to-run-Faraday).
-
 #### After installation
 
 Once the installation is completed, we can start Faraday's server by running: 
@@ -42,6 +47,11 @@ Once the installation is completed, we can start Faraday's server by running:
 $ faraday-server
 ```
 
-To know how to run Faraday's multiple commands, please follow this [link](https://github.com/infobyte/faraday/wiki/How-to-run-Faraday).
+We highly recommend you to check our [first steps] guide.
 
 [NGINX Setup]:/NGINX-Setup
+[Github]:https://github.com/infobyte/faraday/releases
+[Portal]:http://portal.faradaysec.com/
+[remote server]:/Remote-PostgreSQL-database-configuration
+[first steps]:/first_steps
+[system requirements]:/requirements

@@ -6,6 +6,8 @@ repo_name: infobyte/faraday
 repo_url: https://github.com/infobyte/faraday
 theme:
     name: material
+    font:
+        text: Rubik
     logo: images/logo.svg
     icon:
         repo: fontawesome/brands/github-alt
@@ -13,25 +15,61 @@ theme:
     language: en
     features:
         - navigation.tabs
+
 nav:
-    - Home: index.md
+    - Home: 
+        - Home: index.md
+        - Changelogs:
+            - Faraday Server v3.12: Faraday Server v3.12.md
+            - Faraday Client v3.11: Faraday Server v3.11.md
     - Installation:
-        - Requirements: requirements.md
-        - Debian/Ubuntu/Kali: DBK-Install-guide.md
-        - CentOS/RedHat: RC-Install-guide.md
-        - Binary/Git: BG-Install-guide.md
+        - System Requirements: requirements.md
+        - Installation:
+            - Debian/Ubuntu/Kali: Install-guide-DBK.md
+            - CentOS/RedHat: Install-guide-RC.md
+            - Pypi/GitHub/Nix: Install-guide-PGN.md
+            - Docker: Install-guide-Docker.md
+        - Remote-PostgreSQL: Remote-PostgreSQL-database-configuration.md
         - NGINX (SSL Config): NGINX-Setup.md
+        - Updating: Update.md
     - First Steps:
-        - Workspace: Users.md
-        - Hosts: Users.md
-        - Vulns: Users.md
+        - First Steps: first_steps.md
+        - Workspace: Workspaces.md
+        - Hosts: Hosts-and-Services.md
+        - Vulns: Vulnerability-Templates-(KB).md
         - Users: Users.md
-        - Executive Repots: Users.md
+        - Executive Repots: Executive-Report.md
     - Using Faraday:
+        - KB Vuln Template: Vulnerability-Templates-(KB).md
         - Arch: Architecture.md
+        - API:
+            - API Client2: Client's-API.md
+            - API Client: API-Client.md
+            - API Server: API-Server.md
+            - API Token: API-Token.md
+        - Faraday Terminal:
+            - Faraday CLI: faraday-cli.md
+            - Faraday Client: Faraday-Client.md
+            - Faraday Plugin: Faraday-Plugin.md
+        - Extensions:
+            Burp: Burp-proxy-extender.md
+            Beef: Beef.md
+        - Integrations:
+            - GitLab: integration-gitlab.md
+            - Jira: integration-jira.md
+            - SolarWinds: integration-solarwinds.md
+            - ServiceNow: integration-servicenow.md
+            - LDAP: LDAP.md
+            - 2nf Factor: 2-Factor-Authentication.md
+        - Workflow:
+            - Agents: agents.md
+            - Faraday Dispatcher: faraday-dispatcher.md
+        - For Developers: dev.md
     - FAQs:
         - FAQs: FAQ.md
+        - Supported-Plugins: Plugin-List.md
         - Troubleshooting: Troubleshooting.md
+
 markdown_extensions:
     - admonition
     - pymdownx.details
@@ -57,11 +95,11 @@ markdown_extensions:
           - name: mermaid
             class: mermaid
             format: !!python/name:pymdownx.superfences.fence_div_format
-
+    - attr_list
 extra:
   social:
     - icon: fontawesome/brands/github-alt
-      link: https://github.com/infobyte/faraday_agent_dispatcher
+      link: https://github.com/infobyte/faraday/
     - icon: fontawesome/brands/twitter
       link: https://twitter.com/faradaysec
     - icon: fontawesome/brands/linkedin

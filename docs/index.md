@@ -1,101 +1,90 @@
-## About
+# Rethink vulnerability management
+## Optimize your security posture by drastically reducing the time spent on executing, managing, and prioritizing.
 
-Faraday introduces a new concept - IPE (Integrated Penetration-Test Environment) a multiuser Penetration test IDE. Designed for distributing, indexing, and analyzing the data generated during a security audit.
+<video width="100%">
+  <source src="/videos/faraday_vulnerabilitymanagement-1.mp4" type="video/mp4">
+</video>
+
+Faraday introduces a new concept - IPE (Integrated Penetration-Test Environment) a multiuser Penetration test IDE.
+
+Designed for:
+   - Distributing
+
+   - Indexing and
+
+   - Analyzing the data generated during a security audit.
 
 > Made for true pentesters!
 
 Faraday was made to let you take advantage of the available tools in the community in a truly multiuser way.
 
-Designed for simplicity, users should notice no difference between their own terminal application and the one included in Faraday. Developed with a specialized set of functionalities, users improve their own work. Do you remember the last time you programmed without an IDE? What IDEs are to programming, Faraday is to pentesting.
+Designed for simplicity, users should notice no difference between their own terminal application and [the one included in Faraday](/faraday-cli/). Developed with a specialized set of functionalities, users improve their own work. Do you remember the last time you programmed without an IDE? 
 
-![GUI - GTK](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_main_window.png)
-
-Faraday crunches the data you load into different visualizations that are useful to managers and pentesters alike.
+> What IDEs are to programming, Faraday is to pentesting.
 
 ![GUI - Web](https://raw.github.com/wiki/infobyte/faraday/images/dashboard/dashboard.png)
 
-To read about the latest features check out the [release notes](https://github.com/infobyte/faraday/blob/master/RELEASE.md)!
+Faraday crunches the data you load into different visualizations that are useful to managers and pentesters alike.
+
+![](/images/docs_auth.svg){: style="width:100%;"}
 
 ## Getting Started!
 
-Check out our documentation for detailed information on how to [install Faraday](https://github.com/infobyte/faraday/wiki/Install-Guide) in all of our supported platforms:
+Check out our documentation for detailed information on **[how to install Faraday](/requirements)** in all of our supported platforms.
 
-![Supported Os](https://raw.github.com/wiki/infobyte/faraday/images/platform/supported.png)
+## Integrate and prioritize
 
-## New Features!
-All of Faraday's latest features and updates are always available on our [blog](http://blog.infobytesec.com/search/label/english).
-There are new entries every few weeks, don't forget to check out our amazing new improvements on its last entry!
+Faraday is designed to **optimize Vulnerability Management**. Faraday normalizes, tracks, and identifies Assets and Vulnerability data coming from more than +80 security tools.
 
+You feed data to Faraday from your favorite tools through Plugins. Right now there are more than [80+ supported tools]()
 
-## Plugins list
+<figure>
+  <img src="/images/index/supported-tools.png"/>
+  <figcaption>Some of the leading security scanners we support</figcaption>
+</figure>
 
-You feed data to Faraday from your favorite tools through Plugins. Right now there are more than [70+ supported tools](https://github.com/infobyte/faraday/wiki/Plugin-List), among which you will find: 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/Plugins.png)
+## Actionable reporting and Vulnerability templates
+Every company has a different approach to reporting. Faraday provides a way for companies to export their data into their own compliance-ready formats.
 
-There are three Plugin types: **console** plugins which intercept and interpret the output of the tools you execute, **report** plugins which allows you to import previously generated XMLs, and **online** plugins which access Faraday's API or allow Faraday to connect to external APIs and databases.
+![](/images/index/img_desktop_report.png)
 
-[Read more about Plugins](http://github.com/infobyte/faraday/wiki/Plugin-List).
+**Vulnerability Templates**
+Quickly fill out the gaps in your vulnerability data with Templates from your personalized Knowledge Base.
 
-## Features
+**Reduce and Prioritize**
+An interface built around collaboration and simplicity: manage, tag, prioritize with ease.
 
-### Workspaces
-Information is organized into various **Workspaces**. Each Workspace contains a pentest team's assignments and all the intel that is discovered.
+**Faraday Client**
+Our Shell allow you to upload results while pentesting actively.
 
-### Conflicts
-If two plugins produce clashing information for an individual element, a conflict that the user will have to resolve is generated.  An example is if **user1** incorporates host *127.0.0.1 OS:Linux* and **user2** incorporates *127.0.0.1 OS: Linux Ubuntu 13.10*. 
+## Custom Workflows and seamless Deduplication
 
-On our [GTK interface](https://github.com/infobyte/faraday/wiki/GTK) there's a button on the bottom right corner of the main window displaying the number of conflicts in the current workspace. To resolve them, just click on the button and a window will open where you can edit the conflicting objects and select which one to keep. 
+Trigger any action with custom events built to avoid repetitive tasks. Import all your data and never worry about duplicates, as Faraday automatically identifies and merges duplicated issues.
 
-### Faraday plugin
+## Easily schedule scanners and jobs with Agents
 
-Using our plugin you can perform various actions using the command line, for example:
+Agents are a lightweight, highly-scalable way to automate repetitive scheduled scans or triggered jobs that unnecessarily take up team resources.
 
-    $ cd faraday-dev/bin/
-    $ ./fplugin create_host 192.154.33.222 Android
-    1a7b2981c7becbcb3d5318056eb29a58817f5e67
-    $ ./fplugin filter_services http ssh -p 21 -a
-    Filtering services for ports: 21, 22, 80, 443, 8080, 8443
+## Jira, GitLab, ServiceNow, SolarWinds, 2nd Factor Authentication (2FA) and LDAP
 
-    192.168.20.1    ssh     [22]    tcp open    None
-    192.168.20.1    http    [443]   tcp open    None
-    192.168.20.7    ssh     [22]    tcp open    Linux
-    192.168.20.7    http    [443]   tcp open    Linux
-    192.168.20.11   ssh     [22]    tcp open    Linux
+Synchronize your favorite ticketing systems (JIRA, GitLab, ServiceNow, SolarWinds) and integrate with your existing Direct Access Protocol (LDAP).
+ 
+We are continuously adding new integrations based on customer requests.
 
+![](/images/index/integrate-gitlab.png)
 
-Read more about the [Faraday Plugin](https://github.com/infobyte/faraday/wiki/faraday-plugin).
+## Easy-to-use REST API
 
-### Notifications
-Updating objects on other Faraday instances result in notifications on your
-Faraday GTK Client.
+Leverage our REST API to scale your own strategy by directly accessing integrations, analytics capabilities, and reporting depending on your needs.
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_notifications_dialog.png)
-
-
-### CSV Exporting
-Faraday supports CSV Exporting from its WEB UI.
-[More information](CSV-Exporter)
-
-### Old Wiki
-To access our previous wiki with CouchDB Information, click [here](https://github.com/infobyte/faraday/wiki/Faraday-V2.7).
-
-## Links
-
-* Homepage: https://www.faradaysec.com
-* User forum: https://forum.faradaysec.com
-* User's manual: https://github.com/infobyte/faraday/wiki
-* Download: [.tar.gz](https://github.com/infobyte/faraday/tarball/master)
-* Commits RSS feed: https://github.com/infobyte/faraday/commits/master.atom
-* Issue tracker: https://github.com/infobyte/faraday/issues
-* Frequently Asked Questions (FAQ): https://github.com/infobyte/faraday/wiki/FAQ
-* Mailing list subscription: https://groups.google.com/forum/#!forum/faradaysec
-* Twitter: [@faradaysec](https://twitter.com/faradaysec)
-* [Demos](https://github.com/infobyte/faraday/wiki/Demos)
-* IRC: [ircs://irc.freenode.net/faraday-dev](ircs://irc.freenode.net/faraday-dev) [WebClient](https://webchat.freenode.net/?nick=wikiuser&channels=faraday-dev&prompt=1&uio=d4)
-* Screenshots: https://github.com/infobyte/faraday/wiki/Screenshots
-* Send your ideas and suggestions here: [https://www.faradaysec.com/ideas](https://www.faradaysec.com/ideas)
+![](/images/index/faraday_images-06.png)
 
 ## Presentations
+
+<figure>
+  <img src="/images/index/presentations.png"/>
+  <figcaption>Some of the leading Security Conferences we present Faraday</figcaption>
+</figure>
 
 * Ekoparty ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
     [2010](http://vimeo.com/16516987) -

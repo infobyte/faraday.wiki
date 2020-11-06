@@ -1,9 +1,9 @@
 <a name="index"></a>
-## Index
 
-* [GTK](#gtk-client)
-* [ZSH](#zsh-client)
-* [CLI](#cli-nogui)
+!!! error "Deprecated" 
+    We announced our decision to no longer maintain Faraday Client for our customers. We want to thank you for using it and provide feedback!
+    <br>
+    See how to move into [faraday-cli](/faraday-cli/)
 
 <a name="gtk-client"></a>
 ## GTK
@@ -111,17 +111,3 @@ To import your reports, drag-and-drop them into:
     $ /home/faraday/.faraday/reports/[workspace_name]
 
 Faraday will parse your reports and upload the information extracted from them.
-
-[ [index] ](#index)
-
-<a name="cli-nogui"></a>
-## CLI
-
-It's possible to use Faraday in Command-Line Interface (CLI) mode, allowing you to process your reports in batch. So lets say you want to process the XML output of an **nmap** scan located in ```/tmp/nmap_scan.xml``` and send the results to a workspace called **project_one**. The way to do it using CLI mode would be to run:
-
-```
-$ faraday-client --cli --workspace project_one --report /tmp/nmap_scan.xml
-```
-
-NOTE: the workspace has to already exist for the command to work.
-

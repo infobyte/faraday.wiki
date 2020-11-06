@@ -3,7 +3,8 @@ The recommended way to run Faraday using SSL is through NGINX.
 
 #### Installing NGINX
 
-You can find a detailed guide on how to install it in the [official NGINX documentation](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/).
+You can find a detailed guide on how to install it in the [official NGINX documentation]
+
 
 #### Configurating Faraday to use NGINX
 
@@ -28,11 +29,11 @@ In order to generate self signed certificates, run the following command:
 
 Be sure to type the Common Name of this certificate. If you don't type a Common Name, then Faraday GTK will not be launched.
 
-For further information about certificates, follow this [link](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04).
+For further information about certificates, follow this [link].
 
 #### Sample Configuration Files
 
-Below you can find both sample config files for NGINX. You can use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
+First, replace your nging.conf file with the following configuration example:
 
 ```nginx
     # /etc/nginx/nginx.conf
@@ -74,30 +75,51 @@ http {
 }
 ```
 
+Below you can find a sample config file for NGINX. Use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
+
 ```nginx
-    # /etc/nginx/sites-available/faraday
+    # /etc/nginx/sites-enabled/faraday
+
+# Expires map
+map $sent_http_content_type $expires {
+    default                    off;
+    text/html                  max;
+    text/css                   max;
+    application/javascript     max;
+    ~image/                    max;
+}
 
 server {
-    listen 443 ssl;
-    listen [::]:443 ssl ipv6only=on;
     server_name {__your_server_name__};
-    client_max_body_size 50M;
+    listen 443 ssl http2;
+    listen [::]:443 ssl ipv6only=on;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
+    add_header X-XSS-Protection "1; mode = block";
+    add_header X-Frame-Options "SAMEORIGIN";
+    add_header X-Content-Type-Options nosniff;
+    client_max_body_size 250M;
+
+    ssl on;
     ssl_session_cache shared:SSL:50m;
     ssl_certificate           /etc/ssl/certs/nginx.crt;
     ssl_certificate_key       /etc/ssl/private/nginx.key;
 
     location / {
-        proxy_pass http://localhost:5985/;
+        alias /opt/faraday/lib/python3.8/site-packages/faraday/server/www/;
+    }
+    location /_api/ {
+        proxy_pass http://localhost:5985/_api/;
         proxy_redirect http:// $scheme://;
+        proxy_read_timeout 600;
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Ssl on;
     }
-
     location /websockets {
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_pass http://localhost:9000/websockets;
         proxy_http_version 1.1;
+        proxy_pass http://localhost:9000/websockets;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "upgrade";
     }
@@ -115,20 +137,18 @@ server {
 ```
 
 
-### Troubleshooting
+!!!info "Troubleshooting"
+    To ensure that the issue is not with your certificates, test from the command line using
 
-To ensure that the issue is not with your certificates, test from the command line using
+        $ curl -k -v https://127.0.0.1:5984/
 
-    $ curl -k -v https://127.0.0.1:5984/
+    You can test your certificates separately using:
 
-You can test your certificates separately using:
+        $ openssl s_server -key <keyfile> -cert <certfile> -www
 
-    $ openssl s_server -key <keyfile> -cert <certfile> -www
+    Make sure that when you create the certificate the commonName field contains the name of your domain.
 
-
-Make sure that when you create the certificate the commonName field contains the name of your domain.
-
-If for any chance you get an error stating "SSL certificate validation failure" when running GTK, re-generate the certificate and run again.
+    If for any chance you get an error stating "SSL certificate validation failure" when running GTK, re-generate the certificate and run again.
 
 ### Websocket SSL setup
 
@@ -156,14 +176,22 @@ For example, with the following CA chain:
 Root CA (root.crt) -> intermediate CA (intermediate.crt) -> server cert (server.crt)
 
 Take all the three certs in PEM format and append all in one file:
-
+```
 touch bundle.crt
-
+```
+```
 cat root.crt >> bundle.crt
-
+```
+```
 cat intermediate.crt >> bundle.crt
-
+```
+```
 cat server.crt >> bundle.crt
+```
 
 Execute faraday:
+```
 faraday-client --cert bundle.crt
+```
+[official NGINX documentation]:https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
+[link]:https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-18-04

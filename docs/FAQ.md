@@ -14,6 +14,9 @@
 * [What version am I using?](#faraday-version)
 * [What if I want to add a Vulnerability manually?](#adding-manually)
 * [How do I bind Faraday to 0.0.0.0?](#0.0.0.0)
+* [Where are my credentials?](#where-are-my-credentials)
+* [I lose my credentials?](#i-lose-my-credentials)
+
 
      
 **Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)**
@@ -46,7 +49,7 @@ Yes, we have a Community version which is totally free, you can [download it fro
 
 <a name="plugins"></a>
 ### Does Faraday have collaboration tools? 
-Faraday supports over 70 tools. Full plugin list available [here](https://github.com/infobyte/faraday/wiki/PluginList).
+Faraday supports over 70 tools. Full plugin list available [here](/plugin-list).
 
 <a name="supported-platforms"></a>
 ### Which platforms are supported?
@@ -107,6 +110,53 @@ Just go to ```/home/faraday/.faraday/config/server.ini``` and inside the ```[far
 
 Restart Faraday Server if you had it running. That's it!
 
-  
+<a name="credentials"></a>
+### Where are my credentials?
+When installing Faraday you run the following command:
 
-Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)
+```
+faraday-manage initdb
+```
+
+and get your credentials on the terminal (something like this):
+
+```
+username: faraday
+password: a7e8d3seWqy5
+```
+If you don't remember this, below, you can see how to re-generate them.
+
+<a name="lose-credentials"></a>
+### I lose my credentials
+
+If during the instalation you forget to store or keep your credentials, don't worry, you can either create a new admin user or change the default admin user:
+
+Change **faraday** default admin user (enter the new password):
+```
+$ faraday-manage change-password
+```
+```
+    Username: faraday
+    Password:
+    Repeat for confirmation:
+    Password changed succesfully
+```
+
+Create a new admin user (Only for paid users):
+```
+$ faraday-manage create-superuser
+```
+```
+    Username: admin
+    Email: admin@example.com
+    Password:
+    Repeat for confirmation:
+    User admin created successfully!
+```
+
+
+Is your question not listed here? 
+
+Generate a support ticket to get aid from [our Help Desk staff](https://support.faradaysec.com/portal/en/newticket).
+
+If you are using Faraday community, you can reach us by using [our GitHub issues page](https://github.com/infobyte/faraday/issues).

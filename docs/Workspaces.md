@@ -1,14 +1,13 @@
-### Workspace
+### Workspaces
+Information is organized into various **Workspaces**. Each Workspace contains a pentest team's assignments and all the intel that is discovered.
 
 The workspaces are used to hold the information re-collected from the different tools and/ or commands used in the "actions" for each Penetration Test. Each workspace integrates all the results from pentesters from a given project in the Web console allowing you to identify and manage your information in one place.
 
 ### How to manage the Workspace
 
-To manage your workspaces you need to access [Faraday's Web Interface](https://github.com/infobyte/faraday/wiki/Status-report) and click on the **Faraday** slider menu on the right of the screen and then on **Wokspaces**
+To manage your workspaces you need to access your Faraday's Web UI (User Interface) and click on your User Name slider menu on the right top of the screen and then on **Wokspaces**
 
 ![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/workspace_menu.png)
-
-
 
 The workspaces you can see on a list, where you can create, edit or eliminate them as you wish.
 
