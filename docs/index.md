@@ -2,7 +2,7 @@
 ## Optimize your security posture by drastically reducing the time spent on executing, managing, and prioritizing.
 
 <video width="100%" controls>
-  <source src="/videos/faraday_vulnerabilitymanagement-1.mp4" type="video/mp4">
+  <source src="videos/faraday_vulnerabilitymanagement-1.mp4" type="video/mp4">
 </video>
 Faraday introduces a new concept - IPE (Integrated Penetration-Test Environment) a multiuser Penetration test IDE.
 
