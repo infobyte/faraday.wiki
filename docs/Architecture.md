@@ -1,28 +1,21 @@
 # Technical introduction 
 
-Faraday is a web application, the [Server][server] is made with python using
- Flask and the frontend is made with AngularJS (we are moving to ReactJS).
- It is deployed as a standard WSGI application. Its possible to interact
- with the Server with [Faraday client][faraday_client] and you can
- automatize tool usage with [Faraday agent][faraday_agent].
-
+Faraday is a web application, the Server is made with python using Flask and the frontend is made with AngularJS (**we are moving to ReactJS**). It is deployed as a standard WSGI application. Its possible to interact with the Server using [Faraday CLI](/faraday-cli/) and you can **automatize tool usage** with [Faraday agent][/agents/].
 
 ![Faraday architecture overview](images/architecture/Faraday_Architecture.jpg)
 
-
-
 ## Faraday Server 
 
-Faraday is accessed by a Web Browser or the [Faraday Client](#faraday-client). Both clients communicate with Faraday Server via its [REST API][api_docs]. 
+Faraday is accessed by a Web Browser or the Faraday CLI. Both clients communicate with Faraday Server via its [REST API][https://api.faradaysec.com/]. 
 
 The data is persisted within a PostgreSQL database, processed with python libraries as SQLAlchemy and Marshmallow.
 
-The server has other main components as the Report Processor, or the Websocket Server. The latter provides information to the Client, and the [Agents](#faraday-agent).
+The server has other main components as [the Report Processor](/Executive-Report/), or the Websocket Server. The latter provides information to the CLI and the Agents.
 
-## Faraday Client 
+## Faraday CLI
 
-[Faraday client][faraday_client] provides an interface for interacting with a terminal that allows the user to execute commands which results will be loaded inside Faraday Server. 
-The Client also allows the user to upload tool reports, create workspaces and configure [Faraday Plugins][faraday_plugins]
+Faraday CLI provides an interface for interacting with a terminal that allows the user to execute commands which results will be loaded inside Faraday Server. 
+The CLI also allows the user to upload tool reports, create workspaces and configure your instance.
 
 ## Faraday Agent 
 

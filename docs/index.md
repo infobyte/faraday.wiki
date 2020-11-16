@@ -1,10 +1,9 @@
 # Rethink vulnerability management
 ## Optimize your security posture by drastically reducing the time spent on executing, managing, and prioritizing.
 
-<video width="100%">
+<video width="100%" controls>
   <source src="/videos/faraday_vulnerabilitymanagement-1.mp4" type="video/mp4">
 </video>
-
 Faraday introduces a new concept - IPE (Integrated Penetration-Test Environment) a multiuser Penetration test IDE.
 
 Designed for:
@@ -18,7 +17,7 @@ Designed for:
 
 Faraday was made to let you take advantage of the available tools in the community in a truly multiuser way.
 
-Designed for simplicity, users should notice no difference between their own terminal application and [the one included in Faraday](/faraday-cli/). Developed with a specialized set of functionalities, users improve their own work. Do you remember the last time you programmed without an IDE? 
+Designed for simplicity, users should notice no difference between their own terminal application and [the one included in Faraday](faraday-cli/). Developed with a specialized set of functionalities, users improve their own work. Do you remember the last time you programmed without an IDE? 
 
 > What IDEs are to programming, Faraday is to pentesting.
 
@@ -30,7 +29,7 @@ Faraday crunches the data you load into different visualizations that are useful
 
 ## Getting Started!
 
-Check out our documentation for detailed information on **[how to install Faraday](/requirements)** in all of our supported platforms.
+Check out our documentation for detailed information on **[how to install Faraday](requirements/)** on all of our supported platforms.
 
 ## Integrate and prioritize
 
@@ -45,7 +44,7 @@ You feed data to Faraday from your favorite tools through Plugins. Right now the
 ## Actionable reporting and Vulnerability templates
 Every company has a different approach to reporting. Faraday provides a way for companies to export their data into their own compliance-ready formats.
 
-![](/images/index/img_desktop_report.png)
+![](images/index/img_desktop_report.png)
 
 **Vulnerability Templates**
 Quickly fill out the gaps in your vulnerability data with Templates from your personalized Knowledge Base.
@@ -54,7 +53,7 @@ Quickly fill out the gaps in your vulnerability data with Templates from your pe
 An interface built around collaboration and simplicity: manage, tag, prioritize with ease.
 
 **Faraday Client**
-Our Shell allow you to upload results while pentesting actively.
+Our Shell allows you to upload results while pentesting actively.
 
 ## Custom Workflows and seamless Deduplication
 
@@ -70,20 +69,19 @@ Synchronize your favorite ticketing systems (JIRA, GitLab, ServiceNow, SolarWind
  
 We are continuously adding new integrations based on customer requests.
 
-![](/images/index/integrate-gitlab.png)
+![](images/index/integrate-gitlab.png)
 
 ## Easy-to-use REST API
 
 Leverage our REST API to scale your own strategy by directly accessing integrations, analytics capabilities, and reporting depending on your needs.
 
-![](/images/index/faraday_images-06.png)
+![](images/index/faraday_images-06.png)
 
 ## Presentations
 
-<figure>
-  <img src="/images/index/presentations.png"/>
-  <figcaption>Some of the leading Security Conferences we present Faraday</figcaption>
-</figure>
+| ![space-1.jpg](images/index/presentations.png) | 
+|:--:| 
+| *Some of the leading Security Conferences we present Faraday* |
 
 * Ekoparty ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
     [2010](http://vimeo.com/16516987) -

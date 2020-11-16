@@ -40,7 +40,6 @@ nav:
         - Users: Users.md
         - Executive Reports: Executive-Report.md
     - Using Faraday:
-        - KB Vuln Template: Vulnerability-Templates-(KB).md
         - Arch: Architecture.md
         - API:
             - API Client2: Client's-API.md
@@ -61,6 +60,8 @@ nav:
             - ServiceNow: integration-servicenow.md
             - LDAP: LDAP.md
             - 2nf Factor: 2-Factor-Authentication.md
+        - KB Vuln Template: Vulnerability-Templates-(KB).md
+        - Scripts: Scripts.md
         - Workflow:
             - Agents: agents.md
             - Faraday Dispatcher: faraday-dispatcher.md
@@ -109,5 +110,6 @@ extra:
 extra_javascript:
     - https://unpkg.com/mermaid@8.5.1/dist/mermaid.min.js
 extra_css:
-    - css/faraday_doc.css
+    - stylesheets/faraday_doc.css
+    - stylesheets/hover.css
     - https://unpkg.com/mermaid@8.5.1/dist/mermaid.css

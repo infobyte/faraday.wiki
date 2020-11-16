@@ -4,7 +4,7 @@ Use faraday directly from your favorite terminal
 === "Install from source"
 
     ```shell
-    git clone git@gitlab.com:faradaysec/images/faraday-cli/.git && cd faraday-cli && pip install .
+    git clone git@gitlab.com:faradaysec/faraday-cli.git && cd faraday-cli && pip3 install .
     ```
 
 === "Install from pip"
