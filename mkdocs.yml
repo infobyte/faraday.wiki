@@ -23,7 +23,6 @@ nav:
             - Faraday Server v3.12: Faraday Server v3.12.md
             - Faraday Client v3.11: Faraday Server v3.11.md
     - Install:
-        - System Requirements: requirements.md
         - Installation Faraday Server:
             - Linux: Install-guide-Linux.md
             - PyPI/GitHub: Install-guide-pypigithub.md
@@ -37,6 +36,7 @@ nav:
         - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
         - Backup: Backup.md
+        - System Requirements: requirements.md
     - First Steps:
         - First Steps: First-Steps.md
         - Workspace: Workspaces.md
