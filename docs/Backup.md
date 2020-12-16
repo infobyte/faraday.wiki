@@ -8,23 +8,33 @@ Remember to do a backup of this directory of the user running faraday-server.
 
 In order to create a backup for your database, follow these steps:
 
-1. Turn off the Faraday Client and Faraday Server.
+1. Stop Faraday Server.
+```
+sudo service faraday-service stop
+```
 
 2. In order to backup your Faraday database, execute the PostgreSQL tool:
 ```
-pg_dump faraday > backup_file
+sudo pg_dump faraday > backup_file
 ```
 - Where _faraday_ is the default name of Faraday's database and _backup_file_ is the file where the pg_dump will save your data.
 
-3. Restart the Faraday Server and Faraday Client (in that order).
+3. Start the Faraday Server
+```
+sudo service faraday-service start
+```
 
 ### Database restore
 
-To restore a previously created backup turn again Faraday Client and Faraday Server off and execute:
+To restore a previously created backup turn again Faraday Server off and execute:
 ```
-psql faraday < backup_file
+sudo service faraday-service stop
+sudo psql faraday < backup_file
+sudo service faraday-service start
 ```
 
-**Remember**: To restore the backup you need to have the database empty.
+!!! info ""
+    **Remember**  
+    To restore the backup you need to have the database empty.
 
-To check more information about PostgreSQL you can follow this [link](https://www.postgresql.org/docs/9.1/static/backup-dump.html).
+For more information about PostgreSQL Backup follow this <a href="https://www.postgresql.org/docs/12/backup-dump.html" target="_blank">link</a>

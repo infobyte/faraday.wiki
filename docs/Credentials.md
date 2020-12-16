@@ -1,7 +1,7 @@
-One of the big goals in every internal pentest is gathering service credentials to log in to a host, escalate privileges and pivot. Save all the found data in Faraday's  and see it in our Credentials View!
+One of the big goals in every pentest is gathering credentials to login into a host or application, escalate privileges and pivot
+To colaborate between pentesters, save them in Faraday Credentials view
 
-### Credentials
-When you go to the Manage/Credentials View you will see all the credentials you have for every target on that workspace:
+When you go to Credentials view in the `Manage` section you will see all the credentials you have for every target on that workspace
 
 ![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/credentials/general_view.png)
 

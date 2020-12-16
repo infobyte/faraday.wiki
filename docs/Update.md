@@ -7,18 +7,27 @@ Faraday will be installed as a service if you use .deb or .rpm.
  
 **To update Faraday, please follow these instructions:**
 
-Download the .deb or .rpm lastest Server or Client **paid** version from the [Customer Portal] or comunnity version from our [Github].
+Download the latest .deb or .rpm Faraday Server Installer  
+**Professional/Corporate** version from the [Faraday Portal]   
+Community version from our [GitHub]
 
 Run:
 ```
-$ apt install ./faraday-XX.deb or $ yum install ./faraday-XX.rpm
+sudo service faraday-server stop
+```
+```
+sudo apt install ./faraday-amd64.deb
+```
+or
+```
+sudo yum install ./faraday-amd64.rpm
 ```
 
 In order for the update to work, these steps must be followed in every instance of Faraday.
 
 Once you have updated Faraday, you can take a look at Faraday Server's status by running:
 ```
-$ service faraday-server status
+sudo service faraday-server status
 ```
 
 ## Updating from Faraday v3.8.1 or lower
@@ -29,8 +38,8 @@ As now you're able to install Faraday Server and Faraday Client from a separate 
 
 In order to uninstall Faraday Client, run the following command:
 ```
-$ sudo apt remove faraday-client
+sudo apt remove faraday-client
 ```
 [instructions below]:#updating-from-faraday-v381-or-lower
-[Customer Portal]:http://portal.faradaysec.com/
-[Github]:https://github.com/infobyte/faraday/releases
+[Faraday Portal]:https://portal.faradaysec.com/
+[GitHub]:https://github.com/infobyte/faraday/releases
