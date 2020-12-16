@@ -1,6 +1,6 @@
 You can manage your **Hosts** and their associated **Services** by accessing the Hosts View in the `Manage` section through the [Faraday Web UI](http://localhost:5985/).
 
-## How to manage Hosts 
+## How to Manage Hosts 
 ![](images/hosts-services/host_list.png)
 
 ### Create a Host

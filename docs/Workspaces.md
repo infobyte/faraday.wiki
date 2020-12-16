@@ -2,7 +2,7 @@ Information is organized into various **Workspaces**. Each Workspace contains a 
 
 The workspaces are used to hold the information re-collected from the different tools and/ or commands used in the "actions" for each Penetration Test. Each workspace integrates all the results from pentesters from a given project in the Web console allowing you to identify and manage your information in one place.
 
-### How to manage Workspaces
+## How to Manage Workspaces
 
 To manage your workspaces you need to access your **Faraday Web UI** and click on your User Name slider menu on the right top of the screen and then on **Wokspaces**
 

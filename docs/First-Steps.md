@@ -6,7 +6,7 @@ First, navigate to <a href="http://localhost:5985/" target="_blank">Faraday Web 
 
 ![](images/first-step/login.png)
 
-[Where are my credentials?](FAQ/#where-are-my-credentials)
+[Where are my credentials?](/FAQ/#where-are-my-credentials)
 
 ## Creating a Workspace
 
