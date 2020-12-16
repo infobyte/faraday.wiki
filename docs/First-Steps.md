@@ -4,7 +4,7 @@ Now that you have installed Faraday, we will take the first steps together in th
 
 First, navigate to <a href="http://localhost:5985/" target="_blank">Faraday Web UI</a> and log in.
 
-![](/images/first-step/login.png)
+![](images/first-step/login.png)
 
 [Where are my credentials?](FAQ/#where-are-my-credentials)
 

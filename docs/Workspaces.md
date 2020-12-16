@@ -6,11 +6,11 @@ The workspaces are used to hold the information re-collected from the different 
 
 To manage your workspaces you need to access your **Faraday Web UI** and click on your User Name slider menu on the right top of the screen and then on **Wokspaces**
 
-![](/images/workspaces/menu.png)
+![](images/workspaces/menu.png)
 
 A list of workspaces and summary are displayed where you can create, edit or delete them 
 
-![](/images/workspaces/list.png)
+![](images/workspaces/list.png)
 
 ## Create a Workspace
 
@@ -23,19 +23,19 @@ From the workspaces window click on **New** button and complete below
 * Scope 
 * Users Permission 
 
-![](/images/workspaces/new.png)
+![](images/workspaces/new.png)
 
 ## Edit a Workspace
 
 From the workspace window select the workspace and click on **Edit** icon
 
-![](/images/workspaces/edit.png)
+![](images/workspaces/edit.png)
 
 ## Delete a Workspace
 
 From the workspaces window select the workspace and click on **Delete** trash icon
 
-![](/images/workspaces/delete.png)
+![](images/workspaces/delete.png)
 
 
 ## Read Only Workspaces 
@@ -48,7 +48,7 @@ You need click on the padlock (padlock open) to put the Workspace in write mode
 !!! info ""
     The amount of Workspaces allowed will depend on your license type, workspaces in *READ ONLY* state has not limits.    
 
-![](/images/workspaces/activation.png)
+![](images/workspaces/activation.png)
 
 
 ## Active Workspaces 
@@ -58,4 +58,4 @@ You need click on the padlock (padlock open) to put the Workspace in write mode
     If you click on the green **ACTIVE** icon of a workspace, it will disapear from the list, basically making it **Archived**  
     You need to click **Show archived** to displayed them, click on **ACTIVE** icon again to work on them
 
-![](/images/workspaces/archived.png)
+![](images/workspaces/archived.png)

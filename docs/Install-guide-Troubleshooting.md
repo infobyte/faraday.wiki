@@ -18,7 +18,7 @@ If you're getting the following error:
 Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-install-mkj8d84u/psycopg2/
 ```
 
-You never install PostgreSQL before, you must install it first, by doing this:
+If you never install PostgreSQL before, you must install it first, by doing this:
 
 ```
 sudo apt install postgresql-12

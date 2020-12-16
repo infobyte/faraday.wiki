@@ -1,12 +1,12 @@
 To view a full list of yours findings you can access the **Vulns** view under `Manage`
 
-![](/images/status_report/status_report.png)
+![](images/status_report/status_report.png)
 
 The Vulns View provides several options including vulnerability search, filtering and management
 
 Personalize this view by adding columms on the left side or removing columns with the **x** in the table  
 
-![](/images/status_report/columns.png)
+![](images/status_report/columns.png)
 
 These changes will be persisted in your browser from session to session, so you only have to apply them once
 
@@ -17,7 +17,7 @@ You can upload a scan report of your favorite tool to Faraday and have a nice lo
 
 In order to upload a report to Faraday, follow these instructions:
 
-* Click on the button that has a cloud shape  ![](/images/status_report/upload_report.png)
+* Click on the button that has a cloud shape  ![](images/status_report/upload_report.png)
 * Click on **Select File** in order to select the report that you are going to upload
 * Once you have selected the report, click on **Upload File** and your file will be uploaded
 * Refresh the view with the top bar refresh icon
@@ -25,11 +25,11 @@ In order to upload a report to Faraday, follow these instructions:
 ### Create a Vulnerability
 To create vulnerabilities manually, you can go to the Vulns View page and click the **New** button at the top left corner. You should see a dialog similar to this:
 
-![](/images/status_report/new_vuln.png)
+![](images/status_report/new_vuln.png)
 
 The image above shows the tab **Hosts** that allows you to select the target of your vulnerability. To specify the name and description of your vulnerability, you can click on the second tab named **General**
 
-![](/images/status_report/new_vuln_general.png)
+![](images/status_report/new_vuln_general.png)
 
 You also have another tabs in order to add more information to your vulnerability:
 
@@ -47,44 +47,44 @@ You can edit the vulnerabilities that you have created or imported. You have mul
 #### From Vuln Preview
 You can see a preview of the vulnerability by click on the vuln's name. From here you can edit your vulnerability and it will be saved automatically.
 
-![](/images/status_report/vuln_preview.png)
+![](images/status_report/vuln_preview.png)
 
 As you can see in the image above, there is a new tab named **Comments** where you can leave comments and mention other users to notify them about important events in real time. For more information about Comments, you can check its [here](/Comments)
 
 #### Edit Button
 When you select a vulnerability with a tick, the **Edit** icon (next to trashcan) will be enable and also a drop-box will be displayed for more actions
 
-![](/images/status_report/edit_button_enable.png)
+![](images/status_report/edit_button_enable.png)
 
 If you click on the **Edit** icon itself, the vulnerability edit mode will open
 
-![](/images/status_report/edit_button.png)
+![](images/status_report/edit_button.png)
 
 Once you finish updating click on **OK** at the end
 
-![](/images/status_report/edit_vuln.png)
+![](images/status_report/edit_vuln.png)
 
 #### Edit Multiple Vulnerabilities
 You can edit multiple vulnerabilities with just one click. Next to the edit button, you will find an arrow that will show a dropdown with the multiple values that you can edit at once or actions like, Create vulnerability templates (KB)
 
-![](/images/status_report/edit_multiple_vulns.png)
+![](images/status_report/edit_multiple_vulns.png)
 
 ## Delete Vulnerabilities
 Select one or more vulnerabilities and click **Delete** icon
 
-![](/images/status_report/delete_vulns.png)
+![](images/status_report/delete_vulns.png)
 
 
 ## Grouping Vulnerabilities
 To group vulnerabilities by field you can use the **Group By** button. After the vulns are grouped you can select them for easy batch editing.
 
-![](/images/status_report/vulns_group_by.png)
+![](images/status_report/vulns_group_by.png)
 
 
 ## Confirmed Vulnerabilities
 You can filter your vulnerabilities by confirmed, unconfirmed or all by clicking on the **All** button:
 
-![](/images/status_report/confirmed_vulns.png)
+![](images/status_report/confirmed_vulns.png)
 
 
 ## Search and Filter Vulnerabilities
@@ -104,7 +104,7 @@ In order to perform a search by one field, follow these steps:
 
 Examples:
 
-![](/images/status_report/search.png)
+![](images/status_report/search.png)
 
 You can also click on blue fields of the vulnerablity like Service, Hostnames, Target, Owner, etc to trigger a search on the specific field
 
@@ -119,8 +119,8 @@ To perform a search, follow the next steps:
 
 Examples:
 
-![](/images/status_report/search_many.png)
-![](/images/status_report/search_or_many.png)
+![](images/status_report/search_many.png)
+![](images/status_report/search_or_many.png)
 
 ### Filter Fields
 Now, let's take a look at which fields are available for filtering with an example. All of them are searched through the search field.

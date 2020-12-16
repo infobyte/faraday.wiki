@@ -2,11 +2,11 @@ Faraday's Dashboard contains a summary of all data within a Workspace. Each box 
 
 When you create a new **Workspace** an empty dashboard will look as below 
 
-![](/images/dashboard/dashboard-empty.png)
+![](images/dashboard/dashboard-empty.png)
 
 Once you start adding data by importing scans, running tools, etc, it will be like this
 
-![](/images/dashboard/dashboard-full.png)
+![](images/dashboard/dashboard-full.png)
 
 Let's see in more detail the functionality and information displayed in the dashboard
 
@@ -15,14 +15,14 @@ Let's see in more detail the functionality and information displayed in the dash
 Top left corner next to **F** you can see the current Workspace, click on it and
 a drop-list will be displayed to switch between Workspace quickly
 
-![](/images/dashboard/dashboard-switch-ws.png)
+![](images/dashboard/dashboard-switch-ws.png)
 
 ## Top Bar
 You can navigate between different section of Faraday  
-![](/images/dashboard/dashboard-top-bar.png)
+![](images/dashboard/dashboard-top-bar.png)
 
 There are also 4 icons at the end (left to right)  
-![](/images/dashboard/dashboard-top-icon.png)  
+![](images/dashboard/dashboard-top-icon.png)  
 **Refresh**  
 Reload information and charts manually  
 **Workspace Settings**   
@@ -39,45 +39,45 @@ Percentage of time spend using Workspace settings (start/end date)
 and pie charts for vulnerabilies by `Severity` and `Status` also total counters
 of vulnerabilities by `Severity` included
 
-![](/images/dashboard/dashboard-progress.png)
-![](/images/dashboard/dashboard-vulns-cnt.png)
+![](images/dashboard/dashboard-progress.png)
+![](images/dashboard/dashboard-vulns-cnt.png)
     
 ## Activity Feed
 Users and actions with results performed on the workspace for quickly seeing the
 progress been made on the workspace
 
-![](/images/dashboard/dashboard-activity.png)
+![](images/dashboard/dashboard-activity.png)
 
 ## Last Vulnerabilities 
 Quick list of latest vulnerabilities added into the workspace
 
-![](/images/dashboard/dashboard-last-vulns.png)
+![](images/dashboard/dashboard-last-vulns.png)
 
 ## Service Report
 A counter view of `Services` found in the workspace
 
-![](/images/dashboard/dashboard-service.png)
+![](images/dashboard/dashboard-service.png)
 
 ## Workspace Summary
 An overall summary of Hosts, Services and Vulnerabilties found so far
 
-![](/images/dashboard/dashboard-summary.png)
+![](images/dashboard/dashboard-summary.png)
 
 ## Hosts
 List of `Hosts` and `Services` currently in the workspace including `OS` type,
 there is also a link to _shodan.io_ website of each hosts
 
-![](/images/dashboard/dashboard-hosts.png)
+![](images/dashboard/dashboard-hosts.png)
 
 ## Command History
 A detail table of command executed on Faraday by each user including duration
 
-![](/images/dashboard/dashboard-command.png)
+![](images/dashboard/dashboard-command.png)
 
 ## Timeline
 Amount of vulnerabilties added by each users by time
 
-![](/images/dashboard/dashboard-timeline.png)
+![](images/dashboard/dashboard-timeline.png)
 
 ## Tags
 
@@ -87,4 +87,4 @@ Amount of vulnerabilties added by each users by time
 The Vulns view allow to add `Tags` to each vulnerability, this are displayed on
 size-by-amount type graph
 
-![](/images/dashboard/dashboard-tags.png)
+![](images/dashboard/dashboard-tags.png)
