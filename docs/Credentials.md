@@ -18,7 +18,7 @@ and select a host and complete the form as the following image
 ### From Host view
 In the hosts view you have a special column that says credentials and has a number with the amount of credentials you have already created. Click on that number.
 
-![](images/hosts&services/hosts_view.png)
+![](images/hosts-services/hosts_view.png)
 
 Next just click on the New button 
 
