@@ -174,4 +174,4 @@ Now you can direct your browser to http://172.17.0.2:5985/_ui/
 
 We highly recommend you to check our [First Steps] guide.
 
-[First Steps]:/First-Steps
+[First Steps]:../First-Steps

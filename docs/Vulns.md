@@ -13,7 +13,7 @@ These changes will be persisted in your browser from session to session, so you 
 There many different ways to add vulnerabilities into Faraday, create them manually, import scan reports, with sopported tools, Faraday Agents or using Faraday API
 
 ### Import Scan Reports
-You can upload a scan report of your favorite tool to Faraday and have a nice look at your findings through the Vulns View. You can see a list of the tools that Faraday supports by clicking on this [link](/Plugin-List#list)
+You can upload a scan report of your favorite tool to Faraday and have a nice look at your findings through the Vulns View. You can see a list of the tools that Faraday supports by clicking on this [link](../Plugin-List#list)
 
 In order to upload a report to Faraday, follow these instructions:
 
@@ -37,7 +37,7 @@ You also have another tabs in order to add more information to your vulnerabilit
 
 * **Evidence**: allows you to add an evidence to the vulnerability. It can be a PNG or JPG image
 
-* **Custom Fields**: allows you to add information to a field that you have created. For more information about Custom Fields, you can check its [here](/Custom-Fields)
+* **Custom Fields**: allows you to add information to a field that you have created. For more information about Custom Fields, you can check its [here](../Custom-Fields)
 
 Make sure you select a host (and a service if the vulnerability applies to it), a name and a description. **These fields are mandatory to create a vulnerability**
 
@@ -49,7 +49,7 @@ You can see a preview of the vulnerability by click on the vuln's name. From her
 
 ![](images/status_report/vuln_preview.png)
 
-As you can see in the image above, there is a new tab named **Comments** where you can leave comments and mention other users to notify them about important events in real time. For more information about Comments, you can check its [here](/Comments)
+As you can see in the image above, there is a new tab named **Comments** where you can leave comments and mention other users to notify them about important events in real time. For more information about Comments, you can check its [here](../Comments)
 
 #### Edit Button
 When you select a vulnerability with a tick, the **Edit** icon (next to trashcan) will be enable and also a drop-box will be displayed for more actions
@@ -85,6 +85,32 @@ To group vulnerabilities by field you can use the **Group By** button. After the
 You can filter your vulnerabilities by confirmed, unconfirmed or all by clicking on the **All** button:
 
 ![](images/status_report/confirmed_vulns.png)
+
+
+## Tags
+
+!!! info ""
+    **Profesional & Corporate** version only
+
+Tags allow you to organize your vulnerabilities by letting you make and edit categories: environment, technology, state, language, projects, etc  
+You can also use Tags for **Reports**, allowing you to filter which vulnerablities you want to generate a report for
+
+### How to Tag Vulnerabilities
+Select the vulnerabilities that you want to tag (for example those that have to do with SSL protocol)
+
+![](images/status_report/vulns_selected.png)
+
+Click on the "Tags" icon 
+![](images/status_report/tags_icon.png)
+
+Put a name like **SSL** or select from existing tags (you can use multiple tags) and click OK
+
+![](images/status_report/add_tags.png)
+
+Now the vulnerabiliy has tags that you can use for filtering, searching or reporting
+
+![](images/status_report/vuln_tagged.png)
+
 
 
 ## Search and Filter Vulnerabilities
@@ -123,7 +149,7 @@ Examples:
 ![](images/status_report/search_or_many.png)
 
 ### Filter Fields
-Now, let's take a look at which fields are available for filtering with an example. All of them are searched through the search field.
+Now, let's take a look at which fields are available for filtering with an example. All of them are searched through the search field
 
 * name:"TCP timestamps"
 * description:"Vulnerability testing"
@@ -150,5 +176,7 @@ Now, let's take a look at which fields are available for filtering with an examp
 !!! info ""
     **Profesional & Corporate** version can also search by Tags:
 
-* tags:"internal"
+From the Vulns view you will be able to find the information using the `tags` parameter  
+For example: **tags:"ssl"** as shown in the image below
 
+![](images/status_report/search_tags.png)

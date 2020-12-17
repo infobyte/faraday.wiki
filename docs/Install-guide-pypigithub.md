@@ -8,7 +8,6 @@ In order to install Faraday Community version, you can use pip to install Farada
     source faraday_venv/bin/activate
     ```
 
-<a name="pypi"></a>
 ## Installation from PyPI
 
 You can install Faraday from PyPI by running the following command:
@@ -17,7 +16,6 @@ You can install Faraday from PyPI by running the following command:
 pip3 install faradaysec
 ```
 
-<a name="git-repo"></a>
 ## Installation from GitHub 
 
 First, clone the repository:
@@ -36,13 +34,12 @@ Install Faraday:
 pip3 install .
 ```
 
-<a name="after-install"></a>
 ## After Installation
 
 Once the installation is completed, make sure you have a PostgreSQL (local or [remote])
 
 Then initialize Faraday DB  
-This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday WebUI</a> and change it
+This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it
 ```
 faraday-manage initdb
 ```
@@ -54,6 +51,6 @@ faraday-server
 
 We highly recommend you to check our [First Steps] guide.
 
-[remote]:/Remote-PostgreSQL
+[remote]:../Remote-PostgreSQL
 [virtualenv]:https://virtualenv.pypa.io/en/latest/installation.html
-[First Steps]:/First-Steps
+[First Steps]:../First-Steps

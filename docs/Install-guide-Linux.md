@@ -1,5 +1,3 @@
-<a name="linux"></a>
-
 ### Ubuntu/Debian/Kali/CentOS/RedHat
 
 1. Install PostgreSQL >= **9.6** (local or [remote])  
@@ -27,7 +25,7 @@ sudo usermod -aG faraday $USER
 ```
 
 5. Initialize PostgreSQL (first time only)   
-   This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday WebUI</a> and change it  
+   This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
 ```
 sudo faraday-manage initdb
 ```
@@ -44,5 +42,5 @@ sudo systemctl start faraday-server
 
 We highly recommend you to check our [First Steps] guide.
 
-[remote]:/Remote-PostgreSQL
-[First Steps]:/First-Steps
+[remote]:../Remote-PostgreSQL
+[First Steps]:../First-Steps

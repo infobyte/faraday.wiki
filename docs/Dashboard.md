@@ -26,7 +26,7 @@ There are also 4 icons at the end (left to right)
 **Refresh**  
 Reload information and charts manually  
 **Workspace Settings**   
-Will open the [Workspace Edit](/Workspaces/#edit-a-workspace) View  
+Will open the [Workspace Edit](../Workspaces/#edit-a-workspace) View  
 **User Notifications**      
 The icon will change when another user add `@your_username` in Vulnerabilities Comment fields
 **Confirmed Vulnerabilties Only**  

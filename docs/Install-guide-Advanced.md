@@ -1,4 +1,3 @@
-<a name="Nix"></a>
 ## Installation with Nix
 
 Before installing Faraday, we need to install Nix so Faraday runs with it
@@ -42,4 +41,4 @@ faraday-server
 
 We highly recommend you to check our [First Steps] guide.
 
-[First Steps]:/First-Steps
+[First Steps]:../First-Steps

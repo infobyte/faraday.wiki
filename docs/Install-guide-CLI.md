@@ -6,9 +6,6 @@
     source faraday-cli_venv/bin/activate
     ```
 
-<a name="cli"></a>
-
-<a name="git-cli"></a>
 ## Installation from GitHub 
 
 First, clone the repository:
@@ -30,4 +27,4 @@ pip3 install .
 We highly recommend you to check our [first steps] guide.
 
 [virtualenv]:https://virtualenv.pypa.io/en/latest/installation.html
-[first steps]:/First-Steps/
+[first steps]:../First-Steps/

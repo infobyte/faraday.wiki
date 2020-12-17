@@ -8,8 +8,8 @@ Faraday will be installed as a service if you use .deb or .rpm.
 **To update Faraday, please follow these instructions:**
 
 Download the latest .deb or .rpm Faraday Server Installer  
+Community Edition from our [GitHub]
 **Professional/Corporate** version from the [Faraday Portal]   
-Community version from our [GitHub]
 
 Run:
 ```

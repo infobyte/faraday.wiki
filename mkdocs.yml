@@ -36,7 +36,7 @@ nav:
         - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
         - Backup: Backup.md
-        - System Requirements: requirements.md
+        - System Requirements: Requirements.md
     - First Steps:
         - First Steps: First-Steps.md
         - Workspace: Workspaces.md
@@ -46,9 +46,8 @@ nav:
             - Hosts and Services: Hosts-and-Services.md
             - Credentials: Credentials.md
             - Tasks: Tasks.md
-            - Tags: Tags.md
         - Insight:
-            - Report: Executive-Report.md
+            - Report: Report.md
             - Analysis: Analysis.md
             - Comparison: Workspace-Comparison.md
         - Operations:
