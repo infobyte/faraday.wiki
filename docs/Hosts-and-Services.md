@@ -40,7 +40,8 @@ vulnerabilites again each service
 
 !!! info ""
     At the botton of the screen you can see the section **Tools for host**   
-    This show historical tools or imported reports that add or modify the host/services details
+    This show historical details from where the Host entry was add/modified, for
+    example from a scan reports or via commands like nmap, etc
 
 ![](images/hosts-services/host_tools.png)
 
