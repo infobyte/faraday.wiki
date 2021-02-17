@@ -1,60 +1,65 @@
-## How to manage Hosts
+You can manage your **Hosts** and their associated **Services** by accessing the Hosts View in the `Manage` section through the [Faraday Web UI](http://localhost:5985/).
 
-You can manage your **Hosts** accessing the 'Manage' section through the [Faraday's Web Interface](https://github.com/infobyte/faraday/wiki/Status-report). Here you can create, edit or eliminate them as you wish.
+## How to Manage Hosts 
+![](images/hosts-services/host_list.png)
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/host_list.png)
+### Create a Host
 
-### Creating Host
+From the **Host** View, click New and fill out the form   
+The only mandatory field is `IP v4 or v6`
 
-From the host window, click New and fill out the form.
+![](images/hosts-services/host_create.png)
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/host_create.png)
+### Edit a Host
 
-### Editing Host
+From the **Host** View, click on the host IP field 
 
-From the host window, click on the host you would like to make changes:
+![](images/hosts-services/select_host.png)
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/select_host.png)
+The services list will be displayed and on the left side you click on **Edit** button to
+add or modify details (hostnames, MAC address, owned, OS, description)
 
-And then edit the fields as you wish:
+![](images/hosts-services/host_edit.png)
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/host_edit.png)
+### Delete a Host
 
-### Eliminating Hosts
+From the **Host** View, select one or more hosts and click **Delete**
 
-From the host window, select the host and click **Delete**.
+![](images/hosts-services/host_delete.png)
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/host_delete.png)
+## How to Manage Services
 
-***
+To manage services for an specific host, click on the host IP field you would like to make changes
 
-## How to manage Services
+![](images/hosts-services/select_host.png)
 
-To manage services for a specific host, select the host you would like to make changes.
+The services associated to the host will be displayed, you can also see how many
+vulnerabilites again each service
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/select_host.png)
+![](images/hosts-services/service_list.png)
 
-The services you can see on a list, where you can create, edit or eliminate them as you wish.
+!!! info ""
+    At the botton of the screen you can see the section **Tools for host**   
+    This show historical details from where the Host entry was add/modified, for
+    example from a scan reports or via commands like nmap, etc
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/service_list.png)
+![](images/hosts-services/host_tools.png)
 
+### Create a Service
 
+From the Services window, click New and fill out the form  
+`Name`, `Port` and `Protocol` fields are mandatory 
 
+![](images/hosts-services/service_new.png)
 
-### Creating Services
+### Edit a Service
 
-From the service window, click New and fill out the form.
+From the Services window, select the service and click **Edit**
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/service_new.png)
+![](images/hosts-services/service_edit.png)
 
-### Editing Service
+### Delete a Service
 
-From the service window, select the service and click **Edit**.
+From the Services window, select the service and click **Delete**
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/service_edit.png)
-
-### Eliminating Service
-
-From the service window, select the service and click **Delete**.
-
-![](https://raw.github.com/wiki/infobyte/faraday/images/hosts&services/service_delete.png)
+![](images/hosts-services/service_delete.png)

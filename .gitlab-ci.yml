@@ -43,6 +43,8 @@ pages:
       when: on_success
     - if: '$CI_COMMIT_REF_NAME == "tkt_4_move_to_mkdocs"'
       when: on_success
+    - if: '$CI_COMMIT_REF_NAME == "tkt_y2k_mkdocs_emi_update"'
+      when: on_success
 
 test_pages:
   extends: .pages_base

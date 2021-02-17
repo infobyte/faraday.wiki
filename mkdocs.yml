@@ -22,23 +22,38 @@ nav:
         - Changelogs:
             - Faraday Server v3.12: Faraday Server v3.12.md
             - Faraday Client v3.11: Faraday Server v3.11.md
-    - Installation:
-        - System Requirements: requirements.md
-        - Installation:
-            - Debian/Ubuntu/Kali: Install-guide-DBK.md
-            - CentOS/RedHat: Install-guide-RC.md
-            - Pypi/GitHub/Nix: Install-guide-PGN.md
+    - Install:
+        - Installation Faraday Server:
+            - Linux: Install-guide-Linux.md
+            - PyPI/GitHub: Install-guide-pypigithub.md
+            - MacOS: Install-guide-MacOS.md
             - Docker: Install-guide-Docker.md
-        - Remote-PostgreSQL: Remote-PostgreSQL-database-configuration.md
+            - Advanced: Install-guide-Advanced.md
+            - Troubleshooting: Install-guide-Troubleshooting.md
+        - Installation Faraday CLI:
+            - GitHub: Install-guide-CLI.md
+        - Remote PostgreSQL: Remote-PostgreSQL.md
         - NGINX (SSL Config): NGINX-Setup.md
-        - Updating: Update.md
+        - Update: Update.md
+        - Backup: Backup.md
+        - System Requirements: requirements.md
     - First Steps:
-        - First Steps: first_steps.md
+        - First Steps: First-Steps.md
         - Workspace: Workspaces.md
-        - Hosts: Hosts-and-Services.md
-        - Vulns: Vulnerability-Templates-(KB).md
-        - Users: Users.md
-        - Executive Reports: Executive-Report.md
+        - Dashboard: Dashboard.md
+        - Manage:
+            - Vulns: Vulns.md
+            - Hosts and Services: Hosts-and-Services.md
+            - Credentials: Credentials.md
+            - Tasks: Tasks.md
+        - Insight:
+            - Report: Report.md
+            - Analysis: Analysis.md
+            - Comparison: Workspace-Comparison.md
+        - Operations:
+            - Scheduling: Scheduling.md
+            - KB: Vulnerability-Templates-(KB).md
+            - Web Shell: Web-Shell.md
     - Using Faraday:
         - Arch: Architecture.md
         - API:
@@ -60,7 +75,6 @@ nav:
             - ServiceNow: integration-servicenow.md
             - LDAP: LDAP.md
             - 2nf Factor: 2-Factor-Authentication.md
-        - KB Vuln Template: Vulnerability-Templates-(KB).md
         - Scripts: Scripts.md
         - Workflow:
             - Agents: agents.md

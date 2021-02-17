@@ -1,13 +1,17 @@
 # Remote PostgreSQL configuration
 
 Faraday uses a connection string stored in /home/faraday/.faraday/config/server.ini to connect to the database.
-You can use `faraday-manage initdb` to configure a localhost database (same server as faraday runs).
+You can use `faraday-manage initdb` to configure a localhost database (same server as Faraday Server runs).
 If you opt to use a remote database you will need to create a database role, database and create the schema.
 
 ## Step 0: Install PostgreSQL
 
 ```
-apt install postgresql
+sudo apt install postgresql-12
+```
+or
+```
+sudo yum install postgresql-12
 ```
 
 ## Step 1: Configure PostgreSQL for remote connection
@@ -27,7 +31,7 @@ Add a line for the faraday-server
 host    all             all             192.168.1.2/24            md5
 ```
 
-Then, open `/etc/postgresql/9.X/main/postgresql.conf 
+Then, open `/etc/postgresql/9.X/main/postgresql.conf`
 
 Allow to listen on the interface or use `*` for all interfaces:
 
@@ -49,9 +53,9 @@ Now, create the database:
 createdb faraday
 ```
 
-## Step 3: Configure faraday server
+## Step 3: Configure Faraday Server
 
-Now on the faraday server instance, open the file `/home/faraday/.faraday/config/server.ini` and append the database configuration:
+Now on the Faraday Server instance, open the file `/home/faraday/.faraday/config/server.ini` and append the database configuration:
 
 ```
 [database]

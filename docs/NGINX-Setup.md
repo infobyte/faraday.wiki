@@ -1,31 +1,37 @@
-The recommended way to run Faraday using SSL is through NGINX.
-## NGINX
+The recommended way to run Faraday is using SSL via Nginx
+## Nginx
 
-#### Installing NGINX
+!!! info ""
+    New Faraday release 3.14 will generate ngnix configuration automatic
 
-You can find a detailed guide on how to install it in the [official NGINX documentation]
+#### Installing Nginx
 
+You can find a detailed guide on how to install nginx  in the [official Nginx documentation]
 
-#### Configurating Faraday to use NGINX
+#### Configurating Faraday to use Nginx
 
-After installing and configuring NGINX, Faraday's setup should be as follows:
+After installing and configuring Nginx, Faraday setup should be as follows:
 
 * For Faraday Server:
-  * Faraday Server on port `5985` using HTTP. You can find this configuration inside the file `~/.faraday/config/server.ini` in section **[faraday_server]**.
+  * Faraday Server on port `5985` using HTTP. You can find this configuration inside the file `/home/faraday/.faraday/config/server.ini` in section **[faraday_server]**.
   * Web UI using `https://example_domain:port/_ui`
 
 * For Faraday Client:
-  * GTK using HTTPS (`~/.faraday/config/user.xml`) and run:
+  * GTK using HTTPS (`/home/faraday/.faraday/config/user.xml`) and run:
 
-        $ faraday-client --cert path_to_cert(PEM format)
+```
+faraday-client --cert path_to_cert(PEM format)
+```
 
-**Note:** For both cases, NGINX on port `80` redirecting to HTTPS.
+**Note:** For both cases, Nginx on port `80` redirecting to HTTPS.
 
 #### Generating Certificates
 
 In order to generate self signed certificates, run the following command:
 
-    $ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/faraday.key -out /etc/ssl/faraday.crt
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/faraday.key -out /etc/ssl/faraday.crt
+```
 
 Be sure to type the Common Name of this certificate. If you don't type a Common Name, then Faraday GTK will not be launched.
 
@@ -35,9 +41,8 @@ For further information about certificates, follow this [link].
 
 First, replace your nging.conf file with the following configuration example:
 
-```nginx
-    # /etc/nginx/nginx.conf
-
+### /etc/nginx/nginx.conf
+```
 user www-data;
 worker_processes auto;
 pid /run/nginx.pid;
@@ -47,9 +52,7 @@ events {
     worker_connections 768;
 }
 
-
 http {
-
     include /etc/nginx/mime.types;
     include /etc/nginx/conf.d/*.conf;
     include /etc/nginx/sites-enabled/*;
@@ -68,19 +71,15 @@ http {
     server_name_in_redirect off;
     server_tokens off;
 
-    ssl_protocols TLSv1.2; # Dropping SSLv3, ref: POODLE
+    ssl_protocols TLSv1.2;
     ssl_prefer_server_ciphers on;
-
-    # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=773332
 }
 ```
 
-Below you can find a sample config file for NGINX. Use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
+Below you can find a sample config file for Nginx. Use this same configuration by pasting it inside the folder `/etc/nginx/sites-enabled/` and naming the file as you want.
 
-```nginx
-    # /etc/nginx/sites-enabled/faraday
-
-# Expires map
+### /etc/nginx/sites-enabled/faraday
+```
 map $sent_http_content_type $expires {
     default                    off;
     text/html                  max;
@@ -90,7 +89,7 @@ map $sent_http_content_type $expires {
 }
 
 server {
-    server_name {__your_server_name__};
+    server_name YOUR_SERVER_NAME;
     listen 443 ssl http2;
     listen [::]:443 ssl ipv6only=on;
 
@@ -124,10 +123,10 @@ server {
         proxy_set_header Connection "upgrade";
     }
 }
-server {
 
-    server_name {__your_server_name__};
-    if ($host = {__your_server_name__}) {
+server {
+    server_name YOUR_SERVER_NAME;
+    if ($host = YOUR_SERVER_NAME) {
         return 301 https://$host$request_uri;
     }
     listen 80 ;
@@ -139,20 +138,28 @@ server {
 
 !!!info "Troubleshooting"
     To ensure that the issue is not with your certificates, test from the command line using
-
-        $ curl -k -v https://127.0.0.1:5984/
+        ```
+        curl -k -v https://127.0.0.1:5984/
+        ```
 
     You can test your certificates separately using:
+        ```
+        openssl s_server -key <keyfile> -cert <certfile> -www
+        ```
 
-        $ openssl s_server -key <keyfile> -cert <certfile> -www
-
-    Make sure that when you create the certificate the commonName field contains the name of your domain.
-
-    If for any chance you get an error stating "SSL certificate validation failure" when running GTK, re-generate the certificate and run again.
+    Make sure that when you create the certificate the commonName field contains the name of your domain.  
+    If for any chance you get an error stating "SSL certificate validation failure" when running GTK, re-generate the certificate and run again.  
+    
+    If you install Faraday with PyPI or GitHub the `location /` of `/etc/nginx/sites-enabled/faraday` will be different, adjust it
+        ```
+        location / {
+                alias /opt/faraday/lib/python3.8/site-packages/faraday/server/www/;
+            }
+        ```
 
 ### Websocket SSL setup
 
-When you are using NGINX with SSL, you need to configure websockets to use the same certificate as NGINX. In order to do that, you will need add the following information to the file `/home/faraday/.faraday/config/server.ini`:
+When you are using Nginx with SSL, you need to configure websockets to use the same certificate as Nginx. In order to do that, you will need add the following information to the file `/home/faraday/.faraday/config/server.ini`:
 
 ```
 [websocket_ssl]
@@ -164,34 +171,25 @@ enabled = true
 Once you have added the information above, restart the server by running:
 
 ```
-$ systemctl restart faraday-server
+systemctl restart faraday-server
 ```
 
 ### Certificate signed with internal CA.
 
-If you are using a certificate signed by a internal CA you need follow the next steps for connect the Faraday client to the server using this certificate.
+If you are using a certificate signed by a internal CA you need follow the next steps for connect the **Faraday Client** to the server using this certificate
 
 For example, with the following CA chain:
 
 Root CA (root.crt) -> intermediate CA (intermediate.crt) -> server cert (server.crt)
 
-Take all the three certs in PEM format and append all in one file:
+Take all three certs in PEM format and append in one file:
 ```
-touch bundle.crt
-```
-```
-cat root.crt >> bundle.crt
-```
-```
-cat intermediate.crt >> bundle.crt
-```
-```
-cat server.crt >> bundle.crt
+cat root.crt intermediate.crt server.crt > bundle.crt
 ```
 
 Execute faraday:
 ```
 faraday-client --cert bundle.crt
 ```
-[official NGINX documentation]:https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
+[official Nginx documentation]:https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 [link]:https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-18-04

@@ -1,29 +1,24 @@
 
-Before you install Faraday, you should check that your server meets the system requirements. In this article we will show you what requirements your server should have.
+Before you install Faraday, check that your server meets below requirements
 
 #### Environment
 
-[PostgreSQL](https://www.postgresql.org/download/) v9.6 or higher
+[PostgreSQL](https://www.postgresql.org/download/) v9.6 or higher  
+Linux 64bits  
 
 #### Operating system
 
-You can choose from below:
-
-[Ubuntu LTS version](https://ubuntu.com/download)
-
-[Kali Linux](https://www.kali.org/downloads/)
-
-[Debian](https://www.debian.org/releases/stable/)
-
-[CentOS 8](https://www.centos.org/download/)
-
-[RedHat 7](https://developers.redhat.com/products/rhel/download)
+[Ubuntu](https://ubuntu.com/download/server)  
+[Kali](https://www.kali.org/downloads/)  
+[Debian](https://www.debian.org/releases/stable/)  
+[CentOS](https://www.centos.org/download/)  
+[RedHat](https://developers.redhat.com/products/rhel/download)  
 
 #### Specs
 &nbsp; | Minimum Requirements |
 ------------ | ------------- |
-Processor | We require a 2 Dualcore 2Ghz Intel CPU  |
-Operating System |  We recommend using Ubuntu Server (Long Term Support)  |
-RAM |  4 GB or more of RAM (8 GB recommended)  |
-Hard Disk Space | Harddrive space depends on usage, but Faraday PostgreSQL could consume an average up to 80GB.  |
-Internet | Internet connection is necessary for installation, to be able to install the software and receive updates and upgrades.  |
+Processor | We require a DualCore 2Ghz Intel/AMD CPU  |
+Operating System |  We recommend using Ubuntu Server 18.04 (LTS)  |
+RAM |  4 GB or more (8 GB recommended)  |
+Hard Disk Space | 40 GB (depends on usage, PostgreSQL could consume 80 GB)  |
+Internet | Internet connection is necessary for installation and license (Commercial) |

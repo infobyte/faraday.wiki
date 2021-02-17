@@ -2,82 +2,60 @@ Information is organized into various **Workspaces**. Each Workspace contains a 
 
 The workspaces are used to hold the information re-collected from the different tools and/ or commands used in the "actions" for each Penetration Test. Each workspace integrates all the results from pentesters from a given project in the Web console allowing you to identify and manage your information in one place.
 
-### How to manage the Workspace
+## How to Manage Workspaces
 
-To manage your workspaces you need to access your Faraday's Web UI (User Interface) and click on your User Name slider menu on the right top of the screen and then on **Wokspaces**
+To manage your workspaces you need to access your **Faraday Web UI** and click on your User Name slider menu on the right top of the screen and then on **Wokspaces**
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/workspace_menu.png)
+![](images/workspaces/menu.png)
 
-The workspaces you can see on a list, where you can create, edit or eliminate them as you wish.
+A list of workspaces and summary are displayed where you can create, edit or delete them 
 
-![workspaces](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/list.png)
+![](images/workspaces/list.png)
 
-## How to make a Workspace
+## Create a Workspace
 
-### Web UI
-From the workspaces window click on **New** and complete
+From the workspaces window click on **New** button and complete below
 
-* Workspace name
-* Description (optional)
-* Owner
+* Workspace Name
+* Description
 * Start Date / End Date
-* Scope of workspace
-* Users that can access the workspace
+* Make it public (all users can see it)
+* Scope 
+* Users Permission 
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/new.png)
+![](images/workspaces/new.png)
 
-### Faraday CLI
+## Edit a Workspace
 
-On your faraday-cli terminal, execute:
+From the workspace window select the workspace and click on **Edit** icon
 
-### Scripting
+![](images/workspaces/edit.png)
 
-This is the right way to create a Workspace from command line:
+## Delete a Workspace
 
-Inside the directory in which Faraday is installed, create a file named script.py, with the following code:
+From the workspaces window select the workspace and click on **Delete** trash icon
 
-```python
-#!/usr/bin/env python3
-from persistence.server import server
-import time
+![](images/workspaces/delete.png)
 
-server.FARADAY_UP = False
-#Change this with your Faraday server url
-server.SERVER_URL = "http://127.0.0.1:5985"
-#Change this with your Faraday server username and password
-#Not necessary for community version
-server.AUTH_USER = "YOUR_USERNAME"
-server.AUTH_PASS = "YOUR_PASSWORD"
 
-date_today = int(time.time() * 1000)
-server.create_workspace('workspacename', 'DESCRIPTION', date_today, date_today, 'CUSTOMER NAME')
-```
+## Read Only Workspaces 
 
-The see the various things you can do with scripting, take a look at [](/scripts)
+You can make a workspace *READ ONLY* from the Workspace View (padlock icon)  
+When the padlock icon is closed, the workspace became **READ ONLY**  
+Once a workspace is *READ ONLY*, you can't add/modify/delete Vulnerablities, Hosts or Services.  
+You need click on the padlock (padlock open) to put the Workspace in write mode 
 
-And now, to import xml files to your newly created workspace run this in the terminal:
-```
-faraday-client --cli --workspace workspacename -r report/tmp/nmap_scan.xml
-```
-Where:
-`workspacename`
-the name of your newly-created workspace and
-`report/tmp/nmap_scan.xml`
-the path to the xml file you want to import, which in this example is named nmap_scan.xml
+!!! info ""
+    The amount of Workspaces allowed will depend on your license type, workspaces in *READ ONLY* state has not limits.    
 
-## Editing a Workspace
+![](images/workspaces/activation.png)
 
-From the workspace window click on **Edit**
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/edit.png)
+## Active Workspaces 
 
-## Deactivating Workspaces or making them Read-Only
-You can also activate/deactivate your Workspaces and/or mark them as Read-Only. This will affect the amount of active Workspaces in your license. For example, if your license has 5 concurrent Workspaces (default Professional version) and you need an extra one and don't need a previous one, all you need to do is deactivate the old one and now you can create a new Workspace for your project.
+!!! info ""
+    **Note:**  
+    If you click on the green **ACTIVE** icon of a workspace, it will disapear from the list, basically making it **Archived**  
+    You need to click **Show archived** to displayed them, click on **ACTIVE** icon again to work on them
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/activation.png)
-
-## Deleting Workspaces
-
-From the workspaces window click on **Delete**
-
-![](https://raw.github.com/wiki/infobyte/faraday/images/workspaces/delete.png)
+![](images/workspaces/archived.png)

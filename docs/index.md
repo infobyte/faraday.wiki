@@ -21,7 +21,7 @@ Designed for simplicity, users should notice no difference between their own ter
 
 > What IDEs are to programming, Faraday is to pentesting.
 
-![GUI - Web](https://raw.github.com/wiki/infobyte/faraday/images/dashboard/dashboard.png)
+![GUI - Web](/images/dashboard/dashboard.png)
 
 Faraday crunches the data you load into different visualizations that are useful to managers and pentesters alike.
 
@@ -83,67 +83,67 @@ Leverage our REST API to scale your own strategy by directly accessing integrati
 |:--:| 
 | *Some of the leading Security Conferences we present Faraday* |
 
-* Ekoparty ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
+* Ekoparty ![](/images/flags/argentina.png):
     [2010](http://vimeo.com/16516987) -
     [2014](https://www.youtube.com/watch?v=_j0T2S6Ppfo) -
     [2017](http://blog.infobytesec.com/2017/10/ekoparty-2017-review_23.html) -
     [2018](http://blog.infobytesec.com/2018/10/ekoparty-2018-review_18.html)
 
 * Black Hat:
-    * USA ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/usa.png):
+    * USA ![](/images/flags/usa.png):
         [2011](http://www.infobytesec.com/down/Faraday_BH2011_Arsenal.pdf) -
         [2015](https://www.blackhat.com/us-15/arsenal.html#faraday) -
         [2016](https://www.blackhat.com/us-16/arsenal.html#faraday) -
         [2017](https://www.blackhat.com/us-17/event-sponsors.html#faraday) -
         [2018](https://www.blackhat.com/us-18/event-sponsors.html#faraday)
 
-    * Asia ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/singapore.png):
+    * Asia ![](/images/flags/singapore.png):
         [2016](https://www.blackhat.com/asia-16/arsenal.html#faraday) -
         [2017](https://www.blackhat.com/asia-17/arsenal.html#faraday) -
         [2018](https://www.blackhat.com/asia-18/arsenal.html#faraday-v3-collaborative-penetration-test-and-vulnerability-management-platform)
 
-    * Europe ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/europe.png):
+    * Europe ![](/images/flags/europe.png):
         [2015](https://www.blackhat.com/eu-15/arsenal.html#faraday) -
         [2016](https://www.blackhat.com/eu-16/arsenal.html#faraday)
 
-* RSA USA ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/usa.png):
+* RSA USA ![](/images/flags/usa.png):
     [2015](https://www.rsaconference.com/events/us15/expo-sponsors/exhibitor-list/1782/infobyte-llc)
 
-* HITBSecConf Dubai ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/uae.png):
+* HITBSecConf Dubai ![](/images/flags/uae.png):
    [2018](https://conference.hitb.org/hitbsecconf2018dxb/hitb-armory/)
 
-* SecurityWeekly ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/usa.png):
+* SecurityWeekly ![](/images/flags/usa.png):
    [2016](http://securityweekly.com/2016/08/02/security-weekly-475-federico-kirschbaum/)
 
-* Zero Nights ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/russia.png):
+* Zero Nights ![](/images/flags/russia.png):
    [2016](https://www.slideshare.net/AlexanderLeonov2/enterprise-vulnerability-management-zeronights16)
 
-* AVTokyo ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/japan.png):
+* AVTokyo ![](/images/flags/japan.png):
     [2016](http://en.avtokyo.org/avtokyo2016/event) -
     [2018](http://en.avtokyo.org/avtokyo2018/event)
 
-* Tel Aviv-Yafo ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/israel.png):
+* Tel Aviv-Yafo ![](/images/flags/israel.png):
    [2018](https://www.meetup.com/infobyte/events/254031671/)
 
-* SECCON ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/japan.png):
+* SECCON ![](/images/flags/japan.png):
    [2018](https://2018.seccon.jp/seccon/yorozu2018.html)
 
 
-* PyConAr ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
+* PyConAr ![](/images/flags/argentina.png):
    [2018](https://eventos.python.org.ar/events/pyconar2018/activity/75/)
 
-* 8.8 Chile ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/chile.png):
+* 8.8 Chile ![](/images/flags/chile.png):
    [2018](http://blog.infobytesec.com/2018/11/chronicles-of-trip-to-santiago-88-review.html)
 
-* CharruaCon ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/uruguay.png):
+* CharruaCon ![](/images/flags/uruguay.png):
    [2018](https://charrua.org/presentaciones2018/Love_is_in_the_air__Reverse_Engineering_a_hitty_drone.pdf)
 
-* NotPinkCon ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
+* NotPinkCon ![](/images/flags/argentina.png):
    [2018](https://twitter.com/NotPinkCon)
 
-* plusCODE ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/argentina.png):
+* plusCODE ![](/images/flags/argentina.png):
    [2018](http://pluscode.cc/portfolio_page/introduccion-practica-al-hardware-hacking/)
 
-* BSides LATAM ![](https://raw.github.com/wiki/infobyte/faraday/images/flags/brazil.png):
+* BSides LATAM ![](/images/flags/brazil.png):
    [2016](http://www.infobytesec.com/down/Faraday_BsideLatam_2016.pdf)
 
