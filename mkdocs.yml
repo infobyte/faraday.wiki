@@ -36,7 +36,7 @@ nav:
         - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
         - Backup: Backup.md
-        - System Requirements: Requirements.md
+        - System Requirements: requirements.md
     - First Steps:
         - First Steps: First-Steps.md
         - Workspace: Workspaces.md
