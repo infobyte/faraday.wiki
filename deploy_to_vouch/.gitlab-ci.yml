@@ -1,0 +1,9 @@
+Build_and_Copy_to_mkdocs_internal:
+  tags:
+      - faradaytests
+  stage: deploy
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - mkdocs build --strict
+    - rsync --omit-dir-times -rltvz build/ deploy@$APIDOCS_HOST:/var/www/mkdocs -e "ssh -i $APIDOCS_SSH_KEY -o StrictHostKeyChecking=no"
