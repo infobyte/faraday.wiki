@@ -5,5 +5,7 @@ Build_and_Copy_to_mkdocs_internal:
   before_script:
     - pip install -r requirements.txt
   script:
+    - apt-get update
+    - apt-get install -y rsync
     - mkdocs build --strict
     - rsync --omit-dir-times -rltvz build/ deploy@$APIDOCS_HOST:/var/www/mkdocs -e "ssh -i $APIDOCS_SSH_KEY -o StrictHostKeyChecking=no"
