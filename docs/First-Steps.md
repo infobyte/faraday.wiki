@@ -15,3 +15,12 @@ related to a project in one place, you can have many workspaces to represent
 different engagements, weekly/monthly scans for internal/dmz/external networks, specific application assessments, etc  
 
 Details on **Workspace** [here](../Workspaces/)
+
+## Creating a Host
+See how to create, edit and delete a host in [Hosts and Services](../Hosts-and-Services/)
+
+## Creating a Vuln
+See how to create, edit and delete a vuln in [Vulns](../Vulns/)
+
+## Creating a Report
+See how to create, edit and delete a report in [Reports](../Report)

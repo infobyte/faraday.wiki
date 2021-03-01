@@ -23,20 +23,22 @@ nav:
             - Faraday Server v3.12: Faraday Server v3.12.md
             - Faraday Client v3.11: Faraday Server v3.11.md
     - Install:
-        - Installation Faraday Server:
+        - System Requirements: requirements.md
+        - Faraday Server:
             - Linux: Install-guide-Linux.md
             - PyPI/GitHub: Install-guide-pypigithub.md
             - MacOS: Install-guide-MacOS.md
             - Docker: Install-guide-Docker.md
             - Advanced: Install-guide-Advanced.md
             - Troubleshooting: Install-guide-Troubleshooting.md
-        - Installation Faraday CLI:
-            - GitHub: Install-guide-CLI.md
+        - Faraday Terminal:
+            - Faraday CLI: faraday-cli.md
+            - Faraday Client: Faraday-Client.md
+            - Faraday Plugin: Faraday-Plugin.md
         - Remote PostgreSQL: Remote-PostgreSQL.md
         - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
         - Backup: Backup.md
-        - System Requirements: requirements.md
     - First Steps:
         - First Steps: First-Steps.md
         - Workspace: Workspaces.md
@@ -61,10 +63,6 @@ nav:
             - API Client: API-Client.md
             - API Server: API-Server.md
             - API Token: API-Token.md
-        - Faraday Terminal:
-            - Faraday CLI: faraday-cli.md
-            - Faraday Client: Faraday-Client.md
-            - Faraday Plugin: Faraday-Plugin.md
         - Extensions:
             Burp: Burp-proxy-extender.md
             Beef: BeEF.md
