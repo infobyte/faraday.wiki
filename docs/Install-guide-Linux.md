@@ -24,15 +24,15 @@ sudo yum install ./faraday-server_amd64.rpm
 sudo usermod -aG faraday $USER
 ```
 
-5. Initialize PostgreSQL (first time only)   
+5. Initialize database (first time only)   
    This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
 ```
-sudo faraday-manage initdb
+faraday-manage initdb
 ```
 
 6. Import license from Faraday Portal (**Professional/Corporate** only)  
 ```
-sudo faraday-manage import-license
+faraday-manage import-license
 ```
 
 7. Start Faraday server by running:  

@@ -4,9 +4,10 @@
     overflow: hidden;
     color: pink;
     font-size: 15px;
-    font-family: Montserrat;
+    font-family: var(--md-text-font-family,_),-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;
     font-weight: bold;
   }
+
 .professional:after {
     content: "";
     position: absolute;
@@ -34,7 +35,7 @@
     overflow: hidden;
     color: black;
     font-size: 15px;
-    font-family: Montserrat;
+    font-family: var(--md-text-font-family,_),-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;
     font-weight: bold;
   }
 .corporate:after {

@@ -86,6 +86,24 @@ This is a feature that allows you to send vulnerabilities from Faraday to JIRA.
 
 ****
 
+### Using OAuth1.0a
+Steps to set up OAuth1.0a for Jira:
+
+* Generate RSA Keys: Run ```faraday-manage generate-rsa-keys --integration jira``` to generate the RSA key pair that Jira requests for the OAuth authentication process. For more information about the keys, go to the RSA Keys section.
+* Create Application Link (using the public key generated): To authenticate to Jira using OAuth, you need to create an Application Link in Jira to link Faraday. For more information, take a look at the [documentation]. When you’re creating the Application Link, it will ask you for a Public Key. You need to paste there the public key that the command in the section above printed.
+* Begin authentication: Once you’ve created the Application Link, go to Faraday’s Settings and select the Ticketing Tools section. Once there, select JIRA and you will see a section named OAuth Authentication. Here, all you need to do is to type the Consumer Key that you specified in the Application Link and click on the button next to the input field to begin the authentication process. The text right next to the button will show you the status of the process. If everything goes well, the status will be **Authenticated**.
+
+Once you’ve been authenticated to Jira using OAuth1.0a, you’ll be able to send vulnerabilities to Jira without providing any credentials.
+
+**RSA Keys Commands**
+
+```
+Generate RSA keys: faraday-manage generate-rsa-keys --integration jira
+Show current RSA keys: faraday-manage show-rsa-keys --integration jira
+Remove current RSA keys: faraday-manage remove-rsa-keys --integration jira
+```
+
+
 ## Faraday's Configuration
 
 Login into Faraday's Web UI and go to Setting clicking on your username at the top-rigth corner:
@@ -164,12 +182,17 @@ You should see the word **JIRA** appearing on the issuetracker column at your vu
 
 Template
 The template's name where you'll define the issue's description. You can call any attribute of the vulnerability object using Jinja2 syntax. E.g., if you want your issue in JIRA to have as description the target, the hostnames, and the severity of the vulnerability, the template would be as follows:
+```
 Target: {{target}}
 Hostnames:
 {%for hostname in hostnames%}
     - {{hostname}}
 {%endfor%}
 Severity: {{severity}}
-This template must be located inside the folder /home/faraday/.faraday/integrations_templates/.
+```
+
+This template must be located inside the folder ```/home/faraday/.faraday/integrations_templates/```
 
 You can also link an issue to an Epic. To do so, look after the custom field Epic Link of your instance and add it to your issue’s configuration (just as the example above). Once you add it, you need to type in the input field the issue keys of the epic.
+
+[documentation]:https://confluence.atlassian.com/adminjiraserver/using-applinks-to-link-to-other-applications-938846918.html
