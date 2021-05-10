@@ -1,31 +1,6 @@
 # Faraday CLI
-Use faraday directly from your favorite terminal
+Use Faraday directly from your favorite terminal. faraday-cli is the official client that make automating your security workflows, easier.
 
-=== "Install from pip"
-
-    ```
-    pip install faraday-cli
-    ```
-
-=== "Install from source"
-
-    ```shell
-    git clone git@gitlab.com:faradaysec/faraday-cli.git
-    cd faraday-cli
-    pip3 install .
-    ```
-
-### Login
-
-Configure auth for faraday-cli
-
-```shell
-$ faraday-cli auth
-```
-
-
-![](/images/faraday-cli/auth.svg){: style="width:100%;"}
-
-And check our [documentation] to get more information
+Check our [documentation] to get more information.
 
 [documentation]:https://docs.faraday-cli.faradaysec.com/
