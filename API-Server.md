@@ -1,9 +1,9 @@
 ## Faraday Server API
 Faraday has a **RESTful API** under `_api` url prefix where the server is configured.
 
-There are a number of examples on using this on our [[Faraday Plugin]] wiki page.
+There are a number of examples on using this on our [[Faraday Plugin](Faraday-Plugin.md)] wiki page.
 
-To see information about the Client API, follow this link: [API Client](https://github.com/infobyte/faraday/wiki/API-Client).
+To see information about the Client API, follow this link: [API Client](API-Client.md).
 We recommend to use the new server API, documented on this page.
 
 You can check all API endpoints with the command:
