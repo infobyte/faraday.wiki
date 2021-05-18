@@ -26,13 +26,13 @@ Faraday's commands and Faraday's binary files work almost the same way. The diff
 
 `$ ./faraday-client`
 
-Faraday's commands are installed at the moment you install Faraday using the **.deb** or the **.rpm** installer, while the Faraday's binary files must be downloaded. For more information, check our [installation guide](https://github.com/infobyte/faraday/wiki/Installation-Guide).
+Faraday's commands are installed at the moment you install Faraday using the **.deb** or the **.rpm** installer, while the Faraday's binary files must be downloaded. For more information, check our [installation guide](https://github.com/infobyte/faraday/wiki/Install-Guide).
 
 To keep this guide short and clear, we will show you Faraday's current commands but remember that the binary files work the same way:
  
-#### Faraday Client
+#### Faraday Cli
 
-Faraday Client is the software which will allow you to work with your favorite security tools and capture their output in an organized manner. For more information about Faraday Client, take a look at this [wiki](https://github.com/infobyte/faraday/wiki/GTK).
+faraday-cli is the official client that make automating your security workflows, easier. For more information about Faraday Cli, take a look at this [wiki](https://docs.faraday-cli.faradaysec.com/).
 
 To run Faraday Client command, execute the following command:
 
