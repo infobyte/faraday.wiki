@@ -146,7 +146,7 @@ $ virtualenv faraday_venv
 $ source faraday_env/bin/activate
 ```
 
-For more information about virtualenv, please follow this [link](https://virtualenv.pypa.io/en/latest/userguide/).
+For more information about virtualenv, please follow this [link](https://virtualenv.pypa.io/en/latest/user_guide.html).
 
 **Installing Faraday**
 
