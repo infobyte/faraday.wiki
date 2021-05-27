@@ -1,7 +1,7 @@
 !!! info "" 
     **Important**  
     You need to have installed <a href="https://brew.sh/" target="_blank">`brew`</a> package manager in advance  
-    You must install Faraday inside a Python Virtual Enviroment to avoid issues with native OSX Python
+    You must install Faraday inside a Python Virtual Environment to avoid issues with native OSX Python
 
 ## Installation for MacOS 
 
@@ -25,7 +25,7 @@ Move into the repo's folder:
 cd faraday/
 ```
 
-Create Virtual Enviroment (Using Python3 PATH from `brew` package)
+Create Virtual Environment (Using Python3 PATH from `brew` package)
 ```
 /usr/local/bin/python3 -m venv venv
 source venv/bin/activate
@@ -49,8 +49,9 @@ pip3 install .
 
 ## After Installation
 
-Initialize Faraday DB  
-This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday WebUI</a> and change it
+###Initialize Faraday DB
+
+This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday WebUI</a> and change it
 ```
 faraday-manage initdb
 ```
