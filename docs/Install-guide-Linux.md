@@ -19,13 +19,13 @@ sudo apt install ./faraday-server_amd64.deb
 sudo yum install ./faraday-server_amd64.rpm
 ```
 
-4. Once installed, add your user to the faraday group and re-login
+4. Once installed, add your user to the faraday group and **re-login**
 ```
 sudo usermod -aG faraday $USER
 ```
 
-5. Initialize database (first time only)   
-   This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
+5. Initialize database (**first time only**)   
+   This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
 ```
 faraday-manage initdb
 ```
