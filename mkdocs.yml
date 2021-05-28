@@ -76,7 +76,9 @@ nav:
         - Workflow:
             - Agents: agents.md
             - Faraday Dispatcher: faraday-dispatcher.md
-        - For Developers: Development-setup.md
+        - For Developers:
+            - Setup: Development-setup.md
+            - Plugin Development: Basic-plugin-development.md
     - FAQs:
         - FAQs: FAQ.md
         - Supported-Plugins: Plugin-List.md
