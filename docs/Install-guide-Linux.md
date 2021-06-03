@@ -1,6 +1,6 @@
 ### Ubuntu/Debian/Kali/CentOS/RedHat
 
-1. Install PostgreSQL >= **9.6** (local or [remote])  
+1. Install PostgreSQL >= **9.6** (local or [remote]).
    Follow the install guide from PostgreSQL site for:  
    <a href="https://www.postgresql.org/download/linux/ubuntu/" target="_blank">Ubuntu</a>  
    <a href="https://www.postgresql.org/download/linux/debian/" target="_blank">Debian/Kali</a>  
