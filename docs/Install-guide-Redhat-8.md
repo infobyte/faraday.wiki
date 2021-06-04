@@ -1,6 +1,4 @@
-
-
-###Before installation
+#Before installation
 
 Please note that PostgreSQL YUM repository and Faraday, depend on EPEL repository for some packages. Users with RHEL, CentOS, etc. should install EPEL repo RPM along with PGDG repo RPMs to satisfy dependencies. In order to do that, follow these instructions:
 
@@ -16,7 +14,7 @@ yum repolist
 
 ```
 
-### RedHat8 Installation Guide
+# RedHat8 Installation Guide
 
 1. Install PostgreSQL >= **9.6** (local or [remote]).
    Follow the Postgres installation guide for Redhat: <a href="https://www.postgresql.org/download/linux/redhat/" target="_blank">Postgres(RedHat) </a>  
@@ -25,29 +23,48 @@ yum repolist
 <a href="https://github.com/infobyte/faraday/releases" target="_blank">GitHub</a> for Community Edition  
 <a href="https://portal.faradaysec.com/" target="_blank">Faraday Portal</a> for Professional/Corporate
 
-3. Go to your Download directory and run the following command  
-
+3. Go to your Download directory and run the following command
 ```
 sudo yum install ./faraday-server_amd64.rpm
 ```
+>:bulb:
+   If PostgreSQL is running in a remote machine please follow [these instructions](../Remote-PostgreSQL), if instead, it is running locally, you need to open the *pg_hba.conf* file. 
+ 
+There, you need to modify the localhost authentication type from "ident" to "md5". To do this, change host IPV4 local and IPV6 local from "ident" to "md5".
 
-4. Once installed, add your user to the faraday group and **re-login**
+1. Go to file:
+```
+$ nano /var/lib/pgsql/POSTGRESQL_VERSION/data/pg_hba.conf  
+```
+Edit the following lines:  
+```
+# IPv4 local connections:
+host all         all 127.0.0.1/32       md5
+# IPv6 local connections:
+host all         all ::1/128       md5
+```
+2. Once installed, add your user to the faraday group and **re-login**
 ```
 sudo usermod -aG faraday $USER
 ```
 
-5. Initialize database (**first time only**)   
+3. Restart PostgreSQL server and initialize the database(**first time only**)   
    This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
 ```
-faraday-manage initdb
+sudo systemctl restart postgresql-XX
+```
+```
+sudo faraday-manage initdb
 ```
 
-6. Import license from Faraday Portal (**Professional/Corporate** only)  
+# Importing License
+
+1. Import license from Faraday Portal (**Professional/Corporate** only)  
 ```
 faraday-manage import-license
 ```
 
-7. Start Faraday server by running:  
+2. Start Faraday server by running:  
 ```
 sudo systemctl start faraday-server
 ```
