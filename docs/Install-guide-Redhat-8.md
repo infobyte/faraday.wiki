@@ -57,6 +57,12 @@ sudo systemctl restart postgresql-XX
 sudo faraday-manage initdb
 ```
 
+
+>:warning: **Important**: In case of being in a **SELinux** environment run: 
+```
+sudo setenforce 0
+```
+
 # Importing License
 
 1. Import license from Faraday Portal (**Professional/Corporate** only)  
