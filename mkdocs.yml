@@ -33,8 +33,7 @@ nav:
             - Troubleshooting: Install-guide-Troubleshooting.md
         - Faraday Terminal:
             - Faraday cli: faraday-cli.md
-            - Client --deprecated: Faraday-Client.md
-            - Fplugin --deprecated: Faraday-Plugin.md
+            - Client (deprecated): Faraday-Client.md
         - Remote PostgreSQL: Remote-PostgreSQL.md
         - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
