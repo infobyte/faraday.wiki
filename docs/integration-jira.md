@@ -7,6 +7,7 @@ This is a feature that allows you to send vulnerabilities from Faraday to JIRA.
 
 ## JIRA's Configuration
 
+##### 1. Follow the instructions based on you JIRA Instance (On-prem or Cloud)
 
 === "JIRA Software"
 
@@ -86,15 +87,24 @@ This is a feature that allows you to send vulnerabilities from Faraday to JIRA.
 
 ****
 
-### Using OAuth1.0a
-Steps to set up OAuth1.0a for Jira:
+!!! note ""
+    Faraday authenticate to Jira using OAuth 1.0 A
 
-* Generate RSA Keys: Run ```faraday-manage generate-rsa-keys --integration jira``` to generate the RSA key pair that Jira requests for the OAuth authentication process. For more information about the keys, go to the RSA Keys section.
-* Create Application Link (using the public key generated): To authenticate to Jira using OAuth, you need to create an Application Link in Jira to link Faraday. For more information, take a look at the [documentation]. When you’re creating the Application Link, it will ask you for a Public Key. You need to paste there the public key that the command in the section above printed.
-* Begin authentication: Once you’ve created the Application Link, go to Faraday’s Settings and select the Ticketing Tools section. Once there, select JIRA and you will see a section named OAuth Authentication. Here, all you need to do is to type the Consumer Key that you specified in the Application Link and click on the button next to the input field to begin the authentication process. The text right next to the button will show you the status of the process. If everything goes well, the status will be **Authenticated**.
+##### 2. Generate RSA Keys
 
+Run `faraday-manage generate-rsa-keys --integration jira` to generate the RSA key pair that Jira requests for the OAuth authentication process.
+
+Create Application Link (using the public key generated).
+
+When you’re creating the Application Link, it will ask you for a Public Key. You need to paste there the public key that the command in the section above printed.
+Begin authentication
+Once you’ve created the Application Link, go to Faraday’s Settings and select the Ticketing Tools section. Once there, select JIRA and you will see a section named OAuth Authentication. Here, all you need to do is to type the Consumer Key that you specified in the Application Link and click on the button next to the input field to begin the authentication process. The text right next to the button will show you the status of the process. If everything goes well, the status will be Authenticated.
 Once you’ve been authenticated to Jira using OAuth1.0a, you’ll be able to send vulnerabilities to Jira without providing any credentials.
-
+RSA Keys
+Generate RSA keys: faraday-manage generate-rsa-keys --integration jira
+Show current RSA keys: faraday-manage show-rsa-keys --integration jira
+Remove current RSA keys: faraday-manage remove-rsa-keys --integration jira
+​
 **RSA Keys Commands**
 
 ```
@@ -104,7 +114,7 @@ Remove current RSA keys: faraday-manage remove-rsa-keys --integration jira
 ```
 
 
-## Faraday's Configuration
+## 3. Faraday's Configuration
 
 Login into Faraday's Web UI and go to Setting clicking on your username at the top-rigth corner:
 
@@ -140,7 +150,7 @@ Inside Settings, navigate to Ticketing Tools and Select JIRA from the dropdown m
 
 ****
 
-## Send vulnerability to JIRA
+## 4. Send vulnerability to JIRA
 
 Navigate to the Manage > Vulns view inside Faraday's Web UI
 
