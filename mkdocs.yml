@@ -20,23 +20,20 @@ nav:
     - Home: 
         - Home: index.md
         - Changelogs:
-            - Faraday Server v3.12: Faraday Server v3.12.md
-            - Faraday Client v3.11: Faraday Server v3.11.md
+            - Faraday Server v3.15: Faraday Server v3.15.1.md
     - Install:
-        - System Requirements: requirements.md
         - Faraday Server:
             - Linux: Install-guide-Linux.md
+            - RedHat 8/Centos: Install-guide-Redhat-8.md
             - PyPI/GitHub: Install-guide-pypigithub.md
-            - MacOS: Install-guide-MacOS.md
             - Docker: Install-guide-Docker.md
-            - Advanced: Install-guide-Advanced.md
+            - Advanced:
+                - Advanced Install: Install-guide-Advanced.md
+                - Remote PostgreSQL: Remote-PostgreSQL.md
+                - NGINX (SSL Config): NGINX-Setup.md
             - Troubleshooting: Install-guide-Troubleshooting.md
         - Faraday Terminal:
             - Faraday cli: faraday-cli.md
-            - Client --deprecated: Faraday-Client.md
-            - Fplugin --deprecated: Faraday-Plugin.md
-        - Remote PostgreSQL: Remote-PostgreSQL.md
-        - NGINX (SSL Config): NGINX-Setup.md
         - Update: Update.md
         - Backup: Backup.md
     - First Steps:
