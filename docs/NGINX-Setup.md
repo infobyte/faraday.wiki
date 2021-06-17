@@ -8,6 +8,15 @@ The recommended way to run Faraday is using SSL via Nginx
 
 You can find a detailed guide on how to install nginx  in the [official Nginx documentation]
 
+#### Configure NGINX
+
+After installing and configuring NGINX, Faraday's setup should be as follows:
+ 
+    Faraday Server on port 5985 using HTTP. You can find this configuration inside the file ~/.faraday/config/server.ini in section [faraday_server].
+    Web UI using https://example_domain:port/
+
+Note: For both cases, NGINX on port 80 redirecting to HTTPS.
+
 #### Generating Certificates
 
 In order to generate self signed certificates, run the following command:
@@ -16,19 +25,18 @@ In order to generate self signed certificates, run the following command:
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/faraday.key -out /etc/ssl/faraday.crt
 ```
 
-Be sure to type the Common Name of this certificate. If you don't type a Common Name, then Faraday GTK will not be launched.
+!!! info ""
+    Be sure to type the Common Name of this certificate. If you don't type a Common Name, then Faraday will not be launched.
 
-For further information about certificates, follow this [link].
+    For further information about certificates, follow this [link].
 
-#### Configure NGINX
+#### Sample Configuration Files
 
-After you get your certificates you need to configure nginx.
-
-We provide a helper command to do that, save the output and configure your NGINX
-
+Below you can find a sample config files for NGINX. You can use this same configuration by pasting it inside the folder /etc/nginx/sites-enabled/ and naming the file as you want.
 ```
 faraday-manage generate-nginx-config --fqdn faraday.mydomain.com --port 5985 --ws-port 9000 --ssl-certificate /etc/ssl/faraday.crt --ssl-key /etc/ssl/faraday.key
-
+```
+```
 Generating Faraday nginx config for server: faraday.mydomain.com
 Faraday
 - Port: 5985
