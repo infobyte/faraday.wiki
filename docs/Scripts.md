@@ -1,3 +1,5 @@
+#Scripts
+
 The scripts located at `$FARADAY/scripts/` are tools shipped with Faraday and refined to work seamlessly with it. Nevertheless, at their core, they are standalone tools totally capable of performing their function on their own. 
 
 Faraday ships with two of these scripts:
@@ -6,7 +8,7 @@ Faraday ships with two of these scripts:
 * [SSL Check](#sslcheck)
 
 <a name="shodan"></a>
-### Shodan Faraday
+### Shodan - Faraday
 
 A command line tool to get information from Shodan located at `$FARADAY/scripts/shodan_faraday.py`. 
 
@@ -35,7 +37,7 @@ You can see an sample usage of these queries [in this video](https://www.youtube
 
 Located at `$FARADAY/scripts/sslcheck.py`, SSL Check is a tool to verify SSL/TLS errors in remote hosts. With code from OpenSSL, this scripts lets a user check the SSL/TLS remote server. The potential vulnerabilities appear in red on the analysis report, which can be easily exported to XML. 
 
-As noted above, the preferred way of using theses scripts is with Faraday, although it is not necessary. To run the script from Faraday, just open the program, cd to the scripts folders and run 
+As noted above, the preferred way of using these scripts is with Faraday, although it is not necessary. To run the script from Faraday, just open the program, cd to the scripts folders and run 
 
 ```
 ./sslcheck.py TARGET1 TARGE2 TARGET3 ...

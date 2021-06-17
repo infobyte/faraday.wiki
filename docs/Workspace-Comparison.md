@@ -1,4 +1,4 @@
-# Comparison <a href="https://faradaysec.com/pricing/"><p class="professional">PROFESSIONAL</p></a> <a href="https://faradaysec.com/pricing/"><p class="corporate">CORPORATE</p></a>
+# Workspace Comparison
 
 **This feature is only available for our [Professional and Corporate](https://www.faradaysec.com/#download) versions.**
 

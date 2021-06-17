@@ -51,7 +51,7 @@ pip3 install .
 
 ###Initialize Faraday DB
 
-This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday WebUI</a> and change it
+This will generate a random password, use it for [Faraday WebUI](http://localhost:5985) and change it
 ```
 faraday-manage initdb
 ```

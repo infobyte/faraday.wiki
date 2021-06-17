@@ -17,7 +17,6 @@ Logs are located on */home/faraday/.faraday/logs*.
 
 In this section we will show common errors and possible solutions. We recommend to search part of the error in this page and try to match the error with possible solutions.
 
-<a name="index"></a>
 ## Index
 
 * [I can't access the Web GUI](#cant-access-web)
@@ -37,7 +36,6 @@ In this section we will show common errors and possible solutions. We recommend 
 
 ## Answers
 
-<a name="cant-access-web"></a>
 ### I can't access the Web GUI
 
 Is Faraday Server running? Try running:
@@ -50,7 +48,6 @@ If the Server is not running try:
 $ faraday-server
 ```
 
-<a name="import"></a>
 ### Faraday is not importing my report
 First let's make sure there is a Plugin to parse it so make sure your tool is listed in our [[Plugin List]]. Not there? [Code your own](https://github.com/infobyte/faraday/wiki/Basic-plugin-development) or [ask us to do it](https://github.com/infobyte/faraday/issues).
 
@@ -58,24 +55,21 @@ You can also try to force Faraday to process a report with a certain plugin. For
 
 Keep in mind that Plugins don't run on the Server, so if you're trying to copy the report file, make sure you're doint it on the **Client**.
 
-<a name="remove-by-severity"></a>
 ### A plugin added too much information to my database
 
 You can go to your [Status Report](https://github.com/infobyte/faraday/wiki/Status-Report) in the Web GUI, filter the vulnerabilities by whichever parameter you'd like, select them all and then click on Delete to remove them form the database.
 
 ![](https://raw.github.com/wiki/infobyte/faraday/images/status_report/delete_vulns.png)
 
-If for any reason you don't want to or you can't access the WebUI (or maybe even you'd like to automatize this task) you can use our [Searcher](https://github.com/infobyte/faraday/wiki/Searcher).
+If for any reason you don't want to, or you can't access the WebUI (or maybe even you'd like to automatize this task) you can use our [Searcher](https://github.com/infobyte/faraday/wiki/Searcher).
 
-<a name="change-password"></a>
 ### How to reset Faraday Server password
 
-If you forgot the password or you don't know your Faraday Server password, you can use the command `faraday-manage` to change it:
+If you forgot the password, or you don't know your Faraday Server password, you can use the command `faraday-manage` to change it:
 
 ```
 $ faraday-manage change-password
 ```
-<a name="faraday-server-access-problems"></a>
 ### Can't access Faraday Server remotely
 
 In your Server machine, go to /home/faraday/.faraday/config/server.ini and check if you're listening only on the localhost.
@@ -93,7 +87,6 @@ If your Clients are on different machines than the Server, then you'll need to c
 bind_address=0.0.0.0
 ```
 
-<a name=osx-gtk-not-working></a>
 ### OSx GTK not working IP ERROR
 When using OSx it's necessary for the Client to assign the localhost address to your hostname.
 Inside a terminal run:
@@ -104,7 +97,6 @@ And copy the result
 
 Go to your /etc/hosts file and assign 127.0.0.1 to your local machine hostname.
 
-<a name=osx-gtk-depencencies></a>
 ### OSx GTK not working AttributeError: 'module' object has no attribute 'require_version'
 Traceback:
 ```
@@ -126,7 +118,6 @@ AttributeError: 'module' object has no attribute 'require_version'
 
 If you see this error all you need to do is re-install the [dependencies](https://github.com/infobyte/faraday/wiki/Installation-OSX#dependencies-and-other-python-libraries-via-pip) using brew.
 
-<a name=#user.xml-not-found></a>
 ### [Errno 2] No such file or directory: '/home/USERNAME/.faraday/config/config.xml'
 Before running the server for the first time you need to execute:
 ```
@@ -135,7 +126,6 @@ faraday-client
 This will throw an error and exit but before doing that the file user.xml will be created in your .faraday/config directory.
 Now run the server again, and enjoy faraday!
 
-<a name="updating-nginx-configuration"></a>
 ### Updating Nginx configuration
 
 ***Note:*** This only applies if you are using Nginx and https.
@@ -145,7 +135,6 @@ Please, make sure you have this settings on your Nginx config:
     proxy_pass http://localhost:5985/;
     proxy_redirect http:// $scheme://;
 
-<a name="backup-error"></a>
 ### Error while backing up the database
 If you get this error:
 
@@ -161,7 +150,6 @@ Run:
 
 And then try again.
 
-<a name='no-ports-available'></a>
 ### No ports available
 If you see this traceback:
 
@@ -181,7 +169,6 @@ Go into the file user.xml locates in /home/USERNAME/.faraday/config/
 
 Change localhost for 127.0.0.1 and try again.
 
-<a name='unicode-error'></a>
 ### UnicodeEncodeError: 'ascii' codec can't encode character
 
 If you see a Traceback that ends something like this:
@@ -204,7 +191,6 @@ If you are using symbols not supported by ASCII, you need to change database's e
 
 Make sure the client encoding is set correctly during this process.
 
-<a name="database-encoding-incompatibility-initdb"></a>
 ### Database encoding incompatibility executing initdb
 
 If you got the following error when running the command `faraday-manage initdb`:

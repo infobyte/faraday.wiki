@@ -1,7 +1,6 @@
 ### Intro
 In order to search specific objects inside your Faraday workspace and execute several actions over them, we have created **Searcher**. To explain how we can use it, we will propose some cases to resolve, but first let's give it a look to the structure of Searcher and how or where we must make changes to have a good result.
 
-<a name="index"></a>
 ### Index
 * [Searcher's structure](#structure)
 * [Example](#example)
@@ -10,8 +9,6 @@ In order to search specific objects inside your Faraday workspace and execute se
   * [Step 3 - Checking Faraday](#step-3)
 * [Rules Configurations Examples](#rules-configs-example)
 
-
-<a name="structure"></a>
 ### Searcher's structure
 
 Searcher has the following structure:
@@ -26,10 +23,8 @@ Searcher has the following structure:
 
 * **rules.json:** Faraday searcher uses a json file with a list of rules to process against Faraday data.
 
-
-<a name="example"></a>
 ### Example
-Now, let's propose a simple example that can help us to learn about Searcher, we are going to change every vulnerabilities that has as a **low** severity to a **medium** severity.
+Now, let's propose a simple example that can help us to learn about Searcher, we are going to change every vulnerability that has as a **low** severity to a **medium** severity.
 
 First, let's check the severity values distribution in our workspace, in my case with name _**develop**_.
 
@@ -37,7 +32,6 @@ First, let's check the severity values distribution in our workspace, in my case
 
 ![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/searcher/status_report_low.png)
 
-<a name="step-1"></a>
 ### Step 1 - Creating the rule
 
 After that, we can proceed to write the rule that allows us to execute the change of the severity value. The expression of this rule could be something like: 
@@ -162,7 +156,6 @@ Let's run the Searcher with our usage case: `faraday-searcher -w develop -p <MY_
     03/06/2019 03:42:38 PM - Faraday searcher - DEBUG: <-- Finish Process Hosts
     03/06/2019 03:42:38 PM - Faraday searcher - INFO: Finished
 
-<a name="step-3"></a>
 ### Step 3 - Checking Faraday
 
 Let’s check Faraday !
@@ -171,7 +164,6 @@ Let’s check Faraday !
 
 ***
 
-<a name="rules-configs-example"></a>
 ### Rules configuration examples
 
  **1-** We are going to change the severity to "critical" and the confirmed status to "True" on all the vulnerabilities whose names begin with ‘Device’ and parent is ’50.56.220.123’. The conditions to make this change is that there should be another vulnerability with severity="info" in this same host and another vulnerability which creator is Nessus and its name begin with ‘OS’:
