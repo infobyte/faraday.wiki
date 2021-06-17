@@ -1,4 +1,4 @@
-## Installation with Nix
+## Installation with Nix (**Community version only**)
 
 Before installing Faraday, we need to install Nix so Faraday runs with it
 
@@ -18,12 +18,12 @@ Next, activate your nix installation running this:
 echo '. ~/.nix-profile/etc/profile.d/nix.sh' >>~/.bashrc
 ```
 
-Relogin, and Check the Nix Installation:
+Re-login, and Check the Nix Installation:
 ```
 nix --version
 ```
 
-For more information about Nix, please follow this <a href="https://nixos.org/guides/nix-pills/install-on-your-running-system.html" target="_blank">link</a>
+For more information about Nix, please follow this [link](https://nixos.org/guides/nix-pills/install-on-your-running-system.html)
 
 **Installing Faraday**
 

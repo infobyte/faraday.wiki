@@ -1,5 +1,5 @@
 !!! info ""
-    We recomend to install Faraday CLI inside a [virtualenv].
+    We recommend installing Faraday CLI inside a [virtualenv](https://virtualenv.pypa.io/en/latest/installation.html).
     ```
     pip3 install virtualenv
     virtualenv faraday-cli_venv
@@ -26,5 +26,5 @@ pip3 install .
 
 We highly recommend you to check our [first steps] guide.
 
-[virtualenv]:https://virtualenv.pypa.io/en/latest/installation.html
+
 [first steps]:../First-Steps/

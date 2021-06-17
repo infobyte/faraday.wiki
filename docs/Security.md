@@ -85,4 +85,4 @@ We will add you to our list of CONTRIBUTORS.
 
 We will send you stickers and t-shirts!
 
-And a huge thank you!
+And a huge thank-you!

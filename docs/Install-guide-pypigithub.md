@@ -39,7 +39,7 @@ pip3 install .
 Once the installation is completed, make sure you have a PostgreSQL (local or [remote])
 
 Then initialize the database  
-This will be generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it
+This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it
 ```
 faraday-manage initdb
 ```

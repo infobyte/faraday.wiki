@@ -1,16 +1,19 @@
-### Ubuntu/Debian/Kali/CentOS/RedHat
+# Installation Guide for Ubuntu/Debian/Kali/CentOS/RedHat
 
-1. Install PostgreSQL >= **9.6** (local or [remote])  
-   Follow the install guide from PostgreSQL site for:  
-   <a href="https://www.postgresql.org/download/linux/ubuntu/" target="_blank">Ubuntu</a>  
-   <a href="https://www.postgresql.org/download/linux/debian/" target="_blank">Debian/Kali</a>  
-   <a href="https://www.postgresql.org/download/linux/redhat/" target="_blank">RedHat/CentOS</a>  
+## PostgreSQL
+Install PostgreSQL >= **9.6** (local or [remote])  
+   Follow the installation guide from PostgreSQL site for:
+      * [Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
+      * [Debian](https://www.postgresql.org/download/linux/debian/)
+      * [Redhat](https://www.postgresql.org/download/linux/redhat/)
+## Installing Faraday
+### Step 1 - Downloading Faraday Installer
+To download Faraday installer (.deb or .rpm)  
+      * [GitHub](https://github.com/infobyte/faraday/releases) for Community Edition  
+      * [Faraday Portal](https://portal.faradaysec.com) for Professional/Corporate
 
-2. Download Faraday installer (.deb or .rpm)  
-<a href="https://github.com/infobyte/faraday/releases" target="_blank">GitHub</a> for Community Edition  
-<a href="https://portal.faradaysec.com/" target="_blank">Faraday Portal</a> for Professional/Corporate
-
-3. Go to your Download directory and run the following command  
+### Step 2 - Installing the package
+Go to your Download directory and run the following command  
 ```
 sudo apt install ./faraday-server_amd64.deb
 ```
@@ -18,24 +21,31 @@ sudo apt install ./faraday-server_amd64.deb
 ```
 sudo yum install ./faraday-server_amd64.rpm
 ```
+### Step 3 - Adding User to faraday Group
 
-4. Once installed, add your user to the faraday group and **re-login**
+Once installed, add your user to the faraday group and **re-login**
+
 ```
 sudo usermod -aG faraday $USER
 ```
+### Step 4 - Initializing the Database (**first time only**)   
 
-5. Initialize database (**first time only**)   
-   This will generate a random password, use it for <a href="http://localhost:5985" target="_blank">Faraday Web UI</a> and change it  
+This will generate a random password, use it for [Faraday Web UI](http://localhost:5985) and change it  
+
 ```
 faraday-manage initdb
 ```
 
-6. Import license from Faraday Portal (**Professional/Corporate** only)  
+## Importing License (Professional/Corporate **only**) 
+
 ```
 faraday-manage import-license
 ```
 
-7. Start Faraday server by running:  
+## Running Faraday
+
+Start Faraday server by running:  
+
 ```
 sudo systemctl start faraday-server
 ```
