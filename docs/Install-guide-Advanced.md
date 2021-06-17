@@ -1,4 +1,4 @@
-## Installation with Nix
+## Installation with Nix (**Community version only**)
 
 Before installing Faraday, we need to install Nix so Faraday runs with it
 

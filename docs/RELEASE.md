@@ -38,7 +38,7 @@ New features in the latest update
  * MOD dont strip new line in description when exporting csv
  * MOD improved threads management on exception
  * MOD improved performance on vulnerability filter
- * MOD improved [API documentation](www.api.faradaysec.com)
+ * MOD improved [API documentation](http://api.faradaysec.com)
  * FIX upload a report with invalid custom fields
  * ADD v3 API, which includes:
     * All endpoints ends without `/`
