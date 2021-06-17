@@ -1,100 +1,117 @@
-In this guide we are gonna learn how to develop a new plugin for Faraday.
+In this guide we are going to learn how to develop a new plugin for Faraday.
 
-1. To add custom plugins in faraday you first need to add the path where you have your plugins in the ```.faraday/server/config.ini```
+1. To add custom plugins in faraday, you first need to add the path where you have your custom plugins in the ```.faraday/server/config.ini``` file, inside [faraday_server]:
 
-```shell
-custom_plugins_folder = /home/user/new_plugin
-```
-2. Create the folder new_plugin and add the following files inside:
+    ```md hl_lines="9"
+    [faraday_server]
+    port = 5985
+    bind_address = 0.0.0.0
+    websocket_port = 9000
+    debug = false
+    secret_key = I1WHxxcCFa19SxLz6MqPoQINj
+    agent_token = E3CITLqEfISPsCqLogm8vtd0c
+    agent_registration_secret = 7W45PKETYD2YUWOW
+    custom_plugins_folder = /home/user/custom_plugins
+    ```
 
-Plugin Structure
-
-```shell
-new_plugin/
-    __init__.py # leave this file empty
-    plugin.py
-```
-
-#### Plugin classes
-
-* PluginBase
-    - PluginByExtension
-        + PluginXMLFormat
-        + PluginJsonFormat
-        
-
-```PluginBase``` is the base class, right now we support Xml (```PluginXMLFormat```), Json (```PluginJsonFormat```) and MultipleLineJson (```PluginMultiLineJsonFormat```) files but you can add other by creating a subclass of ```PluginByExtension```
-
-Your plugin class ```__init__``` method must define the ```id```, that will be the identifier of your plugin.
-
-Here's an example of the Ping tool plugin:
-```python hl_lines="3"
-def __init__(self, *arg, **kwargs):
-    super().__init__(*arg, **kwargs)
-            self.id = "ping"
-            self.name = "Ping"
-            self.plugin_version = "0.0.1"
-            self.version = "1.0.0"
-            self._command_regex = re.compile(r'^(sudo ping|ping|sudo ping6|ping6)\s+.*?')
-```
-
-Beware that it must be unique, you can list all the plugins identifiers with this command: ```python -m faraday_plygins list```
-##### PluginByExtension:
-This class adds the functionality off identify a report by its extension by setting the variable ```extension``` int the ```__init__```
-
-It can be one extension (".xml") o a list ("['.xml', '.xxx']") if your report can have multiple extensions
-##### PluginXMLFormat:
-Use this class if the plugin generates vulns from a xml file,  with a ```.xml``` extension
-
-If your report has xml format but a different extension (like nessus), remember to define the ```extension``` variable
-To identify the report set in the variable ```identifier_tag``` the main tag of the xml (example_tool in the example), it also can be one tag or a list of tags
-```python
-class ExampleXMLTool(PluginXMLFormat):
-
-    def __init__(self):
-        super().__init__()
-        self.identifier_tag = 'tool_tag'
-        self.extension = ".xml"
-        self.open_options = {"mode": "rb"} # Here you cant specify the mode to open the file, also the encoding ("encoding": "utf-8")
-```
-##### PluginJsonFormat:
-Use this class if the plugin generates vulns from a json file, with a ```.json``` extension
-
-If yor report has json format but a different extension, remember to define the ```extension``` variable
-To identify the report set in the variable ```json_keys``` a set with some of the identifiers keys of the json object
-```python
-class ExampleJsonTool(PluginJsonFormat):
-
-    def __init__(self):
-        super().__init__()
-        self.json_keys = {'name', 'hosts'}
-        self.extension = ".json"
-```
-
-##### PluginBase:
-This class give you all the main methods to create hosts, services, vulnerabilities, credentials, etc.
-See more of this and more methods on the faraday_plugins/plugins/plugin.py starting from line 338.
-```python
-def createAndAddHost(self, name, os="unknown", hostnames=None, mac=None, scan_template="", site_name="",
-                    site_importance="", risk_score="", fingerprints="", fingerprints_software=""):
-
-def createAndAddServiceToHost(self, host_id, name, protocol="tcp?", ports=None, status="open", version="unknown",
-                            description=""):
-
-def createAndAddVulnToHost(self, host_id, name, desc="", ref=None, severity="", resolution="", vulnerable_since="", 
-                            scan_id="", pci="", data="", external_id=None, run_date=None):
-
-def createAndAddVulnToService(self, host_id, service_id, name, desc="", ref=None, severity="", resolution="", 
-                            risk="", data="", external_id=None, run_date=None):
-
-def createAndAddVulnWebToService(self, host_id, service_id, name, desc="", ref=None, severity="", resolution="",
-                                website="", path="", request="", response="", method="", pname="",
-                                params="", query="", category="", data="", external_id=None, run_date=None):
-   
-def createAndAddCredToService(self, host_id, service_id, username, password):
+2. Create the folder `new_plugin` inside the `custom_plugins` folder and add the following files inside the `new_plugin` folder:
     
-```
+    Plugin Structure:
+    
+    ```shell
+    new_plugin/
+        __init__.py # leave this file empty
+        plugin.py
+    ```
+    
+    !!! warning
+        Please respect both file names:
+        
+        `__init__.py` and `plugin.py`
+
+3. With the following information and examples, develop your own plugin:
+    
+    #### Plugin classes
+    
+    * PluginBase
+        - PluginByExtension
+            + PluginXMLFormat
+            + PluginJsonFormat
+            
+    
+    ```PluginBase``` is the base class, right now we support Xml (```PluginXMLFormat```), Json (```PluginJsonFormat```) and MultipleLineJson (```PluginMultiLineJsonFormat```) files but you can add other by creating a subclass of ```PluginByExtension```
+    
+    Your plugin class ```__init__``` method must define the ```id```, that will be the identifier of your plugin.
+    
+    Here's an example of the Ping tool plugin:
+    ```python hl_lines="3"
+    def __init__(self, *arg, **kwargs):
+        super().__init__(*arg, **kwargs)
+                self.id = "ping"
+                self.name = "Ping"
+                self.plugin_version = "0.0.1"
+                self.version = "1.0.0"
+                self._command_regex = re.compile(r'^(sudo ping|ping|sudo ping6|ping6)\s+.*?')
+    ```
+    
+    Beware that it must be unique, you can list all the plugins identifiers with this command: ```python -m faraday_plygins list```
+    ##### PluginByExtension:
+    This class adds the functionality off identify a report by its extension by setting the variable ```extension``` int the ```__init__```
+    
+    It can be one extension (".xml") o a list ("['.xml', '.xxx']") if your report can have multiple extensions
+    ##### PluginXMLFormat:
+    Use this class if the plugin generates vulns from a xml file,  with a ```.xml``` extension
+    
+    If your report has xml format but a different extension (like nessus), remember to define the ```extension``` variable
+    To identify the report set in the variable ```identifier_tag``` the main tag of the xml (example_tool in the example), it also can be one tag or a list of tags
+    ```python
+    class ExampleXMLTool(PluginXMLFormat):
+    
+        def __init__(self):
+            super().__init__()
+            self.identifier_tag = 'tool_tag'
+            self.extension = ".xml"
+            self.open_options = {"mode": "rb"} # Here you cant specify the mode to open the file, also the encoding ("encoding": "utf-8")
+    ```
+    ##### PluginJsonFormat:
+    Use this class if the plugin generates vulns from a json file, with a ```.json``` extension
+    
+    If yor report has json format but a different extension, remember to define the ```extension``` variable
+    To identify the report set in the variable ```json_keys``` a set with some of the identifiers keys of the json object
+    ```python
+    class ExampleJsonTool(PluginJsonFormat):
+    
+        def __init__(self):
+            super().__init__()
+            self.json_keys = {'name', 'hosts'}
+            self.extension = ".json"
+    ```
+    
+    ##### PluginBase:
+    This class give you all the main methods to create hosts, services, vulnerabilities, credentials, etc.
+    See more of this and more methods on the faraday_plugins/plugins/plugin.py starting from line 338.
+    ```python
+    def createAndAddHost(self, name, os="unknown", hostnames=None, mac=None, scan_template="", site_name="",
+                        site_importance="", risk_score="", fingerprints="", fingerprints_software=""):
+    
+    def createAndAddServiceToHost(self, host_id, name, protocol="tcp?", ports=None, status="open", version="unknown",
+                                description=""):
+    
+    def createAndAddVulnToHost(self, host_id, name, desc="", ref=None, severity="", resolution="", vulnerable_since="", 
+                                scan_id="", pci="", data="", external_id=None, run_date=None):
+    
+    def createAndAddVulnToService(self, host_id, service_id, name, desc="", ref=None, severity="", resolution="", 
+                                risk="", data="", external_id=None, run_date=None):
+    
+    def createAndAddVulnWebToService(self, host_id, service_id, name, desc="", ref=None, severity="", resolution="",
+                                    website="", path="", request="", response="", method="", pname="",
+                                    params="", query="", category="", data="", external_id=None, run_date=None):
+       
+    def createAndAddCredToService(self, host_id, service_id, username, password):
+        
+    ```
 ---
+#### Examples:
 
 === "Plugin from XML"
 
@@ -361,49 +378,50 @@ def createAndAddCredToService(self, host_id, service_id, username, password):
     ```
 ---
 
-Test and Debug
-----
+#### Test and Debug
+
 You can test your plugin by enable the custom_plugins_folder setting, and try it with faraday.
 
 
 You can also test your plugin from the command line.
 
-##### Commands:
+##### Commands
+
 **List all available plugins**
 
-Verify that the plugins is loaded by the plugin manager
-```shell
-python -m faraday_plugins list-plugins
-
-Available Plugins:
-...
-...
-...
-example_tool - Name of the tool
-Loaded Plugins: 84
+    Verify that the plugins is loaded by the plugin manager
+    ```shell
+    python -m faraday_plugins list-plugins
+    
+    Available Plugins:
+    ...
+    ...
+    ...
+    example_tool - Name of the tool
+    Loaded Plugins: 84
 ```
 
 **Test plugin report detection**
 
-Verify that your file is detected by your plugin
-
-```shell
-python -m faraday_plugins detect-report /path/to/report.xml
-
-Plugin: example_tool
-```
+    Verify that your file is detected by your plugin
+    
+    ```shell
+    python -m faraday_plugins detect-report /path/to/report.xml
+    
+    Plugin: example_tool
+    ```
 
 
 **Test plugin process report**
 
-Verify that your plugin parses the file ok and generate the json structure that will be loaded into faraday
-
-```shell
-python -m faraday_plugins process-report --plugin_id YourPluginId /path/to/report.xml
-
-
-{"hosts": [{"ip": "10.23.49.232", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.232.62.20", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some other text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/login.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.12.37.24", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Yet another vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}], "command": {"tool": "example_tool", "command": "example_tool", "params": "/path/to/report.xml", "user": "faraday", "hostname": "", "start_date": "2020-04-01T18:43:34.552623", "duration": 2650, "import_source": "report"}}
-```
+    Verify that your plugin parses the file ok and generate the json structure that will be loaded into faraday
+    
+    ```shell
+    python -m faraday_plugins process-report --plugin_id YourPluginId /path/to/report.xml
+    
+    
+    {"hosts": [{"ip": "10.23.49.232", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.232.62.20", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some other text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/login.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.12.37.24", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Yet another vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}], "command": {"tool": "example_tool", "command": "example_tool", "params": "/path/to/report.xml", "user": "faraday", "hostname": "", "start_date": "2020-04-01T18:43:34.552623", "duration": 2650, "import_source": "report"}}
+    ```
 
 
 If you dont have faraday-server installed or dont have the custom_plugins_folder setting, you can use the ```--custom_plugins_folder``` parameter with any if the commands (list, detect and process)
