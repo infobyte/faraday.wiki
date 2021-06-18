@@ -1,5 +1,5 @@
 !!! error "Deprecated" 
-    We announced our decision to no longer maintain Faraday Client for our customers. We want to thank you for using it and provide feedback!
+    We announced our decision to no longer maintain Faraday Plugin for our customers. We want to thank you for using it and provide feedback!
     <br>
     See how to move into [faraday-cli](/faraday-cli/)
 
