@@ -160,7 +160,7 @@ docker stack deploy -c docker-compose.yml faraday
 ```
 
 ### Web UI
-Once Faraday Server is running you'll have to obtain the container's IP address. For this, run:
+Once Faraday Server is running, you'll have to obtain the container's IP address. For this, run:
 ```
    docker inspect $(docker ps -lq) | grep \"IPAddress
 ```

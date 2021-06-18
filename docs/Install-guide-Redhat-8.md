@@ -1,4 +1,6 @@
-#Before installation
+# RedHat8 
+
+## Before installation
 
 Please note that PostgreSQL YUM repository and Faraday, depend on EPEL repository for some packages. Users with RHEL, CentOS, etc. should install EPEL repo RPM along with PGDG repo RPMs to satisfy dependencies. In order to do that, follow these instructions:
 
@@ -14,15 +16,14 @@ yum repolist
 
 ```
 
-# RedHat8 Installation Guide
+## RedHat8 Installation Guide
 
 1. Install PostgreSQL >= **9.6** (local or [remote]).
    Follow the Postgres installation guide for Redhat: <a href="https://www.postgresql.org/download/linux/redhat/" target="_blank">Postgres(RedHat) </a>  
 
 2. Download Faraday installer (.rpm)  
-<a href="https://github.com/infobyte/faraday/releases" target="_blank">GitHub</a> for Community Edition  
-<a href="https://portal.faradaysec.com/" target="_blank">Faraday Portal</a> for Professional/Corporate
-
+      * [GitHub](https://github.com/infobyte/faraday/releases) for Community Edition  
+      * [Faraday Portal](https://portal.faradaysec.com) for Professional/Corporate
 3. Go to your Download directory and run the following command
 ```
 sudo yum install ./faraday-server_amd64.rpm
@@ -63,12 +64,15 @@ sudo faraday-manage initdb
 sudo setenforce 0
 ```
 
-# Importing License
+## Importing License
 
-1. Import license from Faraday Portal (**Professional/Corporate** only)  
+### Step 1
+Import license from Faraday Portal (**Professional/Corporate** only)  
 ```
 faraday-manage import-license
 ```
+
+### Step 2
 
 2. Start Faraday server by running:  
 ```

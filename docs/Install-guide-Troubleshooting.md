@@ -56,7 +56,7 @@ sudo rm -rf /nix
 
 **Error: while setting up the build environment: mounting /proc: Operation not permitted**
 
-This happens when running Nix on a container like LXC or similar. In this cases, you should disable the sandbox.
+This happens when running Nix on a container like LXC or similar. In theses cases, you should disable the sandbox.
 
 First, create the following file:
 
