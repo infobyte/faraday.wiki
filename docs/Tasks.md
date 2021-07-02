@@ -50,4 +50,4 @@ With that, you can assign a specific Task with a due date to a pentester. Also, 
 ![](/images/tasks/sidebar_icon.png)
 
 
-[a link](docs/files/templates/task/methodology_hardware_top_10.csv)
+[a link](./files/templates/task/methodology_hardware_top_10.csv)
