@@ -14,36 +14,40 @@ All default Methodology files are available at the bottom of this page. Download
 
 You can download the methodologies at the bottom of this article.
 
-#ima
+![](/images/task/new_methodology.png)
 
-Creating you own Methodology
+## Creating you own Methodology
 Create a .csv file with the following fields:
 
 name
 description
 Then, use the "Import" button and select your new .csv to load your custom Methodology to Faraday.
 
-#ima
+![](/images/tasks/methodologies_list.png)
 
-Downloading your preferred Methodology
+## Downloading your preferred Methodology
 Do you have a custom Methodology created from scratch? Click in "Download CSV for current Methodology" and you will download a .csv file with the information for it!
 
-#ima
+## Kanban View
+![](/images/tasks/kanban_methodologies.png)
 
 If you click on the Methodology name, you'll access the Kanban view for it.
 
 You can use drag and drop to change the status of the different Tasks, or you can create a new one. You can also edit or delete a task.
 
-Task
+## Task
 Methodologies contain Tasks, which include the following fields:
 
-Name
-Description
-Due date
-Status
-Users assigned
-Tags
+* Name
+* Description
+* Due date
+* Status
+* Users assigned
+* Tags
+
 With that, you can assign a specific Task with a due date to a pentester. Also, tag a chunk of Tasks for a better appreciation in the Kanban view. 
 
-#ima
+![](/images/tasks/sidebar_icon.png)
 
+
+[a link](docs\files\templates\task\methodology_hardware_top_10.csv)
