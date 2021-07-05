@@ -49,5 +49,16 @@ With that, you can assign a specific Task with a due date to a pentester. Also, 
 
 ![](/images/tasks/sidebar_icon.png)
 
+## Download links
 
-[a link](./files/templates/task/methodology_hardware_top_10.csv)
+[Methodology Hardware Top 10](./files/templates/task/methodology_hardware_top_10.csv)
+
+[Methodology  Mobile Security](./files/templates/task/methodology_mobile_security.csv)
+
+[Methodology Network Pentest](./files/templates/task/methodology_network_pentest.csv)
+
+[Methodology OWASP Top 10](./files/templates/task/methodology_owasp_top_10.csv)
+
+[Methodology PCI DSS 6.5](./files/templates/task/methodology_pci_dss_6.5.csv)
+
+[Methodology PCI DSS 11.2](./files/templates/task/methodology_pci_dss_11.2.csv)
