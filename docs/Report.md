@@ -8,7 +8,7 @@ The **Executive Report** feature lets you create (as the name implies) reports u
 ## Managing Executive Reports
 To manage your reports you need to access Faraday's Web UI and click on the Executive Report icon:
 
-![Icon](images\executive_reports\icon.png)
+![Icon](./images/executive_reports/icon.png)
 
 All the reports will be listed, including their information, status and link to download.
 
@@ -37,11 +37,11 @@ The following are a sort of placeholder fields for information that's commonly a
 * Conclusions   
 * Recommendations   
 
-![Excecutive](./images\executive_reports\executive_report_1.png)
+![Excecutive](./images/executive_reports/executive_report_1.png)
 
 Faraday processes all the information and spits out a shiny new report that is automatically available for download.
 
-![Report](./images\executive_reports\template_faraday_word.png)
+![Report](./images/executive_reports/template_faraday_word.png)
 
 
 ## Filtering
@@ -58,7 +58,7 @@ At least one vulnerability must be tagged in order to have the option to generat
 These two parameters (confirmed and tags) can be mixed to create different outcomes.
 
 
-![Excecutive_report_for_test](./images\executive_reports\executive_report_2.png)
+![Excecutive_report_for_test](./images/executive_reports/executive_report_2.png)
 
 ## Deleting a Workspace
 From the Executive Report window, select the document and click on Delete ![delete](./images/executive_reports/delete_button.png)
@@ -77,4 +77,6 @@ The  **grouped  dataset**  groups vulnerabilities by name and description. If tw
 Keep in mind that each template should be designed for a specific dataset and that these are not interchangeable. The default templates that come with your instance are located at
 
 `/home/faraday/.faraday/executive_reports_templates/`
+
+
 
