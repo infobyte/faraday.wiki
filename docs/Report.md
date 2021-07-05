@@ -31,6 +31,7 @@ If, instead, you want a new report that is exactly like an existing one but with
 
 
 The following are a sort of placeholder fields for information that's commonly added to most reports. They are text fields and can be used for any relevant information, not just for what they're named after:
+
 * Scope   
 * Objectives   
 * Summary   
