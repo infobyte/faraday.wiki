@@ -5,7 +5,7 @@ As Faraday allows you to keep all of your pentests in one place, we thought it w
 
 As an example, this is how some of the current reports look:
 
-![image](/images/data-analysis/overview.png)
+![image](/images/data_analysis/overview.png)
 
 * Tools findings by severity and targets.
 * Vulnerability severity cluster.
@@ -23,8 +23,8 @@ As an example, this is how some of the current reports look:
 
 Some Example charts:
 
-![image](/images/data-analysis/graph1.png)
+![image](/images/data_analysis/graph1.png)
 
-![image](/images/data-analysis/graph2.png)
+![image](/images/data_analysis/graph2.png)
 
-![image](/images/data-analysis/graph3.png)
+![image](/images/data_analysis/graph3.png)
