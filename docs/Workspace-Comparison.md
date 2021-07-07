@@ -1,5 +1,15 @@
 # Workspace Comparison
 
-**This feature is only available for our [Professional and Corporate](https://www.faradaysec.com/#download) versions.**
+Workspace Comparison
 
-If you're already a client and want to know more about this feature, please visit our [Knowledge Base](https://support.faradaysec.com/portal/kb/articles/article-31-5-2019).
+This feature lets you easily see and assess the differences between two of your Workspaces.
+
+Select the workspaces you would like to compare.
+
+![image](/images/workspace-comparison/graph1.png)
+
+![image](/images/workspace-comparison/graph2.png)
+
+![image](/images/workspace-comparison/graph3.png)
+
+![image](/images/workspace-comparison/graph4.png)
