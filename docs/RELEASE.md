@@ -1,11 +1,65 @@
 New features in the latest update
 =====================================
 
+3.16.2 [Jul 2nd, 2021]:
+---
+ * FIX bug where workspaces are not updatable by UI
+
+3.16.1 [Jul 2nd, 2021]:
+---
+* MOD only show settings of this version in faraday-manage settings
+* FIX update minimum version of click dependency
+
+3.16.0 [Jun 29th, 2021]:
+---
+ * BREAKING CHANGE: API V2 discontinued
+ * BREAKING CHANGE: Changed minimum version of python to 3.7
+ * ADD agent parameters has types (protocol with agent and its APIs)
+ * ADD move settings from `server.in` to a db model
+ * ADD (optional) query logs
+ * MOD new threads management
+ * MOD vulnerabilities' endpoint no longer loads evidence unless requested with `get_evidence=true`
+ * FIX now it is not possible to create workspace of name "filter"
+ * FIX bug with dates in the future
+ * FIX bug with click 8
+ * FIX bug using --port command
+ * FIX endpoints returning 500 as status code
+ * REMOVE the need tom CSRF token from evidence upload api
+Changes in Faraday Professional:
+ * ADD reports can contain user comments
+ * ADD special characters restrictions to faraday-manage create-superuser
+ * ADD randomized id within the generated executive reports
+ * ADD API limited by license presence
+ * ADD redis support as session storage.
+ * ADD server configuration by API
+ * MOD Roles now works with the security library, making API and database changes
+ * MOD code style improvements
+ * FIX endpoints returning 500 as status code
+Changes in Faraday Corporate:
+ * ADD improved regex for scheduled agents
+ * ADD issue types gotten from directly from the user Jira instance's API
+ * MOD match ServiceNow OAuth endpoint's URL with the same format as Jira
+ * FIX typo when running faraday-manage database-schema
+ * FIX error downloading logs using LDAP
+ * REMOVE unnecessary data sent to integrations endpoints
+ 
+3.15.0 [May 18th, 2021]:
+---
+
+ * ADD `Basic Auth` support
+ * ADD support for GET method in websocket_tokens, POST will be deprecated in the future
+ * ADD CVSS(String), CWE(String), CVE(relationship) columns to vulnerability model and API
+ * ADD agent token's API says the renewal cycling duration
+ * MOD Improve database model to be able to delete workspaces fastly
+ * MOD Improve code style and uses (less flake8 exceptions, py3 `super` style, Flask app as singleton, etc)
+ * MOD workspaces' names regex to verify they cannot contain forward slash (`/`)
+ * MOD Improve bulk create logs
+ * FIX Own schema breaking Marshmallow 3.11.0+
+ * UPD flask_security_too to version 4.0.0+
 
 3.14.4 [Apr 15th, 2021]:
 ---
  * Updated plugins package, which update appscan plugin
-
 
 3.14.3 [Mar 30th, 2021]:
 ---
@@ -108,6 +162,9 @@ New features in the latest update
  * Cleanup old sessions when a user logs in
  * Remove unmaintained Flask-Restless dependency
  * Remove pbkdf2\_sha1 and plain password schemes. We only support bcrypt
+
+3.11.2:
+---
 
 3.11.1 [Jun 3rd, 2020]:
 ---
@@ -310,9 +367,6 @@ compatible with python 3.
  * Fix bug when using custom fields, we must use the field_name instead of the display_name
  * Fix user's menu visibily when vuln detail is open.
  * Fix bug in status report that incorrectly showed standard vulns like if they were vulnwebs
-
-3.7.2:
----
 
 3.7:
 ---

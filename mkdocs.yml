@@ -20,7 +20,7 @@ nav:
     - Home: 
         - Home: index.md
         - Changelogs:
-            - Faraday Server v3.16: Faraday Server.md
+            - Faraday Server v3.16: RELEASE.md
     - Install:
         - Faraday Server:
             - Linux: Install-guide-Linux.md
