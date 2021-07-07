@@ -15,11 +15,14 @@
 * [What if I want to add a Vulnerability manually?](#adding-manually)
 * [How do I bind Faraday to 0.0.0.0?](#0.0.0.0)
 * [Where are my credentials?](#where-are-my-credentials)
-* [I lose my credentials?](#i-lose-my-credentials)
+* [If lose my credentials?](#i-lose-my-credentials)
 
 
      
-**Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)**
+Generate a support ticket to get aid from [our Help Desk staff](https://support.faradaysec.com/portal/en/newticket).
+
+If you are using Faraday community, you can reach us by using [our GitHub issues page](https://github.com/infobyte/faraday/issues).
+
 
 
 ## Topics
