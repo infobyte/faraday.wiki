@@ -6,7 +6,7 @@ Faraday has 2 APIs on the Client:
 and one API on the Server:
 -  A **Server RESTful API** by default running on 127.0.0.1:5985
 
-To see information about the Server API, follow this link: https://github.com/infobyte/faraday/wiki/API-Server
+To see information about the Server API, follow this link: [API-Server] 
 We recommend to use the server API instead of the client API.
 
 There are a number of examples on using this on our [[Faraday Plugin]] wiki page. There's further information on the persistance server documentation available in the _persistence/server/docs_ directory.
@@ -317,3 +317,5 @@ The following endpoints are available:
 * DELETE /_api/ws/**workspace\_name**/doc/**doc\_id**: Delete a generic object
 
 Here you can see an example script that creates a new Workspace:
+
+[API-Server]:../API-Server
