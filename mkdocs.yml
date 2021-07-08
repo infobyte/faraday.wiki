@@ -69,6 +69,9 @@ nav:
             - ServiceNow: integration-servicenow.md
             - LDAP: LDAP.md
             - 2nd Factor: 2-Factor-Authentication.md
+        - Custom Fields:
+            - Using Custom Fields: Custom-Fields.md
+            - API: Custom-Fields-API.md
         - Scripts: Scripts.md
         - Workflow:
             - Agents: agents.md

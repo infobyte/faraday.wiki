@@ -4,7 +4,7 @@ This plugin can be set from Faraday's Plugin Configuration, where the informatio
 [Host]  
 
 
-![](images/beef/beef-plugin)
+![](images/beef/beef-plugin.png)
 
 By default this plugin is disabled, change the enable boolean in order to use it  
 
