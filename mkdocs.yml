@@ -52,6 +52,7 @@ nav:
         - Operations:
             - Scheduling: Scheduling.md
             - KB: Vulnerability-Templates-(KB).md
+        - Settings: Settings.md
     - Using Faraday:
         - Arch: Architecture.md
         - API:

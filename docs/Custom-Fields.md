@@ -3,7 +3,7 @@ Custom Fields allow you to extend the vulnerability's model with more fields. Cu
 
 With our [Professional and Corporate](https://www.faradaysec.com/#download) versions, you can use the Custom Fields in the [Executive Report](/Report).
 
-If you want to learn more about the usage of Custom Fields through Faraday's API, follow this [link](https://github.com/infobyte/faraday/wiki/Using-custom-fields-from-the-API).
+If you want to learn more about the usage of Custom Fields through Faraday's API, follow this [link](/Custom-Fields-API).
 
 ## How to create Custom Fields
 

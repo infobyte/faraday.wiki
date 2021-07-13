@@ -67,7 +67,7 @@ Memory: 4 GB RAM (8 GB RAM recommended)
 
 Current tests include ​Debian​, ​Ubuntu​, ​Kali​, ​Backtrack​ and ​OSX Maverick 10.9.2​.
 
-If instead of installing you want to take a quick look at Faraday you can also use [​Docker](https://github.com/infobyte/faraday/wiki/installation-docker)​.
+If instead of installing you want to take a quick look at Faraday you can also use [Docker](/Install-guide-Docker)​.
 
 <a name="after-purchase"></a>
 ### I purchased a License, now what?
@@ -99,7 +99,7 @@ To get the latest available version:
 
 <a name="adding-manually"></a>
 ### What if I want to add a Vulnerability manually?
-You can do this using our Web UI, read our documentation on [manually adding vulnerabilities](https://github.com/infobyte/faraday/wiki/Status-Report#vulnerability-creation).
+You can do this using our Web UI, read our documentation on [manually adding vulnerabilities](/Vulns).
 
 
 <a name="0.0.0.0"></a>
