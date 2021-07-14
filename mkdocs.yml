@@ -59,6 +59,9 @@ nav:
             - API Token: API-Token.md
             - API Client2 --deprecated: Client's-API.md
             - API Client --deprecated: API-Client.md
+        - Custom Fields:
+              - Custom Fields: Custom-Fields.md
+              - Custom Fields-API: Custom-Fields-API.md
         - Extensions:
             Burp: Burp-proxy-extender.md
             Beef: BeEF.md
