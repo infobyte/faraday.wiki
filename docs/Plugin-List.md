@@ -103,7 +103,7 @@ If you think your favourite tool is missing [code your own plugin](https://githu
 * [W3af](https://twitter.com/w3af) (REPORT) (XML)
 * [Wapiti](http://wapiti.sourceforge.net/) (CONSOLE)
 * Wcscan (CONSOLE)
-* [Webfuzzer](http://gunzip.altervista.org/g.php?f=projects#webfuzzer) (CONSOLE)
+* [Wfuzz](https://github.com/xmendez/wfuzz) (CONSOLE)
 * [WebInspect](https://resources.infosecinstitute.com/webinspect/#gref) (REPORT,CONSOLE)
 * [Wfuzz](https://wfuzz.readthedocs.io/en/latest/index.html) (CONSOLE)
 * whois (CONSOLE)
