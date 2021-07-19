@@ -8,7 +8,7 @@ $ faraday-manage COMMAND
 
 If you run only `faraday-manage`, it will list you all the available commands.
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/backend/Option-view.png)
+![](./images/manage/manage.png)
 
 ### Available Commands
 
@@ -69,13 +69,13 @@ This command will check the state in which Faraday is. It checks that:
 You can run this command with the following parameters:
 
 ```
---check_postgresql
+--check-postgresql
 
---check_faraday
+--check-faraday
 
---check_dependencies
+--check-dependencies
 
---check_config
+--check-config
 ```
 
 #### support

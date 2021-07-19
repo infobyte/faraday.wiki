@@ -5,9 +5,9 @@
 ### Intro
 Custom Fields allow you to extend the vulnerability's model with more fields. Custom fields type can be **int**, **str** and **list**.
 
-With our [Professional and Corporate](https://www.faradaysec.com/#download) versions, you can use the Custom Fields in the [Executive Report](https://github.com/infobyte/faraday/wiki/Executive-Report).
+With our [Professional and Corporate](https://www.faradaysec.com/#download) versions, you can use the Custom Fields in the [Executive Report](./Report.md).
 
-If you want to learn more about the usage of Custom Fields through Faraday's API, follow this [link](https://github.com/infobyte/faraday/wiki/Using-custom-fields-from-the-API).
+If you want to learn more about the usage of Custom Fields through Faraday's API, follow this [link](./Using-custom-fields-from-the-API.md).
 
 <a name="cf_creation"></a>
 ## How to create Custom Fields

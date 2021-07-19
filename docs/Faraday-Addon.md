@@ -3,7 +3,7 @@ Faraday Addon is a simple addon for automate reporting vulnerabilities from the 
 ## Compatibility
 For the moment, Faraday Addon is only available for Firefox Quantum. We are working for an stable Chrome release.
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/faraday_addon/firefox-icon.png)
+![](./images/addons/firefox-icon.png)
 
 ## Installation
 

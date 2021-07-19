@@ -52,6 +52,7 @@ nav:
         - Operations:
             - Scheduling: Scheduling.md
             - KB: Vulnerability-Templates-(KB).md
+        - Settings: Settings.md
     - Using Faraday:
         - Arch: Architecture.md
         - API:
@@ -61,7 +62,7 @@ nav:
             - API Client --deprecated: API-Client.md
         - Extensions:
             Burp: Burp-proxy-extender.md
-            Beef: BeEF.md
+            Beef: beef.md
         - Integrations:
             - GitLab: integration-gitlab.md
             - Jira: integration-jira.md

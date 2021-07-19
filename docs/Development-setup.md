@@ -1,4 +1,4 @@
-### To use faraday follow the [new Faraday Install Guide](https://github.com/infobyte/faraday/wiki/Install-Guide). This is for development
+### To use faraday follow the [new Faraday Install Guide](../Install-Guide-Linux). This is for development
 
 ## Index
 
@@ -7,7 +7,6 @@
 
 ## Topics
 
-<a name="faraday-server-commu"></a>
 ### Faraday Server
 
 Faraday Server is the interface between PostgreSQL and Faraday Client and WebUI. The server's responsibility is to transmit information between the client or WebUI and PostgreSQL, and make sure that they are kept in sync. The Web UI client, which allows you to handle enormous workspaces from your favorite web browser.
@@ -32,9 +31,8 @@ After doing so, make sure to [install system dependencies](#server-system-depend
 
 Faraday Server is built with minimum requirements. This is by design, so you can install it even on the most bare-bones machine you can possibly imagine.
 
-The Python requirements for the server are stored in the [`requirements_server.txt` file](https://github.com/infobyte/faraday/blob/dev/requirements_server.txt).
+The Python requirements for the server are stored in the [requirements](requirements.md).
 
-<a name="server-system-dependencies"></a>
 #### Installing system dependencies
 
 ##### Debian based distributions (Debian, Ubuntu, Backtrack, etc)

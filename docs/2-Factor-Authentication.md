@@ -5,7 +5,7 @@
 1. Google Authenticator [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en)
 2. Google Authenticator [iOS](https://itunes.apple.com/us/app/google-authenticator/id388497605?mt=8)
 3. Authy [Android](https://play.google.com/store/apps/details?id=com.authy.authy&hl=en)
-4. Authy [iOS]
+4. Authy [iOS](https://authy.com/download/)
 5. OTP Authenticator [Android, Open Source](https://github.com/0xbb/otp-authenticator)
 
 ## Activate 2FA
