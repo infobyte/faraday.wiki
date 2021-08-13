@@ -1,8 +1,11 @@
 ### Index
 <a name="index"></a>
 * [Run Faraday Server](#run-faraday-server)
+
 * [Run Faraday's commands and binary files](#run-binary-files)
+
 * [Connect to Faraday Server from a remote machine](#run-faraday-remote)
+
 
 <a name="run-faraday-server"></a>
 ### Run Faraday Server
@@ -60,7 +63,7 @@ To run Faraday ZSH Terminal command, follow this instruction:
 
 #### Faraday Manage
 
-Faraday Manage is a backend tool that gives us a hand with Faraday's configuration. For more information, take a look at this [wiki](https://github.com/infobyte/faraday/wiki/Faraday-Manage).
+Faraday Manage is a backend tool that gives us a hand with Faraday's configuration. For more information, take a look at this [wiki](/Faraday-Manage/).
     
 To run Faraday Manage command, execute the following command:
 
