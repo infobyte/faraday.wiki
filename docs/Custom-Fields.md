@@ -16,22 +16,22 @@ If you want to learn more about the usage of Custom Fields through Faraday's API
 
 You can create/edit/delete a Custom Field from [Settings](./Settings.md). Let's create one as an example:
 
-![](../images/custom_fields/custom_field_new.png)
+![](./images/custom_fields/custom_field_new.png)
 
 * You must fill the following fields in order to create a Custom Field:
     * _Display name_: the display name that you will see on the vulnerability form.
     * _Name_: the name of the field (must be unique).
     * _Type_: data type of the field, it can be: **int**, **str** or **list**.
 
-       ![](../images/custom_fields/custom_field_creating.png)
+       ![](./images/custom_fields/custom_field_creating.png)
 
 * Once you create a Custom Field, you will see it listed as below:
 
-  ![](../images/custom_fields/custom_field_list.png)
+  ![](./images/custom_fields/custom_field_list.png)
 
 * After successfully creating the custom field, you will see it on the vulneraibity form:
 
-  ![](../images/custom_fields/custom_field_in_vuln_form.png)
+  ![](./images/custom_fields/custom_field_in_vuln_form.png)
 
 ### From Terminal
 **Step 1:** Add custom field
@@ -60,4 +60,4 @@ New CustomField will be added to vulnerability -> Order 0 (cvss,CVSS,str) <-, co
 
 **Step 3:** After successfully creating the custom field, you will see it on the vulneraibity form:
 
-![Vulnerability custom fields](../images/custom_fields/vulnerability_custom_field.png)
+![Vulnerability custom fields](./images/custom_fields/vulnerability_custom_field.png)
