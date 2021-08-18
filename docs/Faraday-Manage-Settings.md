@@ -1,26 +1,25 @@
 ### Faraday-manage settings
 
-The porpouse of this documentation is to explain how to use `faraday-manage settings` 
+The purpose of this documentation is to explain how to use `faraday-manage settings` 
 
---
+
 
 #### Update executive reports configuration
-In case you want to update executive reports configuration to enable markdown
+To update executive reports configuration to enable markdown
 ```
 faraday-manage settings -a show executive_reports
 
 markdown: True
 border_size: 3
 ```
-Then restart your Faraday server instance
+Then restart your Faraday Server instance
 ```
 systemctl restart faraday-server
 ```
 
---
 
-#### Update smtp configuration
-To setup your smtp configurations
+#### Update SMTP configuration
+To setup your SMTP configurations
 
 ```
 faraday-manage settings -a update smtp
@@ -35,7 +34,7 @@ ssl:
 
 Then update every field to the desired configuration
 
---
+
 #### Update reports configuration and custom plugin folder
 
 To update the custom plugin folder run the following command
@@ -45,9 +44,10 @@ faraday-manage settings -a update reports
 ignore_info_severity[False]: 
 custom_plugins_folder:
 ```
-then update the field custom plugin folder to the specified path
 
---
+Then update the field custom plugin folder to the specified path
+
+
 #### Update dashboard configuration
 
 To update the dashboard configuration,
