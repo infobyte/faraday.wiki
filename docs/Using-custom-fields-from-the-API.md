@@ -28,7 +28,7 @@ def faraday_authentication(host, username, password):
 
 ## Step 2: Create Custom Fields
 
-In order to create a new Custom Field, follow the steps specified in this [wiki page](https://github.com/infobyte/faraday/wiki/Custom-fields#how-to-create-custom-fields).
+In order to create a new Custom Field, follow the steps specified in this [wiki page](./Custom-Fields.md).
 
 ## Step 3: Create a vulnerability from the API
 
@@ -96,7 +96,7 @@ Before using the API, you need to understand how to send the data to the server.
 ```
 This mean that in our database we have a _Host_ with id _24_. If you don't specify this two fields, you will get an invalid response.
 
-You can learn more about the API Server by following this [link](https://github.com/infobyte/faraday/wiki/API-Server)
+You can learn more about the API Server by following this [link](./API-Server.md)
 
 
 #### Code sample for creating a vulnerability
