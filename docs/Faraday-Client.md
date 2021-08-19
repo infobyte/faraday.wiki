@@ -14,7 +14,7 @@ To access Faraday GTK, run the following command in Faraday's folder:
     $ faraday-client
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_main_window.png)
+![](./images/client/gtk_main_window.png)
 
 You will be presented with a special version of your own [ZSH terminal](https://en.wikipedia.org/wiki/Z_shell#Origin). Just as with GTK, Faraday intercepts every command you execute and checks if there's a plugin available. If there is, Faraday will interpret all the relevant information like ip adresses, hostnames, services, vulnerabilities, websites, and notes that the command generates.
 
