@@ -46,3 +46,4 @@ faraday-manage database-schema
 - [faraday_plugins](https://github.com/infobyte/faraday_plugins)
 - [burp_addon](https://github.com/infobyte/faraday_burp)
 - [zap_addon](https://github.com/infobyte/faraday_zap)
+
