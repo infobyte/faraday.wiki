@@ -59,7 +59,7 @@ Keep in mind that Plugins don't run on the Server, so if you're trying to copy t
 
 You can go to your [Status Report](https://github.com/infobyte/faraday/wiki/Status-Report) in the Web GUI, filter the vulnerabilities by whichever parameter you'd like, select them all and then click on Delete to remove them form the database.
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/status_report/delete_vulns.png)
+![](./images/status_report/delete_vulns.png)
 
 If for any reason you don't want to, or you can't access the WebUI (or maybe even you'd like to automatize this task) you can use our [Searcher](https://github.com/infobyte/faraday/wiki/Searcher).
 

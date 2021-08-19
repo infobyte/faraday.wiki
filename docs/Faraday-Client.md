@@ -29,7 +29,7 @@ At the rightmost border, you'll be able to open a file chooser to import any rep
 
 The **sidebar** has two tabs, one for Workspaces and the other for Hosts. The Workspaces tab allows you to change Workspaces, while the Hosts tab shows you all the hosts in your current workspace, plus the amount of vulnerabilities found in each one of them inside parenthesis. Clicking on a host will show you more detailed information:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_host_info_dialog.png)
+![](./images/client/gtk_host_info_dialog.png)
 
 Here, the leftmost tree represents the Host itself, with all its interfaces as children. The interfaces, too, have children, which are the services of each interface. All of these items have the number of vulnerabilities discovered, inside parentheses.
 
@@ -46,7 +46,7 @@ The **status-bar** has information about your workspace and also buttons to acce
 <a name="conflicts-dialog"></a>
 #### Conflicts resolution dialog
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_conflicts_dialog.png)
+![](./images/client/gtk_conflicts_dialog.png)
 
 When Faraday finds an object which clashes with one you have already saved, it will inform you there's a conflict. Imagine you have a host marked as a Windows machine, but a tool detects a Linux installation. It's a conflict!
 
@@ -55,7 +55,7 @@ Faraday will show you the two conflicting objects, with its differences highligh
 <a name="notifications-dialog"></a>
 #### Notifications dialog
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_notifications_dialog.png)
+![](./images/client/gtk_notifications_dialog.png)
 
 
 Faraday is a **multi-user** integrated penetration test environment. That's why keeping up with changes coming from your collaborators is so important, and its why the notifications dialog exists.
@@ -67,11 +67,11 @@ While working, the notifications counter will increase as new changes come from 
 
 If you wish to add a report from a previous scan, you can also do it from the GTK Client.
 
-To do so, click on the Report Button ![](https://raw.github.com/wiki/infobyte/faraday/images/client/report_button.png)
+To do so, click on the Report Button ![](./images/client/report_button.png)
 
 A dialog will open, from which you can select the tool that was used to generate the Report:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/plugins_list.png)
+![](./images/client/plugins_list.png)
 
 All the data in the report will be processed and added to the active Workspace, and the console will show a message when the plugin starts and ends.
 
@@ -88,7 +88,7 @@ First, you need to run Faraday with no GUI:
     $ faraday-client --gui=no-gui
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/no_ui.png)
+![](./images/client/no_ui.png)
 
 Now, run Faraday Terminal:
 
@@ -96,7 +96,7 @@ Now, run Faraday Terminal:
     $ faraday-terminal
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/no_ui2.png)
+![](./images/client/no_ui2.png)
 
 ### Using oh-my-zsh
 

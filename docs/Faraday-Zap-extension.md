@@ -11,19 +11,19 @@ The first thing we need to do is to download [Faraday Zap Extension](https://git
 ### Configuring Faraday Zap Extension
 Once we have downloaded it, we need to load it into OWASP Zap. You can load an add-on as the sample image below or by typing [Ctrl + L]:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/load-add-on.png)
+![](./images/plugins/zap/load-add-on.png)
 
 Now we need to authenticate into the Faraday Zap extension by using our Faraday's credentials. Go into _Tools/Faraday configuration_ options or type [Ctrl+Alt+F]:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/faraday-conf-menu-item.png)
+![](./images/plugins/zap/faraday-conf-menu-item.png)
 
 Type your credentials and set the Faraday Server URL to the correct one. Then click _Login_:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/auth-panel.png)
+![](./images/plugins/zap/auth-panel.png)
 
 Once you are logged in, you can go to the _Configuration_ tab and select the workspace where you want to work in:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/config-panel.png)
+![](./images/plugins/zap/config-panel.png)
 
 **Note:** by clicking on _Refresh_, you can update your workspaces from Faraday.
 
@@ -32,15 +32,15 @@ Now that you have configured Faraday Zap extension, you can proceed to send issu
 
 * Sending a request:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/send-request.png)
+![](./images/plugins/zap/send-request.png)
 
 * Sending an alert:
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/send-alert.png)
+![](./images/plugins/zap/send-alert.png)
 
 ### Uninstalling Faraday Zap Extension
 
 To uninstall the extension, go into _Manage Add-ons_, select the extension named _Faraday_ and then click on _Uninstall Selected_
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/plugins/zap/uninstall-plugin.png)
+![](./images/plugins/zap/uninstall-plugin.png)
 
