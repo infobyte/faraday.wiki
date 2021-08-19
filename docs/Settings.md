@@ -10,7 +10,7 @@ As you can see, for now we have two sections: Custom Fields and Ticketing Tools.
 
 ### Custom Fields
 
-You can create/edit/delete a [Custom Field](https://github.com/infobyte/faraday/wiki/Custom-Fields) from Settings. Let's create one as an example:
+You can create/edit/delete a [Custom Field](./Custom-Fields.md) from Settings. Let's create one as an example:
 
 ![](./images/settings/custom_field_new.png)
 

@@ -54,6 +54,10 @@ $ git clone https://github.com/infobyte/faraday_agent_dispatcher
 ```
 
 ```bash
+$ git clone https://github.com/infobyte/faraday_agent_parameter__types
+```
+
+```bash
 $ pip3 install faraday_agent_dispatcher
 ```
 
@@ -62,6 +66,7 @@ After this, you need to run the configuration wizard:
 ```bash
 $ faraday-dispatcher config-wizard
 ```
+
 ```bash
 Do you want to edit the [A]gent or the [E]xecutors? Do you want to [Q]uit? (A, E, Q) [Q]: A
 Section: server

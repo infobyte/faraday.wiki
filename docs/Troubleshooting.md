@@ -4,7 +4,7 @@ This guide is intended to provide solutions for common problems. If your problem
 
 Before moving on, verify that you are using the latest available version running the Client and the Server using `--version` or `-v`.
 
-To get the latest available version visit <https://github.com/infobyte/faraday/releases/latest>
+To get the latest available version visit [GitHub](https://github.com/infobyte/faraday/releases/latest)
 
 We recommend upgrading to the latest version before proceeding.
 
@@ -24,8 +24,6 @@ In this section we will show common errors and possible solutions. We recommend 
 * [A plugin added too much information to my database](#remove-by-severity)
 * [How to reset Faraday Server password](#change-password)
 * [Can't access Faraday Server remotely](#faraday-server-access-problems)
-* [OSx GTK not working IP ERROR](#osx-gtk-not-working)
-* [OSx GTK not working AttributeError: 'module' object has no attribute 'require_version'](#osx-gtk-depencencies)
 * [[Errno 2] No such file or directory: '/home/USERNAME/.faraday/config/config.xml'](#user.xml-not-found)
 * [Updating Nginx Configuration](#updating-nginx-configuration)
 * [Error while backing up the database](#backup-error)
@@ -86,45 +84,6 @@ If your Clients are on different machines than the Server, then you'll need to c
 ```
 bind_address=0.0.0.0
 ```
-
-### OSx GTK not working IP ERROR
-When using OSx it's necessary for the Client to assign the localhost address to your hostname.
-Inside a terminal run:
-
-`  hostname`
-
-And copy the result
-
-Go to your /etc/hosts file and assign 127.0.0.1 to your local machine hostname.
-
-### OSx GTK not working AttributeError: 'module' object has no attribute 'require_version'
-Traceback:
-```
-Traceback (most recent call last):
-  File "faraday.py", line 635, in <module>
-    main()
-  File "faraday.py", line 631, in main
-    startFaraday()
-  File "faraday.py", line 303, in startFaraday
-    main_app = MainApplication(args)
-  File "/Users/myuser/tools/faraday/model/application.py", line 135, in __init__
-    self.args.gui)
-  File "/Users/myuser/tools/faraday/gui/gui_app.py", line 19, in create
-    from gui.gtk.application import GuiApp
-  File "/Users/myuser/tools/faraday/gui/gtk/application.py", line 26, in <module>
-    gi.require_version('Gtk', '3.0')
-AttributeError: 'module' object has no attribute 'require_version'
-```
-
-If you see this error all you need to do is re-install the [dependencies](https://github.com/infobyte/faraday/wiki/Installation-OSX#dependencies-and-other-python-libraries-via-pip) using brew.
-
-### [Errno 2] No such file or directory: '/home/USERNAME/.faraday/config/config.xml'
-Before running the server for the first time you need to execute:
-```
-faraday-client
-```
-This will throw an error and exit but before doing that the file user.xml will be created in your .faraday/config directory.
-Now run the server again, and enjoy faraday!
 
 ### Updating Nginx configuration
 
@@ -209,3 +168,4 @@ faraday-manage initdb
 ``` 
 
 Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)
+

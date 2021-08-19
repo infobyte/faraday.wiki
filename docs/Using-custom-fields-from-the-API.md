@@ -1,3 +1,5 @@
+# Custom field usage with Faraday API
+
 Custom Fields allows you to extend the vulnerability's model by adding more fields. Custom Fields type can be **int**, **str** or **list**.
 You can learn more about Custom Fields creation on this [wiki page](https://github.com/infobyte/faraday/wiki/Custom-fields).
 

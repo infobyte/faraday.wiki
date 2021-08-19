@@ -61,4 +61,4 @@ And then run Faraday:
 
 ### Through the API
 
-In order to see information about uploading a report through the API, follow this [link](https://github.com/infobyte/faraday/wiki/API-Server#examples).
+In order to see information about uploading a report through the API, follow this [link](./API-Server.md).

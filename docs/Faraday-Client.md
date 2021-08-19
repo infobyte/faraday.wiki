@@ -24,7 +24,7 @@ create a new workspace
 toggle the log 
 set your Faraday Server URL in the preferences dialog 
 
-At the rightmost border, you'll be able to open a file chooser to import any report by our [supported Plugins](https://github.com/infobyte/faraday/wiki/Plugin-List) to Faraday.
+At the rightmost border, you'll be able to open a file chooser to import any report by our [supported Plugins](./Plugin-List.md) to Faraday.
 
 
 The **sidebar** has two tabs, one for Workspaces and the other for Hosts. The Workspaces tab allows you to change Workspaces, while the Hosts tab shows you all the hosts in your current workspace, plus the amount of vulnerabilities found in each one of them inside parenthesis. Clicking on a host will show you more detailed information:
