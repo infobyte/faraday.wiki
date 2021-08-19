@@ -94,8 +94,8 @@ By running faraday-server --version or hovering your mouse over the Faraday logo
 
 To get the latest available version:
 
-* for the community version, visit <https://github.com/infobyte/faraday/releases/latest>
-* for the commercial versions, check the Customer Portal
+* for the community version, visit [Github](https://github.com/infobyte/faraday/releases/latest)
+* for the commercial versions, check the [Customer Portal](https://faradaysec.com/pricing/)
 
 <a name="adding-manually"></a>
 ### What if I want to add a Vulnerability manually?

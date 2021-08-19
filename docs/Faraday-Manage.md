@@ -13,7 +13,7 @@ If you run only `faraday-manage`, it will list you all the available commands.
 ### Available Commands
 
 #### add-custom-field
-This command allows you to create Custom Fields from the terminal. For more information about Custom Fields, you can see their [wiki page](https://github.com/infobyte/faraday/wiki/Custom-Fields)
+This command allows you to create Custom Fields from the terminal. For more information about Custom Fields, you can see their [wiki page](./Custom-Fields.md)
 
 #### change-password
 It allows you to change your user's password
