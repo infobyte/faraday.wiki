@@ -13,7 +13,7 @@ In order to search specific objects inside your Faraday workspace and execute se
 
 Searcher has the following structure:
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/searcher/searcher_structure.png)
+![](./images/searcher/searcher_structure.png)
 
 * **output:** Contains all outputs that searcher might have, in that case, is an SQLite DB to store each executed rule with data such as time, affected model and applied action.
 
@@ -28,9 +28,9 @@ Now, let's propose a simple example that can help us to learn about Searcher, we
 
 First, let's check the severity values distribution in our workspace, in my case with name _**develop**_.
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/searcher/severity_report.png)
+![](./images/searcher/severity_report.png)
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/searcher/status_report_low.png)
+![](./images/searcher/status_report_low.png)
 
 ### Step 1 - Creating the rule
 
@@ -160,7 +160,7 @@ Let's run the Searcher with our usage case: `faraday-searcher -w develop -p <MY_
 
 Let’s check Faraday !
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/searcher/severity_report_changed.png)
+![](./images/searcher/severity_report_changed.png)
 
 ***
 

@@ -5,7 +5,7 @@
 ### Intro
 Custom Fields allow you to extend the vulnerability's model with more fields. Custom fields type can be **int**, **str** and **list**.
 
-With our [Professional and Corporate](https://www.faradaysec.com/#download) versions, you can use the Custom Fields in the [Executive Report](./Report.md).
+With our [Professional and Corporate](https://faradaysec.com/pricing/) versions, you can use the Custom Fields in the [Executive Report](./Report.md).
 
 If you want to learn more about the usage of Custom Fields through Faraday's API, follow this [link](./Using-custom-fields-from-the-API.md).
 
@@ -14,24 +14,24 @@ If you want to learn more about the usage of Custom Fields through Faraday's API
 
 ### From Web UI
 
-You can create/edit/delete a Custom Field from [Settings](https://github.com/infobyte/faraday/wiki/Settings). Let's create one as an example:
+You can create/edit/delete a Custom Field from [Settings](./Settings.md). Let's create one as an example:
 
-![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/settings/custom_field_new.png)
+![](./images/custom_fields/custom_field_new.png)
 
 * You must fill the following fields in order to create a Custom Field:
     * _Display name_: the display name that you will see on the vulnerability form.
     * _Name_: the name of the field (must be unique).
     * _Type_: data type of the field, it can be: **int**, **str** or **list**.
 
-       ![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/settings/custom_field_creating.png)
+       ![](./images/custom_fields/custom_field_creating.png)
 
 * Once you create a Custom Field, you will see it listed as below:
 
-  ![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/settings/custom_field_list.png)
+  ![](./images/custom_fields/custom_field_list.png)
 
 * After successfully creating the custom field, you will see it on the vulneraibity form:
 
-  ![](https://raw.githubusercontent.com/wiki/infobyte/faraday/images/custom_fields/custom_field_in_vuln_form.png)
+  ![](./images/custom_fields/custom_field_in_vuln_form.png)
 
 ### From Terminal
 **Step 1:** Add custom field
@@ -60,4 +60,4 @@ New CustomField will be added to vulnerability -> Order 0 (cvss,CVSS,str) <-, co
 
 **Step 3:** After successfully creating the custom field, you will see it on the vulneraibity form:
 
-![Vulnerability custom fields](https://user-images.githubusercontent.com/568181/51412576-c0f01480-1b4a-11e9-961f-69b80b8ba325.png)
+![Vulnerability custom fields](./images/custom_fields/vulnerability_custom_field.png)

@@ -14,7 +14,7 @@ To access Faraday GTK, run the following command in Faraday's folder:
     $ faraday-client
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/gtk_main_window.png)
+![](./images/client/gtk_main_window.png)
 
 You will be presented with a special version of your own [ZSH terminal](https://en.wikipedia.org/wiki/Z_shell#Origin). Just as with GTK, Faraday intercepts every command you execute and checks if there's a plugin available. If there is, Faraday will interpret all the relevant information like ip adresses, hostnames, services, vulnerabilities, websites, and notes that the command generates.
 
@@ -24,7 +24,7 @@ create a new workspace
 toggle the log 
 set your Faraday Server URL in the preferences dialog 
 
-At the rightmost border, you'll be able to open a file chooser to import any report by our [supported Plugins](https://github.com/infobyte/faraday/wiki/Plugin-List) to Faraday.
+At the rightmost border, you'll be able to open a file chooser to import any report by our [supported Plugins](./Plugin-List.md) to Faraday.
 
 
 The **sidebar** has two tabs, one for Workspaces and the other for Hosts. The Workspaces tab allows you to change Workspaces, while the Hosts tab shows you all the hosts in your current workspace, plus the amount of vulnerabilities found in each one of them inside parenthesis. Clicking on a host will show you more detailed information:

@@ -134,4 +134,4 @@ _Options:_
 
 Here you have an example file:
 
-[file.csv](https://raw.githubusercontent.com/wiki/infobyte/faraday/files/file.csv)
+[file.csv](./files/file.csv)
