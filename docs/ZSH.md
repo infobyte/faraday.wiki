@@ -8,7 +8,7 @@ First, you need to run Faraday with no GUI:
     $ faraday-client --gui=no-gui
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/no_ui.png)
+![](./images/client/no_ui.png)
 
 Now, run Faraday Terminal:
 
@@ -16,7 +16,7 @@ Now, run Faraday Terminal:
     $ faraday-terminal
 ```
 
-![](https://raw.github.com/wiki/infobyte/faraday/images/client/no_ui2.png)
+![](./images/client/no_ui2.png)
 
 ### Using oh-my-zsh
 
