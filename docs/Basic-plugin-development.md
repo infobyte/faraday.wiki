@@ -55,10 +55,12 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
     ```
     
     Beware that it must be unique, you can list all the plugins identifiers with this command: ```python -m faraday_plygins list```
+   
     ##### PluginByExtension:
     This class adds the functionality off identify a report by its extension by setting the variable ```extension``` int the ```__init__```
     
     It can be one extension (".xml") o a list ("['.xml', '.xxx']") if your report can have multiple extensions
+   
     ##### PluginXMLFormat:
     Use this class if the plugin generates vulns from a xml file,  with a ```.xml``` extension
     
@@ -73,6 +75,7 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
             self.extension = ".xml"
             self.open_options = {"mode": "rb"} # Here you cant specify the mode to open the file, also the encoding ("encoding": "utf-8")
     ```
+   
     ##### PluginJsonFormat:
     Use this class if the plugin generates vulns from a json file, with a ```.json``` extension
     
@@ -88,6 +91,7 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
     ```
     
     ##### PluginBase:
+   
     This class give you all the main methods to create hosts, services, vulnerabilities, credentials, etc.
     See more of this and more methods on the faraday_plugins/plugins/plugin.py starting from line 338.
     ```python
@@ -399,7 +403,7 @@ You can also test your plugin from the command line.
     ...
     example_tool - Name of the tool
     Loaded Plugins: 84
-```
+  ```
 
 **Test plugin report detection**
 
