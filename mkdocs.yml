@@ -80,7 +80,6 @@ nav:
             - Agents: agents.md
             - Faraday Dispatcher: faraday-dispatcher.md
         - For Developers:
-            - Setup: Development-setup.md
             - Plugin Development: Basic-plugin-development.md
     - FAQs:
         - FAQs: FAQ.md
