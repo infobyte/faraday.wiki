@@ -1,13 +1,3 @@
-
-
-### Conflicts
-If two plugins produce clashing information for an individual element, a conflict that the user will have to resolve is generated.
-
-An example is, if **user1** incorporates host *127.0.0.1 OS:Linux* and **user2** incorporates *127.0.0.1 OS: Linux Ubuntu 13.10*. 
-
-On our [GTK interface](https://github.com/infobyte/faraday/wiki/GTK) there's a button on the bottom right corner of the main window displaying the number of conflicts in the current workspace. To resolve them, just click on the button and a window will open where you can edit the conflicting objects and select which one to keep. 
-
-
 The main purpose of Faraday is to re-use the available tools in the community to take advantage of them in a multiuser way.
 
 > You break it. We keep track of the pieces!
@@ -18,32 +8,31 @@ There are three kinds of plugins available for Faraday; **console**, **report** 
 
 ### Console
 
+Check [Faraday-Cli](https://docs.faraday-cli.faradaysec.com/) to use this feature!
+
 Plugins that intercept commands, fired directly when a command is detected in the console. These are transparent to you and no additional action on your part is needed.
 
 ### Report
 
-Plugins that import file reports. You have to copy the report to ```~/.faraday/report/{workspacename}``` (replacing **{workspacename}** with the actual name of your Workspace) and Faraday GTK client will automatically detect, process and add it to the HostTree.
-
-If Faraday is not capable to detect the plugin needed to process the report, you can manually choose which plugin will be used by adding ```_faraday_pluginName``` to the file name before the extension.
-
-For example, if the **Burp** report named ```burp_1456983368.xml``` is not being recognized, try renaming it to ```Burp_1456983368_faraday_Burp.xml```. Now copy it to the Workspace directory and Faraday should now run the plugin and import all vulnerabilities.
-
-Keep in mind that this functionality is **case sensitive**.
-
+Use the web UI to import reports. Check this [Article](../Report)! 
 
 ### API
 
-Plugin connectors or online ([[BeEF]], [[Metasploit]], [Burp](https://github.com/infobyte/faraday/wiki/Burp-proxy-extender)), these connect to external APIs or databases, or talk directly to [Faraday's RPC API](https://github.com/infobyte/faraday/wiki/APIs).
+Plugin connectors or online (BeEF, Metasploit, [Burp](https://portswigger.net/bappstore/82f3cbaea46c4f158fd85bbccc90c31c)), these connect to external APIs or databases, or talk directly to [Faraday's API](https://api.faradayec.com).
 
-### List
+### Custom
 
-If you think your favourite tool is missing [code your own plugin](https://github.com/infobyte/faraday/wiki/Basic-plugin-development) or [ask us to do it](https://github.com/infobyte/faraday/issues/new)!
+If you think your favourite tool is missing [code your own plugin](/Basic-plugin-development) or [ask us to do it](https://support.faradaysec.com/portal/en/newticket)!
 
 
 * [Acunetix](https://twitter.com/acunetix) (REPORT) (XML)
 * [Amap](https://www.thc.org/thc-amap/) (CONSOLE)
+* [Appscan](https://www.hcltechsw.com/appscan) (REPORT)
+* [AppSpider](https://www.rapid7.com/products/appspider/) (REPORT)
 * [Arachni](https://twitter.com/ArachniScanner) (REPORT, CONSOLE) (XML)
 * [arp-scan](http://linux.die.net/man/1/arp-scan) (CONSOLE)
+* [AWS Prowler](https://github.com/toniblyx/prowler) (REPORT)
+* [Bandit](https://pypi.org/project/bandit/) (REPORT)
 * [BeEF](https://twitter.com/beefproject) (API)
 * [Brutexss](https://github.com/rajeshmajumdar/BruteXSS) (REPORT)
 * [Burp, BurpPro](https://twitter.com/Burp_Suite) (REPORT, API) (XML)
@@ -57,44 +46,50 @@ If you think your favourite tool is missing [code your own plugin](https://githu
 * [Dnswalk](https://github.com/leebaird/discover) (CONSOLE)
 * [evilgrade](http://twitter.com/infobytesec) (API)
 * [Fierce](http://tools.kali.org/information-gathering/fierce) (CONSOLE, REPORT)
+* [Fortify](https://www.microfocus.com/en-us/cyberres/application-security/static-code-analyzer) (REPORT)
 * [Fruitywifi](http://www.fruitywifi.com/index_eng.html) (API)
 * ftp (CONSOLE)
 * [Goohost](http://www.aldeid.com/wiki/Goohost) (REPORT, CONSOLE) (XML)
 * [hping3](http://tools.kali.org/information-gathering/hping3) (CONSOLE)
 * [Hydra](https://www.thc.org/thc-hydra) (CONSOLE) (XML)
-* [Immunity Canvas](http://www.immunityinc.com/products/canvas/) (API)
 * Ip360 (REPORT)
+* [Junit](https://digital.ai/technology/junit) (REPORT)
 * [Lynis](https://cisofy.com/lynis/) (REPORT)
-* Listurls (CONSOLE)
 * [Maltego](https://www.paterva.com/web6/products/maltego.php) (REPORT)
-* [masscan](https://twitter.com/ErrataRob) (REPORT, CONSOLE) (XML)
+* [Microsoft Baseline Security Analyzer](https://www.microsoft.com) (REPORT)
 * [Medusa](http://h.foofus.net/?page_id=51 ) (CONSOLE)
-* [Metagoofil](https://code.google.com/p/metagoofil/downloads/list) (CONSOLE)
 * [Metasploit](https://twitter.com/metasploit), (REPORT, API) (XML) XML report
+* [Naabu](https://github.com/projectdiscovery/naabu) (CONSOLE) (REPORT)
+* [Ncrack](https://nmap.org/ncrack/) (REPORT)
 * [Ndiff](https://nmap.org/ndiff/) (REPORT, CONSOLE)
 * [Nessus](https://twitter.com/tenablesecurity), (REPORT) (XML .nessus)
-* [Netcat](http://netcat.sourceforge.net/) (CONSOLE)
 * Netdiscover (CONSOLE)
 * [Netsparker](https://twitter.com/Netsparker) (REPORT) (XML)
 * Netsparker Cloud (REPORT)
 * [Nexpose, Nexpose Enterprise](https://twitter.com/rapid7), (REPORT) (simple XML, XML Export plugin (2.0))
+* [NextNet](https://nextnetproject.eu/) (CONSOLE)
 * [Nikto](https://cirt.net/Nikto2) (REPORT, CONSOLE) (XML)
+* [Nipper](https://www.titania.com/products/nipper/) (REPORT)
 * [Nmap](https://twitter.com/nmap) (REPORT, CONSOLE) (XML)
+* [Nuclei](https://github.com/projectdiscovery/nuclei) (REPORT)
+* [OpenScap](https://www.open-scap.org/) (REPORT)
 * [Openvas](https://twitter.com/openvas) (REPORT) (XML)
 * [PasteAnalyzer](https://github.com/Ezequieltbh/pasteAnalyzer) (CONSOLE)
 * [Peeping Tom](https://bitbucket.org/LaNMaSteR53/peepingtom/) (CONSOLE)
 * ping (CONSOLE)
 * [propecia](http://packetstormsecurity.com/files/14232/propecia.c.html) (CONSOLE)
 * [Qualysguard](https://www.qualys.com/) (REPORT) (XML)
+* [QualysWebApp](https://www.qualys.com/apps/web-app-scanning/) (REPORT)
+* [rdpscan](https://github.com/robertdavidgraham/rdpscan) (CONSOLE)
 * [Recon-NG](https://hackertarget.com/recon-ng-tutorial/) (REPORT)
 * [Retina](http://www.beyondtrust.com/Products/RetinaNetworkSecurityScanner/) (REPORT) (XML)
 * [Reverseraider](http://sourceforge.net/projects/complemento/files/) (CONSOLE)
-* Sentinel (API)
 * [Shodan](https://twitter.com/shodanhq) (API)
 * [Skipfish](https://code.google.com/p/skipfish/) (CONSOLE)
-* [Sqlmap](https://twitter.com/sqlmap) (CONSOLE)
+* [SonarQube](https://www.sonarqube.org/) (REPORT)
+* [SourceClear](https://app.sourceclear.io/login) (REPORT)
 * [SSHdefaultscan](https://github.com/atarantini/sshdefaultscan) (CONSOLE)
-* SSLcheck (CONSOLE)
+* [SSL Labs](https://www.ssllabs.com/) (REPORT)
 * [SSLyze](https://github.com/nabla-c0d3/sslyze) (REPORT, CONSOLE) (XML)
 * [Sublist3r](https://github.com/aboul3la/Sublist3r) (REPORT,CONSOLE)
 * Telnet (CONSOLE)
@@ -103,9 +98,11 @@ If you think your favourite tool is missing [code your own plugin](https://githu
 * [W3af](https://twitter.com/w3af) (REPORT) (XML)
 * [Wapiti](http://wapiti.sourceforge.net/) (CONSOLE)
 * Wcscan (CONSOLE)
-* [Wfuzz](https://github.com/xmendez/wfuzz) (CONSOLE)
 * [WebInspect](https://resources.infosecinstitute.com/webinspect/#gref) (REPORT,CONSOLE)
+* [Wfuzz](https://github.com/xmendez/wfuzz) (CONSOLE)
 * [Wfuzz](https://wfuzz.readthedocs.io/en/latest/index.html) (CONSOLE)
+* [WhatWebPlugin](https://morningstarsecurity.com/research/whatweb) (REPORT)
+* [WhiteSource](https://www.whitesourcesoftware.com/) (REPORT)
 * whois (CONSOLE)
 * [WPScan](https://wpscan.org/) (CONSOLE)
 * [Xsssniper](https://github.com/gbrindisi/xsssniper) (REPORT)
