@@ -1,0 +1,130 @@
+site_name: Faraday
+site_description: Faraday
+site_author: Faradaysec
+site_url: https://faradaysec.com
+repo_name: infobyte/faraday
+repo_url: https://github.com/infobyte/faraday
+theme:
+    name: material
+    font:
+        text: Rubik
+    logo: images/logo.svg
+    icon:
+        repo: fontawesome/brands/github-alt
+    favicon: images/favicon.png
+    language: en
+    features:
+        - navigation.sections
+
+nav:
+    - Home: 
+        - Home: index.md
+        - Changelogs:
+            - Faraday Server v3.17: RELEASE.md
+    - Install:
+        - Faraday Server:
+            - Linux: Install-guide-Linux.md
+            - RedHat 8/Centos: Install-guide-Redhat-8.md
+            - PyPI/GitHub: Install-guide-pypigithub.md
+            - Docker: Install-guide-Docker.md
+            - Advanced:
+                - Advanced Install: Install-guide-Advanced.md
+                - Remote PostgreSQL: Remote-PostgreSQL.md
+                - NGINX (SSL Config): NGINX-Setup.md
+            - Troubleshooting: Install-guide-Troubleshooting.md
+        - Faraday Terminal:
+            - Faraday cli: faraday-cli.md
+        - Update: Update.md
+        - Backup: Backup.md
+    - First Steps:
+        - First Steps: First-Steps.md
+        - Workspace: Workspaces.md
+        - Dashboard: Dashboard.md
+        - Manage:
+            - Vulns: Vulns.md
+            - Hosts and Services: Hosts-and-Services.md
+            - Credentials: Credentials.md
+            - Tasks: Tasks.md
+        - Insight:
+            - Report: Report.md
+            - Analysis: Analysis.md
+            - Comparison: Workspace-Comparison.md
+        - Operations:
+            - Scheduling: Scheduling.md
+            - KB: Vulnerability-Templates-(KB).md
+        - Settings: Settings.md
+    - Using Faraday:
+        - Arch: Architecture.md
+        - API:
+            - API Server: API-Server.md
+            - API Token: API-Token.md
+            - API Client2 --deprecated: Client's-API.md
+            - API Client --deprecated: API-Client.md
+        - Custom Fields:
+              - Custom Fields: Custom-Fields.md
+              - Custom Fields-API: Custom-FieldsAPI.md
+        - Faraday Manage:
+              - Faraday Manage Settings: Faraday-Manage-Settings.md
+        - Extensions:
+            Burp: Burp-proxy-extender.md
+            Beef: beef.md
+        - Integrations:
+            - GitLab: integration-gitlab.md
+            - Jira: integration-jira.md
+            - SolarWinds: integration-solarwinds.md
+            - ServiceNow: integration-servicenow.md
+            - LDAP: LDAP.md
+            - 2nd Factor: 2-Factor-Authentication.md
+        - Scripts: Scripts.md
+        - Workflow:
+            - Agents: agents.md
+            - Faraday Dispatcher: faraday-dispatcher.md
+        - For Developers:
+            - Plugin Development: Basic-plugin-development.md
+    - FAQs:
+        - FAQs: FAQ.md
+        - Supported-Plugins: Plugin-List.md
+        - Troubleshooting: Troubleshooting.md
+
+markdown_extensions:
+    - admonition
+    - pymdownx.details
+    - pymdownx.emoji
+    - pymdownx.keys
+    - pymdownx.smartsymbols
+    - pymdownx.tabbed
+    - pymdownx.tasklist:
+        custom_checkbox: True
+    - codehilite:
+        linenums: true
+        noclasses: True
+    - toc:
+        permalink: true
+    - pymdownx.magiclink:
+        repo_url_shortener: True
+        repo_url_shorthand: True
+        social_url_shorthand: True
+        # more options on magiclink https://facelessuser.github.io/pymdown-extensions/extensions/magiclink/#options
+        provider: 'github'
+    - pymdownx.superfences:
+        custom_fences:
+          - name: mermaid
+            class: mermaid
+            format: !!python/name:pymdownx.superfences.fence_div_format
+    - attr_list
+extra:
+  social:
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/infobyte/faraday/
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/faradaysec
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/faradaysec/
+    - icon: fontawesome/brands/instagram
+      link: https://instagram.com/faradaysec
+extra_javascript:
+    - https://unpkg.com/mermaid@8.5.1/dist/mermaid.min.js
+extra_css:
+    - stylesheets/faraday_doc.css
+    - stylesheets/hover.css
+    - https://unpkg.com/mermaid@8.5.1/dist/mermaid.css
