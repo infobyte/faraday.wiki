@@ -14,9 +14,6 @@ cache:
     - "$CI_PROJECT_DIR/.cache/pip"
     - "$CI_PROJECT_DIR/apt-cache"
 
-include:
-  - local: deploy_to_vouch/.gitlab-ci.yml
-
 before_script:
     - mkdir -pv $APT_CACHE_DIR
 
