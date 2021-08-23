@@ -113,6 +113,9 @@ markdown_extensions:
             format: !!python/name:pymdownx.superfences.fence_div_format
     - attr_list
 extra:
+  analitycs:
+    provider: google
+    property: UA-46485512-11
   social:
     - icon: fontawesome/brands/github-alt
       link: https://github.com/infobyte/faraday/
