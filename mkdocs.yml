@@ -113,7 +113,7 @@ markdown_extensions:
             format: !!python/name:pymdownx.superfences.fence_div_format
     - attr_list
 extra:
-  analitycs:
+  analytics:
     provider: google
     property: UA-46485512-11
   social:
