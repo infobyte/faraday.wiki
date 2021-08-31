@@ -1,6 +1,6 @@
 # Technical introduction 
 
-Faraday is a web application, the Server is made with python using Flask and the frontend is made with AngularJS (**we are moving to ReactJS**). It is deployed as a standard WSGI application. Its possible to interact with the Server using [Faraday CLI](./faraday-cli) and you can **automatize tool usage** with [Faraday agent](./agents.md).
+Faraday is a web application, the Server is made with python using Flask and the frontend is made with AngularJS (**we are moving to ReactJS**). It is deployed as a standard WSGI application. Its possible to interact with the Server using [Faraday CLI](faraday-cli.md) and you can **automatize tool usage** with [Faraday agent](agents.md).
 
 ![Faraday architecture overview](images/architecture/Faraday_Architecture.jpg)
 
@@ -10,7 +10,7 @@ Faraday is accessed by a Web Browser or the Faraday CLI. Both clients communicat
 
 The data is persisted within a PostgreSQL database, processed with python libraries as SQLAlchemy and Marshmallow.
 
-The server has other main components as [the Report Processor](/Executive-Report/), or the Websocket Server. The latter provides information to the CLI and the Agents.
+The server has other main components as [the Report Processor](Report.md), or the Websocket Server. The latter provides information to the CLI and the Agents.
 
 ## Faraday CLI
 
