@@ -65,7 +65,7 @@ nav:
               - Custom Fields-API: Custom-FieldsAPI.md
         - Faraday Manage:
               - Faraday Manage Settings: Faraday-Manage-Settings.md
-        - Extensions:
+        - Extras:
             Burp: Burp-proxy-extender.md
             Beef: beef.md
         - Integrations:

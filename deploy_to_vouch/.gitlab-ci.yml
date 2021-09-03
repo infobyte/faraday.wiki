@@ -1,0 +1,12 @@
+Build_and_Copy_to_mkdocs_internal:
+  tags:
+      - faradaytests
+  stage: deploy
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - apt-get update
+    - apt-get install -y rsync
+    - chmod 600 $APIDOCS_SSH_KEY
+    - mkdocs build --strict
+    - rsync --omit-dir-times -rltvz site/ $APIDOCS_USER@$APIDOCS_HOST:/var/www/mkdocs -e "ssh -i $APIDOCS_SSH_KEY -o StrictHostKeyChecking=no"

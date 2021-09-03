@@ -32,7 +32,7 @@ Once the Faraday extension is loaded into your Burp, you will see a new tab call
 
 ![](./images/burp/burp_config.jpeg)
 
-Here, you can login to Faraday and you can edit the extension's settings:
+Here, you can login to Faraday and you can edit the extension's settings:.
 
 #### Login to Faraday
 
@@ -72,8 +72,8 @@ Once you have everything setup, you can send the issues or requests to Faraday.
 
 ![](./images/plugins/burp/send_to.png)
 
-REMEMBER: If the request is missing the response, the information can't be sent to faraday!
-REMEMBER 2: Vulnerabilities will only work with commercial versions of burp
+!!! warning "REMEMBER: If the request is missing the response, the information can't be sent to faraday!
+REMEMBER 2: Vulnerabilities will only work with commercial versions of burp"
 
 
 #### Other Settings
