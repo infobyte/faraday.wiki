@@ -32,7 +32,7 @@ Once the Faraday extension is loaded into your Burp, you will see a new tab call
 
 ![](./images/burp/burp_config.jpeg)
 
-Here, you can login to Faraday and you can edit the extension's settings:
+Here, you can login to Faraday and you can edit the extension's settings:.
 
 #### Login to Faraday
 
