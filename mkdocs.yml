@@ -46,7 +46,10 @@ nav:
             - Credentials: Credentials.md
             - Tasks: Tasks.md
         - Insight:
-            - Report: Report.md
+            - Report:
+                - Executive Report: Report.md
+                - Building a Template: How-to-build-your-template.md
+                - Jinja2 Context: Jinja2-context.md
             - Analysis: Analysis.md
             - Comparison: Workspace-Comparison.md
         - Operations:
