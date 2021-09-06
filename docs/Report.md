@@ -61,12 +61,12 @@ These two parameters (confirmed and tags) can be mixed to create different outco
 
 ![Excecutive_report_for_test](./images/executive_reports/executive_report_2.png)
 
-## Deleting a Workspace
+## Deleting a Report
 From the Executive Report window, select the document and click on Delete ![delete](./images/executive_reports/delete_button.png)
 
 ## Templates
 
-You can now create Custom Fields with **Markdown**
+We use Jinja2 to create Report Templates. Check this [Artcile](/How) to get more information!
 
 ### Datasets
 Faraday provides two different datasets to create Executive Reports - *generic* and *grouped*.
