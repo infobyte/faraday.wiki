@@ -160,3 +160,25 @@ vuln.custom_fields["cvss"]
 ## Jinja2 Context
 
 For more technical information, here is the [Jinja2 context](./Jinja2-context.md), where you can find all the DataTypes and structures implemented with Jinja.
+
+## Template Examples
+
+Here are some basic templates.
+
+### Default Templates
+
+|  Generic  |   Grouped    |
+| -------- |:-------------:|
+| [Generic_Template](files/templates/generic_default.docx) | [Grouped_Template](files/templates/group_default.docx) |
+
+### Markdown 
+
+|  Generic  |   Grouped   | 
+| -------- |:-------------:| 
+| [Markdown_Generic](files/templates/markdown/generic_default.docx) | [Markdown_Grouped](files/templates/markdown/group_default.docx) | 
+
+### Assets Examples
+
+|  Assets  |      Light      |   Dark    |
+| -------- |:-------------:| ---------:|
+| [Assets](files/templates/Assets_Examples/assets.docx) | [Assets_Light](files/templates/Assets_Examples/assets_light.docx) |     [Assets_Dark](files/templates/Assets_Examples/assets_dark.docx) |
