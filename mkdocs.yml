@@ -67,6 +67,7 @@ nav:
               - Custom Fields: Custom-Fields.md
               - Custom Fields-API: Custom-FieldsAPI.md
         - Faraday Manage:
+              - Faraday Manage: Faraday-Manage.md
               - Faraday Manage Settings: Faraday-Manage-Settings.md
         - Extras:
             Burp: Burp-proxy-extender.md
