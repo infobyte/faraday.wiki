@@ -29,5 +29,5 @@ Once you create a Custom Field, you will see it listed as below:
 
 * [Jira](../integration-jira)
 * [Gitlab](../integration-gitlab)
-* ServiceNow
-* SolarWinds
+* [ServiceNow](../integration-gitlab)
+* [SolarWinds](../integration-gitlab)
