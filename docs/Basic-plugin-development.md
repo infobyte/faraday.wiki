@@ -1,6 +1,6 @@
 In this guide we are going to learn how to develop a new plugin for Faraday.
 
-1. To add custom plugins in faraday, you first need to add the path where you have your custom plugins in the ```.faraday/server/config.ini``` file, inside [faraday_server]:
+1. To add custom plugins in faraday, you first need to add the path where you have your custom plugins in the ```.faraday/config/server.ini``` file, inside [faraday_server]:
 
     ```md hl_lines="9"
     [faraday_server]
