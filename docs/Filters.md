@@ -1,77 +1,37 @@
+# Search
+
+### Using Search Field in Faraday V 4
+
+In ordear to ease the need of searching we've developed a way to use the search bar in order to be able to select the search fields and easily build the queries needed.
+
+To select Vulns click on **Vulnerability** as the image bellow:
+
+![](images/filters/filters_0.png)
+
+then select the desired **Field** as:
+
+![](images/filters/filters_01.png)
+
+Operator value **Contains**:
+
+![](images/filters/filters_02.png)
+
+and then type the value that will be searched:
+
+![](images/filters/filters_03.png)
+
+
+After finishing typing hit Enter or click on the search button
+
+
 # Filters 
 
 ### Making search queries
 
-Clients can make GET requests on individual instances of a model (for example, GET /api/person/1) and on collections of all instances of a model (GET /api/person). To get all instances of a model that meet some criteria, clients can make GET requests with a query parameter specifying a search. The search functionality in Flask-Restless is relatively simple, but should suffice for many cases.
-
-Quick examples
-The following are some quick examples of creating search queries with different types of clients. Find more complete documentation in subsequent sections. In these examples, each client will search for instances of the model Person whose names contain the letter “y”.
-
-Using the Python requests library:
-
-##### filters
-
-A list of objects of one of the following forms:
+Clients can make advanced searchs using the UI Clicking on the **Switch to advanced mode** Link, after doing this the search field will admit using a dictionary with values as the description bellow
 
 `{"name": <fieldname>, "op": <operatorname>, "val": <argument>}`
 
-or:
-
-`{"name": <fieldname>, "op": <operatorname>, "field": <fieldname>}`
-
-In the first form, `<operatorname>` is one of the strings described in the Operators section, the first `<fieldname>` is the name of the field of the model to which to apply the operator,`<argument>`is a value to be used as the second argument to the given operator. In the second form, the second `<fieldname>` is the field of the model that should be used as the second argument to the operator.
-
-`<fieldname>` may alternately specify a field on a related model, if it is a string of the form `<relationname>__< fieldname>`.
-
-If the field name is the name of a relation and the operator is `has` or `any`, the `val` argument can be a dictionary with the arguments representing another filter to be applied as the argument for `has` or `any`.
-
-The returned list of matching instances will include only those instances that satisfy all of the given filters.
-
-Filter objects can also be arbitrary Boolean formulas. For example:
-
-```
-{"or": [<filterobject>, {"and": [<filterobject>, ...]}, ...]}
-```
-`limit`
-
-A positive integer which specifies the maximum number of objects to return.
-
-`offset`
-
-A positive integer which specifies the offset into the result set of the returned list of instances.
-
-`order_by`
-
-A list of objects of the form:
-
-```
-{"field": <fieldname>, "direction": <directionname>}
-```
-where `<fieldname>` is a string corresponding to the name of a field of the requested model and `<directionname>` is 
-either `asc` for ascending order or `desc` for descending order.
-
-`<fieldname>` may alternately specify a field on a related model, 
-if it is a string of the form `<relationname>__<fieldname>`.
-
-`group_by`
-
-A list of objects of the form:
-
-`{"field": <fieldname>}`
-
-where `<fieldname>` is a string corresponding to the name of a field of the requested model.
-
-`<fieldname>` may alternately specify a field on a related model, if it is a string of the form `<relationname>__<fieldname>`.
-
-
-`single`
-
-A Boolean representing whether a single result is expected as a result of the search. If this is true and either no results or multiple results meet the criteria of the search, the server responds with an error message.
-If a filter is poorly formatted (for example, op is set to '==' but val is not set), the server responds with 400 Bad Request.
-
-Changed in version 0.17.0: Removed the disjunction mapping in favor of a more robust Boolean expression system.
-
-`Operators`
 
 The operator strings recognized by the API incude:
 
@@ -206,6 +166,11 @@ A bit complex one
             ]
 }
 ```
+so to do this query it can be used something like this:
+
+![](images/filters/filters_03.png)
+
+
 
 
 With case insensitive logic and fields with relationships
