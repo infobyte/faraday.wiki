@@ -31,3 +31,23 @@ In addition to running the agents manually with their "Run" button, you can also
 ![](/images/agents/scheduling_2.png)
 
 or with simple cronjobs using faraday-cli if you are using the **Community version**
+
+
+create an script.sh with this contents:
+
+
+```
+#!/bin/bash
+echo '{"target": "www.google.com"}' | faraday-cli agent run -a 1 -e nmap --stdin
+```
+
+Edit your crontab using the bellow command 
+
+
+```
+crontab -e 
+1 0 * * 0 /pathtoyourscript/script.sh > /dev/null 2>&1
+
+```
+
+
