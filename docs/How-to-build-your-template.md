@@ -22,8 +22,6 @@ These are the variables loaded when [creating a report](./Report.md)
 
 * objectives 
 
-* scope 
-
 ------------------
 === "Workspace"
     * workspace.scope - a list containing the different scopes of the workspace. 

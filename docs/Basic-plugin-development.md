@@ -18,7 +18,7 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
     
     Plugin Structure:
     
-    ```shell
+    ```
     new_plugin/
         __init__.py # leave this file empty
         plugin.py
@@ -114,7 +114,6 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
     def createAndAddCredToService(self, host_id, service_id, username, password):
         
     ```
----
 #### Examples:
 
 === "Plugin from XML"
@@ -393,8 +392,9 @@ You can also test your plugin from the command line.
 
 **List all available plugins**
 
-    Verify that the plugins is loaded by the plugin manager
-    ```shell
+Verify that the plugins is loaded by the plugin manager
+
+```
     python -m faraday_plugins list-plugins
     
     Available Plugins:
@@ -403,35 +403,40 @@ You can also test your plugin from the command line.
     ...
     example_tool - Name of the tool
     Loaded Plugins: 84
-  ```
+```
 
 **Test plugin report detection**
 
-    Verify that your file is detected by your plugin
+Verify that your file is detected by your plugin
     
-    ```shell
+```
     python -m faraday_plugins detect-report /path/to/report.xml
     
     Plugin: example_tool
-    ```
+```
 
 
 **Test plugin process report**
 
-    Verify that your plugin parses the file ok and generate the json structure that will be loaded into faraday
+Verify that your plugin parses the file ok and generate the json structure that will be loaded into faraday
     
-    ```shell
+```
     python -m faraday_plugins process-report --plugin_id YourPluginId /path/to/report.xml
     
     
     {"hosts": [{"ip": "10.23.49.232", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.232.62.20", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Some other text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/login.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}, {"ip": "10.12.37.24", "os": "linux", "hostnames": ["test.com"], "description": "", "mac": null, "credentials": [], "services": [{"name": "webserver", "protocol": "tcp", "port": 80, "status": "open", "version": "unknown", "description": "", "credentials": [], "vulnerabilities": [{"name": "Yet another vuln text", "desc": "", "severity": "low", "refs": [], "external_id": null, "type": "VulnerabilityWeb", "resolution": "", "data": "", "website": "", "path": "/example.php", "request": "", "response": "", "method": "", "pname": "", "params": "", "query": "", "category": ""}]}], "vulnerabilities": [], "scan_template": "", "site_name": "", "site_importance": "", "risk_score": "", "fingerprints": "", "fingerprints_software": ""}], "command": {"tool": "example_tool", "command": "example_tool", "params": "/path/to/report.xml", "user": "faraday", "hostname": "", "start_date": "2020-04-01T18:43:34.552623", "duration": 2650, "import_source": "report"}}
-    ```
+```
 
 
-If you dont have faraday-server installed or dont have the custom_plugins_folder setting, you can use the ```--custom_plugins_folder``` parameter with any if the commands (list, detect and process)
+If you do not have faraday-server installed or don't have the custom_plugins_folder setting, you can use the 
+```
+    --custom_plugins_folder
+``` 
+parameter with any if the commands (list, detect and process)
 
 Example:
-```shell
+
+```
 python -m faraday_plugins list-plugins --custom-plugins-folder /home/user/.faraday/plugins/
 ```
 
@@ -441,7 +446,7 @@ In the ```PluginBase``` there is a logger defined in ```self.logger``` that you 
 
 If you need to debug for plugins with the command line set this variable:
 
-```shell
+```
 export PLUGIN_DEBUG=1
 python -m faraday_plugins process appscan /path/to/report.xml
 2019-11-15 20:37:03,355 - faraday.faraday_plugins.plugins.manager - INFO [manager.py:113 - _load_plugins()]  Loading Native Plugins...
