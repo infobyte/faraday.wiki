@@ -47,7 +47,8 @@ $ faraday-server
 ```
 
 ### Faraday is not importing my report
-First let's make sure there is a Plugin to parse it so make sure your tool is listed in our [[Plugin List]]. Not there? [Code your own](https://github.com/infobyte/faraday/wiki/Basic-plugin-development) or [ask us to do it](https://github.com/infobyte/faraday/issues).
+First let's make sure there is a Plugin to parse it so make sure your tool is listed in our [Plugin List](./Plugin-List.md). Not there? [Code your own](./Basic-plugin-development.md) or ask us to do it [Community](https://github.com/infobyte/faraday/issues), [Pro and Corp users](https://support.faradaysec.com/portal/en/newticket)
+
 
 You can also try to force Faraday to process a report with a certain plugin. For example, let's say you have a Metasploit report that Faraday is not detecting. You can change the report so that it ends with **\_faraday\_Metasploit** (first letter of the plugin in uppercase), so it ends up as **myreport_faraday_Metasploit.xml**, and then copy it to ```/home/faraday/.faraday/reports/{workspacename}``` in the Client. This of course works for any plugin, not only Metasploit.
 
