@@ -47,7 +47,8 @@ $ faraday-server
 ```
 
 ### Faraday is not importing my report
-First let's make sure there is a Plugin to parse it so make sure your tool is listed in our [[Plugin List]]. Not there? [Code your own](https://github.com/infobyte/faraday/wiki/Basic-plugin-development) or [ask us to do it](https://github.com/infobyte/faraday/issues).
+First let's make sure there is a Plugin to parse it so make sure your tool is listed in our [Plugin List](./Plugin-List.md). Not there? [Code your own](./Basic-plugin-development.md) or ask us to do it [Community](https://github.com/infobyte/faraday/issues), [Pro and Corp users](https://support.faradaysec.com/portal/en/newticket)
+
 
 You can also try to force Faraday to process a report with a certain plugin. For example, let's say you have a Metasploit report that Faraday is not detecting. You can change the report so that it ends with **\_faraday\_Metasploit** (first letter of the plugin in uppercase), so it ends up as **myreport_faraday_Metasploit.xml**, and then copy it to ```/home/faraday/.faraday/reports/{workspacename}``` in the Client. This of course works for any plugin, not only Metasploit.
 
@@ -59,7 +60,7 @@ You can go to your [Status Report](https://github.com/infobyte/faraday/wiki/Stat
 
 ![](./images/status_report/delete_vulns.png)
 
-If for any reason you don't want to, or you can't access the WebUI (or maybe even you'd like to automatize this task) you can use our [Searcher](https://github.com/infobyte/faraday/wiki/Searcher).
+
 
 ### How to reset Faraday Server password
 
@@ -169,3 +170,84 @@ faraday-manage initdb
 
 Is your question not listed here? [Contact us](https://github.com/infobyte/faraday/issues)
 
+### SMTP is not being saved from the UI
+
+For this is needed to update manually the configuration on the server side.
+
+```
+faraday-manage settings -a update smtp
+```
+
+properly set the configuration needed, actually faraday doesn't support accounts without password/user.
+
+### LDAP reconfigure after Faraday 3.15.0
+
+As part of the constant grow there were introduced new security rules on LDAP and as a consequence when upgrading Faraday to 3.16 it LDAP needs to be reconfigured.
+
+Steps to do it:
+```
+faraday-manage settings -a update ldap
+```
+
+Then update every field according to the on-prem configuration .
+```
+$ faraday-manage settings -a update ldap
+Update settings for: ldap
+enabled [False]:
+use_local_roles [True]:
+default_local_role [admin]:
+admin_group []:
+asset_owner_group []:
+client_group []:
+pentester_group []:
+disconnect_timeout [2.0]:
+server []:
+port [389]:
+use_ldaps [False]:
+use_start_tls [False]:
+domain []:
+domain_dn []:
+bind_format [CN]:
+bind_dn []:
+user_class [user]:
+user_attribute [sAMAccountName]:
+group_class [group]:
+paginated_fetch [False]:
+Do you confirm your changes on ldap?
+----------------------
+enabled: False
+use_local_roles: True
+default_local_role: admin
+admin_group:
+asset_owner_group:
+client_group:
+pentester_group:
+disconnect_timeout: 2.0
+server:
+port: 389
+use_ldaps: False
+use_start_tls: False
+domain:
+domain_dn:
+bind_format: CN
+bind_dn:
+user_class: user
+user_attribute: sAMAccountName
+group_class: group
+paginated_fetch: False
+[Y/n]:
+```
+
+
+### my reports disappeaered after activating markdown
+
+remember that markdown reports are stored at:
+
+Generic:
+```
+~/.faraday/executive_reports_templates/markdown_generic
+```
+Grouped
+```
+/.faraday/executive_reports_templates/markdown_grouped
+```

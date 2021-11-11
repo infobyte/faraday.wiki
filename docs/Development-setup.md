@@ -31,7 +31,7 @@ After doing so, make sure to [install system dependencies](#server-system-depend
 
 Faraday Server is built with minimum requirements. This is by design, so you can install it even on the most bare-bones machine you can possibly imagine.
 
-The Python requirements for the server are stored in the [requirements](requirements.md).
+The Python requirements for the server are stored in the [requirements](./requirements.md).
 
 #### Installing system dependencies
 

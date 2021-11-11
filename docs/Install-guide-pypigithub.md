@@ -16,22 +16,27 @@ You can install Faraday from PyPI by running the following command:
 pip3 install faradaysec
 ```
 
+!!! info ""
+    Postgresql is needed to install and use faraday
+
 ## Installation from GitHub 
 
 First, clone the repository:
 
 ```
-git clone https://github.com/infobyte/faraday.git
+git clone git@github.com:infobyte/faraday.git
 ```
-
+Clone Frontend:
+```
+git clone https://github.com/infobyte/faraday_angular_frontend.git faraday/frontend
+```
 Move into the repo's folder:
 ```
-cd faraday/
+cd faraday
 ```
-
 Install Faraday:
 ```
-pip3 install .
+pip install .
 ```
 
 ## After Installation
@@ -45,9 +50,14 @@ faraday-manage initdb
 ```
 
 Start Faraday server by running:
-```
-faraday-server
-```
+=== "As a service"
+    ```
+    sudo systemctl start faraday-server
+    ```
+=== "As a process"
+    ```
+    faraday-server
+    ```
 
 We highly recommend you to check our [First Steps] guide.
 

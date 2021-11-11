@@ -20,7 +20,7 @@ nav:
     - Home: 
         - Home: index.md
         - Changelogs:
-            - Faraday Server v3.17: RELEASE.md
+            - Faraday Server: RELEASE.md
     - Install:
         - Faraday Server:
             - Linux: Install-guide-Linux.md
@@ -46,7 +46,10 @@ nav:
             - Credentials: Credentials.md
             - Tasks: Tasks.md
         - Insight:
-            - Report: Report.md
+            - Report:
+                - Executive Report: Report.md
+                - Building a Template: How-to-build-your-template.md
+                - Jinja2 Context: Jinja2-context.md
             - Analysis: Analysis.md
             - Comparison: Workspace-Comparison.md
         - Operations:
@@ -64,8 +67,9 @@ nav:
               - Custom Fields: Custom-Fields.md
               - Custom Fields-API: Custom-FieldsAPI.md
         - Faraday Manage:
+              - Faraday Manage: Faraday-Manage.md
               - Faraday Manage Settings: Faraday-Manage-Settings.md
-        - Extensions:
+        - Extras:
             Burp: Burp-proxy-extender.md
             Beef: beef.md
         - Integrations:
@@ -73,7 +77,9 @@ nav:
             - Jira: integration-jira.md
             - SolarWinds: integration-solarwinds.md
             - ServiceNow: integration-servicenow.md
-            - LDAP: LDAP.md
+            - LDAP:
+                LDAP Configuration: LDAP.md
+                LDAP with OKTA: LDAP-OKTA.md
             - 2nd Factor: 2-Factor-Authentication.md
         - Scripts: Scripts.md
         - Workflow:

@@ -60,7 +60,7 @@ This command needs to be executed **only** at the moment of Faraday's installati
 If you try to execute this a second time it will indeed fail.
 
 !!! danger
-**Warning:** Please do not lose the random password that this command will print on the screen. It will be necessary to login into Faraday.
+    **Warning:** Please do not lose the random password that this command will print on the screen. It will be necessary to login into Faraday.
 
 #### list-plugins
 Lists available plugins.

@@ -1,45 +1,53 @@
-# Updating Faraday
+## Scheduling
 
-Faraday will be installed as a service if you use .deb or .rpm. 
+In order to arrange or plan an event to take place at a particular time we've created Scheduling, it will allow to use the POSIX local format, the execution will be made by an **agent**.
 
-!!! info ""
-    If you're updating from Faraday v3.8.1 or lower, follow the instructions specified in the last section of this article. Once you're done, you can proceed with the [instructions below].
- 
-**To update Faraday, please follow these instructions:**
+To configure an schedule click on Operations and then click on schedule, to do a new schedule click on the new button.
 
-Download the latest .deb or .rpm Faraday Server Installer  
-**Professional/Corporate** version from the [Faraday Portal]   
-Community version from our [GitHub]
+![](/images/scheduling/scheduling_1.png)
 
-Run:
+Provide a description, interval pattern and click on the ok button.
+
+![](/images/scheduling/scheduling_2.png)
+
+The POSIX cron format is the below:
+
+
+| Field | Possible Values  | Syntax  | Description  |   |
+|---|---|---|---|---|
+| a - Minute | 0-59  | 7 * * * *  | The cron job is initiated every time the system clock shows 7 in the minute’s position.  |   |
+| b - Hour | 0-23  | 0 7 * * *  | The cron job runs any time the system clock shows 7am (7pm would be coded as 19).  |   |
+| c - Day | 0-31  | 0 0 7 * *  | The day of the month is 7 which means that the job runs every 7th day of the month.  |   |
+| d - Month | 0 = none and 12 = December  | 0 0 0 7 * | The numerical month is 7 which determines that the job runs only in July.  |   |
+
+
+
+In addition to running the agents manually with their "Run" button, you can also schedule them to run periodically. This can be done from the web if you have our **Corporate/Pro version**:
+
+
+
+![](/images/agents/scheduling.png)
+
+![](/images/agents/scheduling_2.png)
+
+or with simple cronjobs using faraday-cli if you are using the **Community version**
+
+
+create an script.sh with this contents:
+
+
 ```
-sudo service faraday-server stop
-```
-```
-sudo apt install ./faraday-amd64.deb
-```
-or
-```
-sudo yum install ./faraday-amd64.rpm
+#!/bin/bash
+echo '{"target": "www.google.com"}' | faraday-cli agent run -a 1 -e nmap --stdin
 ```
 
-In order for the update to work, these steps must be followed in every instance of Faraday.
+Edit your crontab using the bellow command 
 
-Once you have updated Faraday, you can take a look at Faraday Server's status by running:
+
 ```
-sudo service faraday-server status
+crontab -e 
+1 0 * * 0 /pathtoyourscript/script.sh > /dev/null 2>&1
+
 ```
 
-## Updating from Faraday v3.8.1 or lower
 
-If you have installed Faraday v3.8.1 or lower and you want to update to Faraday's last version, you need to take into consideration the following information:
-
-As now you're able to install Faraday Server and Faraday Client from a separate installer, if you are going to use the server's installer to update Faraday, you need to uninstall the Faraday Client that you have installed in the previous versions. 
-
-In order to uninstall Faraday Client, run the following command:
-```
-sudo apt remove faraday-client
-```
-[instructions below]:#updating-from-faraday-v381-or-lower
-[Faraday Portal]:https://portal.faradaysec.com/
-[GitHub]:https://github.com/infobyte/faraday/releases

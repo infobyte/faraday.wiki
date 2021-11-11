@@ -15,8 +15,11 @@ You can create/edit/delete a [Custom Field](./Custom-Fields.md) from Settings. L
 ![](./images/settings/custom_field_new.png)
 
 You must fill the following fields in order to create a Custom Field:
+
 * Display name: the display name that you will see on the vulnerability form.
+
 * Name: the name of the field (must be unique).
+
 * Type: data type of the field, it can be: int, str or list.
 
 ![](./images/settings/custom_field_creating.png)
@@ -29,5 +32,5 @@ Once you create a Custom Field, you will see it listed as below:
 
 * [Jira](../integration-jira)
 * [Gitlab](../integration-gitlab)
-* ServiceNow
-* SolarWinds
+* [ServiceNow](../integration-gitlab)
+* [SolarWinds](../integration-gitlab)
