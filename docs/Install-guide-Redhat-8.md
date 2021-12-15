@@ -13,7 +13,18 @@ yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarc
 Refresh repo by typing the following command: 
 ```
 yum repolist
+```
+## Redis
 
+Install Redis using apt-get
+
+```
+apt-get redis-server
+```
+Then add into the server.ini(/faraday/.faraday/config):
+
+```
+redis_session_storage = localhost
 ```
 
 ## RedHat8 Installation Guide

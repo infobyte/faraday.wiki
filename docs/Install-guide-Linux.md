@@ -2,15 +2,34 @@
 
 ## PostgreSQL
 Install PostgreSQL >= **9.6** (local or [remote])  
-   Follow the installation guide from PostgreSQL site for:
-      * [Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
-      * [Debian](https://www.postgresql.org/download/linux/debian/)
-      * [Redhat](https://www.postgresql.org/download/linux/redhat/)
+Follow the installation guide from PostgreSQL site for:
+
+* [Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
+
+* [Debian](https://www.postgresql.org/download/linux/debian/)
+
+* [Redhat](https://www.postgresql.org/download/linux/redhat/)
+
+## Redis
+
+Install Redis using apt-get
+
+```
+apt-get redis-server
+```
+Then add into the server.ini(/faraday/.faraday/config):
+
+```
+redis_session_storage = localhost
+```
+
 ## Installing Faraday
 ### Step 1 - Downloading Faraday Installer
 To download Faraday installer (.deb or .rpm)  
-      * [GitHub](https://github.com/infobyte/faraday/releases) for Community Edition  
-      * [Faraday Portal](https://portal.faradaysec.com) for Professional/Corporate
+
+*    [GitHub](https://github.com/infobyte/faraday/releases) for Community Edition  
+
+*    [Faraday Portal](https://portal.faradaysec.com) for Professional/Corporate
 
 ### Step 2 - Installing the package
 Go to your Download directory and run the following command  
