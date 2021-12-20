@@ -3,18 +3,10 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
 ## Configure Custom Plugins
 
 
-To add custom plugins in faraday, you first need to add the path where you have your custom plugins in the ```.faraday/config/server.ini``` file, inside the [faraday_server] section:
+To add custom plugins in faraday, you first need to run this command:
 
-```md hl_lines="9"
-[faraday_server]
-port = 5985
-bind_address = 0.0.0.0
-websocket_port = 9000
-debug = false
-secret_key = I1WHxxcCFa19SxLz6MqPoQINj
-agent_token = E3CITLqEfISPsCqLogm8vtd0c
-agent_registration_secret = 7W45PKETYD2YUWOW
-custom_plugins_folder = /home/user/custom_plugins
+```commandline
+faraday-manage settings -a update reports
 ```
 
 ---
