@@ -3,18 +3,10 @@ In this guide we are going to learn how to develop a new plugin for Faraday.
 ## Configure Custom Plugins
 
 
-To add custom plugins in faraday, you first need to add the path where you have your custom plugins in the ```.faraday/config/server.ini``` file, inside the [faraday_server] section:
+To add custom plugins in faraday, you first need to run this command:
 
-```md hl_lines="9"
-[faraday_server]
-port = 5985
-bind_address = 0.0.0.0
-websocket_port = 9000
-debug = false
-secret_key = I1WHxxcCFa19SxLz6MqPoQINj
-agent_token = E3CITLqEfISPsCqLogm8vtd0c
-agent_registration_secret = 7W45PKETYD2YUWOW
-custom_plugins_folder = /home/user/custom_plugins
+```commandline
+faraday-manage settings -a update reports
 ```
 
 ---
@@ -128,12 +120,58 @@ Example XML
 ```
 
 ```python
-class ExampleXMLTool(PluginXMLFormat):
-    def __init__(self):
-        super().__init__()
-        self.identifier_tag = 'ScanGroup'
-        self.identifier_tag_attributes = {'ExportedOn'}  # This is optional
-        self.open_options = {"mode": "rb"}  # Here you cant specify the mode to open the file, also the encoding ("encoding": "utf-8")
+from urllib.parse import urlparse
+from faraday_plugins.plugins.plugin import PluginXMLFormat
+import xml.etree.ElementTree as ET
+
+class ExampleToolXmlParser:
+
+    def __init__(self, xml_output):
+        self.vulns = self.parse_xml(xml_output)
+
+    def parse_xml(self, xml_output):
+        vulns = []
+        tree = ET.fromstring(xml_output)
+        items = tree.iterfind('details/item')
+        for item in items:
+            ip = item.get('ip')
+            os = item.get('os')
+            uri = item.find('uri').text
+            url = urlparse(uri)
+            hostname = [url.netloc]
+            path = url.path
+            if url.scheme == 'https':
+                port = 443
+            else:
+                port = 80
+            issue = item.find('issue')
+            severity = issue.get('severity')
+            issue_text = issue.text
+            vuln = {'ip': ip, 'uri': uri, 'os': os,
+                    'hostname': hostname, 'port': port, 'path': path,
+                    'issue_text': issue_text, 'severity': severity}
+            vulns.append(vuln)
+        return vulns
+
+
+class ExampleToolPlugin(PluginXMLFormat):
+    def __init__(self, ignore_info):
+        super().__init__(ignore_info)
+        self.identifier_tag = "example_tool"
+        self.id = "example_tool"
+        self.name = "Name of the tool"
+        self.plugin_version = "0.0.1"
+
+    def parseOutputString(self, output, debug=False):
+        parser = ExampleToolXmlParser(output)
+        for vuln in parser.vulns:
+            h_id = self.createAndAddHost(vuln['ip'], vuln['os'], hostnames=vuln['hostname'])
+            s_id = self.createAndAddServiceToHost(h_id, 'webserver', protocol='tcp', ports=vuln['port'])
+            v_id = self.createAndAddVulnWebToService(h_id, s_id, vuln['issue_text'], severity=vuln['severity'],
+                                                    path=vuln['path'])
+
+def createPlugin(ignore_info=False):
+    return ExampleToolPlugin(ignore_info=ignore_info)
 ```   
 
 
@@ -155,8 +193,8 @@ Example JSON
 
 ```python
 class ExampleJsonTool(PluginJsonFormat):
-    def __init__(self):
-        super().__init__()
+    def __init__(self, ignore_info):
+        super().__init__(ignore_info)
         self.json_keys = {'name', 'hosts'}
 ```
 
@@ -171,8 +209,8 @@ Example JSON
 
 ```python
 class ExampleMultipleJsonTool(PluginMultiLineJsonFormat):
-    def __init__(self):
-        super().__init__()
+    def __init__(self, ignore_info):
+        super().__init__(ignore_info)
         self.json_keys = {'name', 'hosts'}
 ```
 
@@ -192,8 +230,8 @@ host2,10.10.10.11,linux
 
 ```python
 class ExampleCSVTool(PluginCSVFormat):
-    def __init__(self):
-        super().__init__()
+    def __init__(self, ignore_info):
+        super().__init__(ignore_info)
         self.json_keys = {'name', 'ip'}
 ```
 
@@ -206,8 +244,8 @@ To identify the file set in the ```files_list``` attribute a set with some file 
 
 ```python
 class ExampleJsonTool(PluginZipFormat):
-    def __init__(self):
-        super().__init__()
+    def __init__(self, ignore_info):
+        super().__init__(ignore_info)
         self.files_list = {'file1.txt', 'file2.txt'}
 ```
 

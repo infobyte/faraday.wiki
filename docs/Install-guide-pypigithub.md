@@ -8,6 +8,29 @@ In order to install Faraday Community version, you can use pip to install Farada
     source faraday_venv/bin/activate
     ```
 
+## PostgreSQL
+Install PostgreSQL >= **9.6** (local or [remote])  
+Follow the installation guide from PostgreSQL site for:
+
+*   [Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
+
+*   [Debian](https://www.postgresql.org/download/linux/debian/)
+
+*   [Redhat](https://www.postgresql.org/download/linux/redhat/)
+
+## Redis
+
+Install Redis using apt-get
+
+```
+apt-get redis-server
+```
+Then add into the server.ini(/faraday/.faraday/config):
+
+```
+redis_session_storage = localhost
+```
+
 ## Installation from PyPI
 
 You can install Faraday from PyPI by running the following command:
@@ -15,9 +38,6 @@ You can install Faraday from PyPI by running the following command:
 ```
 pip3 install faradaysec
 ```
-
-!!! info ""
-    Postgresql is needed to install and use faraday
 
 ## Installation from GitHub 
 

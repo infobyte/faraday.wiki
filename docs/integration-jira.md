@@ -105,6 +105,7 @@ Generate RSA keys: faraday-manage generate-rsa-keys --integration jira
 Show current RSA keys: faraday-manage show-rsa-keys --integration jira
 Remove current RSA keys: faraday-manage remove-rsa-keys --integration jira
 ​
+
 **RSA Keys Commands**
 
 ```
