@@ -1,8 +1,22 @@
 New features in the latest update
 =====================================
-New features in the latest update
-=====================================
+3.19.0 [Dec 27th, 2021]:
+---
+   * Add v3 bulks endpoints DELETE and EDIT (PATCH)
+   * Add logs of loggin, logout and log error to main log
+   * Fix bug in bulk update for m2m fields
+   * Add clear settings command
+   * Add open medium, high and critical vulns histogram
+   * Fix integrity constraint error on cve update
+   * Fix static content for react
+   * Add cvss within vulnerability model
+   * Add check to see if workspace name is longer than 250 characters. In that case raises an error
+   * Change concat in urlstrings for join or urljoin
+   * Add cve to csv export
 
+3.18.1 [Nov 5th, 2021]:
+---
+ * Fix CVE issue
 
 3.18.0 [Oct 21st, 2021]:
 ---
