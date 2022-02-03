@@ -110,18 +110,10 @@ _**Note:**_ those in **bold** are mandatory fields.
 
 5) Anything not numeric entered on **service_port** will be ignored
 
-### Command for Community version
-~~~~
-faraday-fplugin import_csv -u http://username:password@127.0.0.1:5985/ --csv /path/to/file/file.csv -w WORSKPACE_NAME
-~~~~
-_Options:_
- * --csv: the name and path of your CSV.
- * -w: Faraday's workspace where all the information will go to.
-
 
 ### Command for Commercial versions
 ~~~~
-faraday-fplugin import_csv -u http://127.0.0.1:5985/ --csv /path/to/file/file.csv -w WORSKPACE_NAME --username USERNAME --password PASSWORD
+faraday-cli report tool import_csv -u http://127.0.0.1:5985/ --csv /path/to/file/file.csv -w WORSKPACE_NAME --username USERNAME --password PASSWORD
 ~~~~
 
 _Options:_
