@@ -1,0 +1,12 @@
+2022-02-02 16:45:29,424 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:153 - register()]  token_registration_url: https://reactjs-corporate.dev.faradaysec.com:443/_api/v3/agent_registration
+2022-02-02 16:45:30,044 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:192 - register()]  Registered successfully
+2022-02-02 16:45:30,824 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:235 - connect()]  Connection to Faraday server succeeded
+2022-02-02 16:45:52,658 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:256 - run_once()]  Parsing data: {"execution_id": 2, "agent_id": 4, "workspace": "test234", "action": "RUN", "executor": "nmap", "args": {"TARGET": "127.0.0.1"}}
+2022-02-02 16:45:52,742 - faraday_agent_dispatcher - INFO {MainThread} [metadata_utils.py:59 - check_commands()]  Dependency check ended. Ready to go
+2022-02-02 16:45:52,743 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:415 - run_once()]  Running nmap executor
+{"hosts": [{"ip": "127.0.0.1", "os": "unknown", "hostnames": ["localhost"], "description": "", "mac": "00:00:00:00:00:00", "credentials": [], "services": [], "vulnerabilities": [], "tags": []}], "command": {"tool": "Nmap", "command": "Nmap", "params": "", "user": "", "hostname": "", "start_date": "2022-02-02T19:45:52.917408", "duration": 40068, "import_source": "report"}}
+stderr sent empty data, 
+2022-02-02 16:45:53,640 - faraday_agent_dispatcher - INFO {MainThread} [executor_helper.py:118 - processing()]  Data sent to bulk create
+2022-02-02 16:45:54,025 - faraday_agent_dispatcher - INFO {MainThread} [executor_helper.py:148 - end_f()]  Data sent to bulk create
+stdout sent empty data, 
+2022-02-02 16:45:54,026 - faraday_agent_dispatcher - INFO {MainThread} [dispatcher.py:456 - run_once()]  Executor nmap finished successfully
