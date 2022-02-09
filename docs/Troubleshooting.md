@@ -56,7 +56,7 @@ Keep in mind that Plugins don't run on the Server, so if you're trying to copy t
 
 ### A plugin added too much information to my database
 
-You can go to your [Status Report](https://github.com/infobyte/faraday/wiki/Status-Report) in the Web GUI, filter the vulnerabilities by whichever parameter you'd like, select them all and then click on Delete to remove them form the database.
+You can go to your [Activity Feed](./Dashboard.md) in the Web GUI, filter the vulnerabilities by whichever parameter you'd like, select them all and then click on Delete to remove them form the database.
 
 ![](./images/status_report/delete_vulns.png)
 
