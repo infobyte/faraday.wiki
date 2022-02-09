@@ -17,7 +17,7 @@ Faraday Server is the interface between PostgreSQL and Faraday Client and WebUI.
 
 #### Downloading
 
-Download the [latest tarball](https://github.com/infobyte/faraday/tarball/master) or clone the [Faraday Git Project](https://github.com/infobyte/faraday) repository and checkout the dev branch:
+Clone the [Faraday Git Project](https://github.com/infobyte/faraday) repository and checkout the dev branch:
 
 ```
 $ git clone https://github.com/infobyte/faraday.git faraday-dev
@@ -99,8 +99,6 @@ faraday-manage initdb
 ```
 
 **IMPORTANT**: The command `initdb` will create a random password for the admin user, remeber to COPY THE PASSWORD. You can use the command `faraday-manage change-password` if you want to change it.
-
-***Note:*** If you can't login into to Faraday after running the command above due to invalid credentials, you can change your password through the PostgreSQL shell that Faraday has in it. Follow the next [instructions](https://github.com/infobyte/faraday/wiki/Troubleshooting#cant-login-after-importing-from-couch) in order to change your password and be able to login.
 
  ***Note:*** You sould have the PostgreSQL service started. To do it run
 `systemctl start postgresql` or the equivalant command for your GNU/Linux

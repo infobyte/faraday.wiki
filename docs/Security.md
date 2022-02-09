@@ -5,7 +5,7 @@ With this in mind, we have developed this guide to perform Faraday Hardening.
 
 Use SSL for cipher information between client and server, using a Nginx server.
 
-More information [HERE](https://github.com/infobyte/faraday/wiki/SSL)
+More information [HERE](./Install-guide-Advanced.md)
 
 ## Report a security vulnerability in Faraday.
 

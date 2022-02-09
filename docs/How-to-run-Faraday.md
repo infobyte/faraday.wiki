@@ -29,37 +29,19 @@ Faraday's commands and Faraday's binary files work almost the same way. The diff
 
 `$ ./faraday-client`
 
-Faraday's commands are installed at the moment you install Faraday using the **.deb** or the **.rpm** installer, while the Faraday's binary files must be downloaded. For more information, check our [installation guide](https://github.com/infobyte/faraday/wiki/Installation-Guide).
+Faraday's commands are installed at the moment you install Faraday using the **.deb** or the **.rpm** installer, while the Faraday's binary files must be downloaded. For more information, check our [installation guide](./Install-guide-Linux.md).
 
 To keep this guide short and clear, we will show you Faraday's current commands but remember that the binary files work the same way:
  
-#### Faraday Client
+#### Faraday Cli
 
-Faraday Client is the software which will allow you to work with your favorite security tools and capture their output in an organized manner. For more information about Faraday Client, take a look at this [wiki](https://github.com/infobyte/faraday/wiki/GTK).
+Faraday Client is the software which will allow you to work with your favorite security tools and capture their output in an organized manner. For more information about Faraday Client, take a look at this [wiki](https://docs.faraday-cli.faradaysec.com/).
 
-To run Faraday Client command, execute the following command:
+To run Faraday Cli command, execute the following command:
 
 ```
-$ faraday-client
+$ faraday-cli
 ```
-
-#### Faraday ZSH Terminal
-
-You can run Faraday in detached mode connecting with a ZSH terminal to it. For more information, take a look at this [wiki](https://github.com/infobyte/faraday/wiki/ZSH).
-
-To run Faraday ZSH Terminal command, follow this instruction:
-
-* First, you need to run first Faraday Client without GUI:
-
-    ```
-    $ faraday-client --gui=no-gui
-    ```
-
-* Once you run the command above, you can run Faraday ZSH Terminal:
-
-    ```
-    $ faraday-terminal
-    ```
 
 #### Faraday Manage
 
@@ -69,16 +51,6 @@ To run Faraday Manage command, execute the following command:
 
 ```
 $ faraday-manage
-```
-
-#### Faraday Plugin
-
-Faraday Plugin (fplugin) allows you to interact directly with our Python API from the command line. For more information, take a look at this [wiki](https://github.com/infobyte/faraday/wiki/Faraday-Plugin).
-
-To run Faraday Plugin command, execute the following command:
-
-```
-$ faraday-fplugin
 ```
 
 <a name="run-faraday-remote"></a>
