@@ -8,7 +8,7 @@ To send vulnerabilities to Web Help Desk from Solar Winds, go into our Vulnerabi
 !!! info
     Keep in mind that only confirmed vulnerabilities can be sent.
 
-![](./images/ServiceNow/button.png)
+![](./images/servicenow/button.png)
 
 ### Sending To Web Help Desk from Solar Winds
 
@@ -27,7 +27,7 @@ Once the Web Help Desk from Solar Winds dialog opens, you have two options:
 
 Once the vulnerability has been sent to Web Help Desk from Solar Winds, add the column _issuetracker_, so you can see a link that will lead you to the incident in Web Help Desk.
 
-![](./images/WHD/issuetracker.png)
+![](./images/servicenow/issuetracker.png)
 ### Issuetracker's JSON
 
 We added the issuetracker_json field which, if you’re using our Web Help Desk from Solar Winds integration, will give you details about the issue you created from Faraday to your ticketing instance. You can also use this field on your Executive Reports, and can render either the URL of your issue or just the ID for it.
