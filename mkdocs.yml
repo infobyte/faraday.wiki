@@ -61,11 +61,9 @@ nav:
         - API:
             - API Server: API-Server.md
             - API Token: API-Token.md
-            - API Client2 --deprecated: Client's-API.md
-            - API Client --deprecated: API-Client.md
         - Custom Fields:
               - Custom Fields: Custom-Fields.md
-              - Custom Fields-API: Custom-FieldsAPI.md
+              - Custom Fields-API: Custom-Fields-API.md
         - Faraday Manage:
               - Faraday Manage: Faraday-Manage.md
               - Faraday Manage Settings: Faraday-Manage-Settings.md
