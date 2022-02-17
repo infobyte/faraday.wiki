@@ -40,6 +40,8 @@ stages:
 pages:
   extends: .pages_base
   stage: deploy
+  before_script:
+    - pip install mkdocs-material
   rules:
     - if: '$CI_COMMIT_REF_NAME =~ /^(dev|main)$/'
       when: on_success
@@ -59,6 +61,7 @@ publish_pages:
     stage: deploy
     before_script:
       - pip install -r requirements.txt
+      - pip install mkdocs-material
       - git remote add github https://${GH_USER}:${GH_TOKEN}@github.com/infobyte/faraday.git || git remote set-url github https://${GH_USER}:${GH_TOKEN}@github.com/infobyte/faraday.git
     script:
       - mkdocs gh-deploy --remote-branch gh-pages --remote-name github --force
