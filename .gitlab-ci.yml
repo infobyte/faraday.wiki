@@ -28,6 +28,7 @@ stages:
   image: python:3.8
   before_script:
     - pip install -r requirements.txt
+    - pip install mkdocs-material
   script:
     - mkdocs build --strict
     - mv site public
