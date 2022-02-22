@@ -7,7 +7,7 @@ The **Executive Report** feature lets you create (as the name implies) reports u
 ## Managing Executive Reports
 To manage your reports you need to access Faraday's Web UI and go to your left bar and click the **Report** icon.
 
-![Report Icon](./images/executive_reports/reportButton.png)
+![Report Icon](./images/executive_reports/reportButton-v4.png)
 
 
 All the reports will be listed, including their information, status and link to download.
@@ -35,11 +35,11 @@ The following are a sort of placeholder fields for information that's commonly a
 * Scope   
 * Objectives
 
-![Excecutive](./images/executive_reports/2.reportView.png)
+![Excecutive](./images/executive_reports/2.reportView-v4.png)
 
 Faraday processes all the information and spits out a shiny new report that is automatically available for download.
 
-![Report](./images/executive_reports/template_faraday_word.png)
+![Report](./images/executive_reports/template_faraday_word-v4.png)
 
 
 ## Filtering
@@ -49,10 +49,10 @@ If you need a custom report that includes only some findings in the workspace, y
 
 These filters can be mixed to create different outcomes.
 
-![Excecutive_report_for_test](./images/executive_reports/executive_report_2.png)
+![Excecutive_report_for_test](./images/executive_reports/executive_report_2-v4.png)
 
 ## Deleting a Report
-From the Executive Report window, select the document and click on the **Trash can**. ![delete](./images/executive_reports/delete_button.png)
+From the Executive Report window, select the document and click on the **Trash can**. ![delete](./images/executive_reports/delete_button-v4.png)
 
 ## Templates
 

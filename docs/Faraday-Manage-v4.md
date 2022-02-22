@@ -8,7 +8,7 @@ $ faraday-manage COMMAND
 
 If you run only `faraday-manage`, it will list you all the available commands.
 
-![](./images/manage/manage.png)
+![](./images/manage/manage-v4.png)
 
 ### Available Commands
 

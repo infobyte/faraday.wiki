@@ -8,12 +8,12 @@ To solve this problem, we decided to implement the Agents feature in the already
 
 ### Architecture
 
-![](/docs/images/agents/architecture.png)
+![](./images/agents/architecture-v4.png)
 
 ### Overview of the Agents Feature
 An Agent represents a process running continuously in a machine (not necessary the same running the Faraday Server). When a user decides to run an Agent (typically done through the Faraday Web UI), it will execute a code and send data back to a Workspace.
 
-![](/docs/images/agents/agent_overview.png)
+![](./images/agents/agent_overview-v4.png)
 
 In the image above, you can see a workspace with many custom agents. They're in charge of finding hosts in the network with nmap, finding subdomains with sublist3r, and provision data from our Heroku-hosted services.
 
@@ -22,9 +22,10 @@ In addition to running the agents manually with their "Run" button, you can also
 !!! success ""
     Now you can Run an **Agent** for a single use!
 
-![](/docs/images/agents/createNewSchedule.png)
+![](./images/agents/createNewSchedule-v4.png)
 
-![](/docs/images/agents/schedule.png)
+
+![](./images/agents/schedule-v4.png)
 
 or with simple cronjobs if you are using the **Community** or **Paid** version.
 
@@ -57,16 +58,16 @@ $ pip3 install faraday_agent_dispatcher
 ```
 After this, you can setup the agent through the Web UI by clicking the tab **Create Agent**, a windows like this will be displayed
 
-![](/docs/images/agents/new_agent.png)
+![](./images/agents/new_agent-v4.png)
 
 Once you choose your desired configuration, you'll be able to select the tools that need to be run
 
-![](/docs/images/agents/newAgent_step2.png)
-![](/docs/images/agents/newAgent_toolNmap.png)
+![](./images/agents/newAgent_step2-v4.png)
+![](./images/agents/newAgent_toolNmap-v4.png)
 
 After selecting the tools, you'll be able to download the **dispatcher.yaml**
 
-![](/docs/images/agents/new_agent_finalstep.png)
+![](./images/agents/new_agent_finalstep-v4.png)
 
 Please follow the instruccions depending on what you are working with, in this case we are using Python, so in order to make this work the dispatcher.yaml must be placed in the following folder 
 
@@ -76,11 +77,11 @@ $HOME/.faraday/config
 
 Now you would be able to run the agent in your server
 
-![](/docs/images/agents/dispatcher_yaml_location.png)
+![](./images/agents/dispatcher_yaml_location-v4.png)
 
 If you have done this correctly, the new agent will be displayed in the Agent view
 
-![](/docs/images/agents/newAgent_displayed.png)
+![](./images/agents/newAgent_displayed-v4.png)
 
 Or you can just do it in the manual way running the configuration wizard:
 
