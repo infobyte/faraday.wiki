@@ -1,3 +1,5 @@
+**(V3 Deprecated)**
+
 Now that you have installed Faraday, we will take the first steps together in this journey
 
 ### Accessing Faraday Web UI

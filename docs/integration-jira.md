@@ -1,8 +1,6 @@
-# Jira <a href="https://faradaysec.com/pricing/"><p class="professional">PROFESSIONAL</p></a> <a href="https://faradaysec.com/pricing/"><p class="corporate">CORPORATE</p></a>
+**(V3 Deprecated)**
 
-**This feature is only available for our [Professional and Corporate](https://www.faradaysec.com/#download) versions.**
-
-This is a feature that allows you to send vulnerabilities from Faraday to JIRA.
+This is a feature that allows you to send vulnerabilities from Faraday to JIRA. Through this process you will see how to 
 
 
 ## JIRA's Configuration

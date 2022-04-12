@@ -1,3 +1,5 @@
+**(V3 Deprecated)**
+
 Faraday's Dashboard contains a summary of all data within a Workspace. Each box is a visualization for an specific aspect of the collected information.
 
 When you create a new **Workspace** an empty dashboard will look as below 

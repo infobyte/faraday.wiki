@@ -1,5 +1,5 @@
 <a name="index"></a>
-## Index
+## Index **(V3 Deprecated)**
 
 * [Where does the name come from?](#name)
 * [What is Faraday?](#what-is-faraday)
