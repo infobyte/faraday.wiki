@@ -1,4 +1,5 @@
-## Easier integrations with Faraday Agents
+## Easier integrations with Faraday Agents (V3 Deprecated)
+
 
 Integrating systems is an elusive but mandatory job in any software product's life. Developers have to deal with languages they don't know, undocumented APIs or new paradigms. This leads to the fact that many product teams decide not to open the possibility to integrate to them.
 

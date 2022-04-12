@@ -1,4 +1,4 @@
-# Users
+# Users **(V3 Deprecated)**
 ---
 During the Faraday Server setup process an administrator user is created. Default username is _faraday_ and the password will be created randomly. Store this password to be able to change it later on if needed. 
 

@@ -1,4 +1,4 @@
-### Intro
+### Intro **( Deprecated)**
 In order to search specific objects inside your Faraday workspace and execute several actions over them, we have created **Searcher**. To explain how we can use it, we will propose some cases to resolve, but first let's give it a look to the structure of Searcher and how or where we must make changes to have a good result.
 
 ### Index

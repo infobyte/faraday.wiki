@@ -1,3 +1,5 @@
+**(V3 Deprecated)**
+
 Faraday supports CSV Exporting from its WEB UI.
 
 In order to download a CSV file containing all your findings, go to the Status Report page in our WEB UI by clicking on 'Manage' and then click on the download link:
