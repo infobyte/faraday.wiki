@@ -62,22 +62,22 @@ nav:
             - API Server: API-Server.md
             - API Token: API-Token.md
         - Custom Fields:
-              - Custom Fields: Custom-Fields.md
-              - Custom Fields-API: Custom-Fields-API.md
+            - Custom Fields: Custom-Fields.md
+            - Custom Fields-API: Custom-Fields-API.md
         - Faraday Manage:
-              - Faraday Manage: Faraday-Manage.md
-              - Faraday Manage Settings: Faraday-Manage-Settings.md
+            - Faraday Manage: Faraday-Manage.md
+            - Faraday Manage Settings: Faraday-Manage-Settings.md
         - Extras:
-            Burp: Burp-proxy-extender.md
-            Beef: beef.md
+            - Burp: Burp-proxy-extender.md
+            - Beef: beef.md
         - Integrations:
             - GitLab: integration-gitlab.md
             - Jira: integration-jira.md
             - SolarWinds: integration-solarwinds.md
             - ServiceNow: integration-servicenow.md
             - LDAP:
-                LDAP Configuration: LDAP.md
-                LDAP with OKTA: LDAP-OKTA.md
+                - LDAP Configuration: LDAP.md
+                - LDAP with OKTA: LDAP-OKTA.md
             - 2nd Factor: 2-Factor-Authentication.md
         - Scripts: Scripts.md
         - Workflow:
