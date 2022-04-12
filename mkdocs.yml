@@ -37,35 +37,25 @@ nav:
         - Update: Update.md
         - Backup: Backup.md
     - First Steps:
-          - First Steps: First-Steps.md
-          - Workspace: Workspaces.md
-          - Dashboard: Dashboard.md
-          - Manage:
-          - Vulns: Vulns.md
-          - Hosts and Services: Hosts-and-Services.md
-          - Credentials: Credentials.md
-          - Tasks: Tasks.md
-          - Insight:
-              - Report:
-                  - Executive Report: Report.md
-                  - Building a Template: How-to-build-your-template.md
-                  - Jinja2 Context: Jinja2-context.md
-              - Analysis: Analysis.md
-              - Comparison: Workspace-Comparison.md
-          - Operations:
-              - Scheduling: Scheduling.md
-              - KB: Vulnerability-Templates-(KB).md
-          - Settings: Settings.md
-          - Custom Fields: Custom-Fields.md
-          - Integrations:
-                - GitLab: integration-gitlab.md
-                - Jira: integration-jira.md
-                - SolarWinds: integration-solarwinds.md
-                - ServiceNow: integration-servicenow.md
-                - LDAP:
-                     - LDAP Configuration: LDAP.md
-                     - LDAP with OKTA: LDAP-OKTA.md
-                - 2nd Factor: 2-Factor-Authentication.md
+        - First Steps: First-Steps.md
+        - Workspace: Workspaces.md
+        - Dashboard: Dashboard.md
+        - Manage:
+            - Vulns: Vulns.md
+            - Hosts and Services: Hosts-and-Services.md
+            - Credentials: Credentials.md
+            - Tasks: Tasks.md
+        - Insight:
+            - Report:
+                - Executive Report: Report.md
+                - Building a Template: How-to-build-your-template.md
+                - Jinja2 Context: Jinja2-context.md
+            - Analysis: Analysis.md
+            - Comparison: Workspace-Comparison.md
+        - Operations:
+            - Scheduling: Scheduling.md
+            - KB: Vulnerability-Templates-(KB).md
+        - Settings: Settings.md
     - Using Faraday:
         - Arch: Architecture.md
         - API:
@@ -78,8 +68,17 @@ nav:
               - Faraday Manage: Faraday-Manage.md
               - Faraday Manage Settings: Faraday-Manage-Settings.md
         - Extras:
-            - Burp: Burp-proxy-extender.md
-            - Beef: beef.md
+            Burp: Burp-proxy-extender.md
+            Beef: beef.md
+        - Integrations:
+            - GitLab: integration-gitlab.md
+            - Jira: integration-jira.md
+            - SolarWinds: integration-solarwinds.md
+            - ServiceNow: integration-servicenow.md
+            - LDAP:
+                LDAP Configuration: LDAP.md
+                LDAP with OKTA: LDAP-OKTA.md
+            - 2nd Factor: 2-Factor-Authentication.md
         - Scripts: Scripts.md
         - Workflow:
             - Agents: agents.md
