@@ -1,4 +1,4 @@
-# Faraday supports 2nd Factor Authentication. We support any apps, e.g:
+# Faraday supports 2nd Factor Authentication. We support any apps, e.g: (V3 Deprecated)
 
 [comment]: <>
 

@@ -1,4 +1,5 @@
-# ServiceNow
+# ServiceNow **(V3 Deprecated)**
+
 ---
 This feature allows you to send vulnerabilities from Faraday to ServiceNow as an incident (using ServiceNow's Incident table).
 ## Send vulnerabilities to ServiceNow

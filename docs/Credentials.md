@@ -1,3 +1,5 @@
+## Credentials (V3 Deprecated)
+
 One of the big goals in every pentest is gathering credentials to login into a host or application, escalate privileges and pivot
 To colaborate between pentesters, save them in Faraday Credentials view
 

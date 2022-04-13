@@ -1,3 +1,5 @@
+**(V3 Deprecated)**
+
 To view a full list of yours findings you can access the **Vulns** view under `Manage`
 
 ![](images/status_report/status_report.png)

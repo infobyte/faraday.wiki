@@ -1,4 +1,4 @@
-# WHD - SolarWinds
+# WHD - SolarWinds **(V3 Deprecated)**
 ---
 This feature allows you to send vulnerabilities from Faraday to Web Help Desk from Solar Winds as an incident (using Web Help Desk from Solar Winds's Incident table).
 ## Send vulnerabilities to Web Help Desk from Solar Winds

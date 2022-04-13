@@ -1,5 +1,5 @@
 <a name="index"></a>
-### Index
+### Index **(V3 Deprecated)**
 * [How to create Custom Fields](#cf_creation)
 
 ### Intro
