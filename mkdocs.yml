@@ -21,6 +21,13 @@ nav:
         - Home: index.md
         - Changelogs:
             - Faraday Server: RELEASE.md
+    - V4:
+        - Workspaces: Workspaces-v4.md
+        - Activity Dashboard: Activity-Dashboard.md
+        - Vulnerability Management: Vulns-v4.md
+        - Assets and Services: Assets-and-Services-v4.md
+        - Reports: Report-v4.md
+        - Automation: agents-v4.md
     - Install:
         - Faraday Server:
             - Linux: Install-guide-Linux.md
@@ -39,10 +46,10 @@ nav:
     - First Steps:
         - First Steps: First-Steps.md
         - Workspace: Workspaces.md
-        - Dashboard: Dashboard.md
+        - Dashboard: Dashboard-v4.md
         - Manage:
-            - Vulns: Vulns.md
-            - Hosts and Services: Hosts-and-Services.md
+            - Vulns: Vulns-v4.md
+            - Assets and Services: Assets-and-Services-v4.md
             - Credentials: Credentials.md
             - Tasks: Tasks.md
         - Insight:

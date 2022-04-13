@@ -1,6 +1,6 @@
 To view a full list of yours findings you can access the **Vulns** view under `Manage`
 
-![](images/status_report/status_report.png)
+![](images/status_report/status_report-v4.png)
 
 The Vulns View provides several options including vulnerability search, filtering and management
 
@@ -8,7 +8,7 @@ Personalize this view by adding columms on the left side or removing columns wit
 
 Also you can drag & drop some labels of columns and change their order on the table.
 
-![](images/status_report/columns.png)
+![](images/status_report/columns-v4.png)
 
 These changes will be persisted in your browser from session to session, so you only have to apply them once
 
@@ -18,7 +18,7 @@ There many different ways to add vulnerabilities into Faraday, create them manua
 You can upload a scan report of your favorite tool to Faraday and have a nice look at your findings through the Vulns View. You can see a list of the tools that Faraday supports by clicking on this [link](../Plugin-List#list)
 
 
-![](images/status_report/upload_options.png)
+![](images/status_report/upload_options-v4.png)
 
 
 In order to upload a report to Faraday, follow these instructions:
@@ -32,7 +32,7 @@ In order to upload a report to Faraday, follow these instructions:
 ### Create a Vulnerability
 To create vulnerabilities manually, you can go to the Vulns View page and click the **+ Add Vulnerability** button and then click on **Manual Creation**. You should see a dialog similar to this:
 
-![](images/status_report/new_vuln.png)
+![](images/status_report/new_vuln-v4.png)
 
 The image above shows the tab **General** that allows you to select the target of your vulnerability, specify the name and description of your vulnerability.
 
@@ -54,7 +54,7 @@ You can edit the vulnerabilities that you have created or imported. You have mul
 #### From Vuln Preview
 You can see a preview of the vulnerability by click on the vuln's name. From here you can edit your vulnerability and it will be saved automatically.
 
-![](images/status_report/vuln_preview.png)
+![](images/status_report/vuln_preview-v4.png)
 
 As you can see in the image above, there is a new tab named **Comments** where you can leave comments and mention other users to notify them about important events in real time. For more information about Comments, you can check its [here](../Comments)
 
@@ -62,7 +62,7 @@ As you can see in the image above, there is a new tab named **Comments** where y
 
 If you click on the **Edit** icon, the vulnerability edit mode will open
 
-![](images/status_report/edit_vuln.png)
+![](images/status_report/edit_vuln-v4.png)
 
 Once you finish updating click on **SAVE** at the end of the section you are changing.
 
@@ -72,12 +72,12 @@ You can edit multiple vulnerabilities with just one click. Next to the edit butt
 ## Delete Vulnerabilities
 Select one or more vulnerabilities and click **Delete** icon
 
-![](images/status_report/delete_vuln.png)
+![](images/status_report/delete_vuln-v4.png)
 
 ## Confirmed Vulnerabilities
 You can filter your vulnerabilities by confirmed, unconfirmed by clicking on the **Flag** icon button:
 
-![](images/status_report/confirmed_vulns.png)
+![](images/status_report/confirmed_vulns-v4.png)
 
 ## Tags
 
@@ -87,19 +87,19 @@ You can also use Tags for **Reports**, allowing you to filter which vulnerabliti
 ### How to Tag Vulnerabilities
 Select the vulnerabilities that you want to tag.
 
-![](images/status_report/vulns_selected.png)
+![](images/status_report/vulns_selected-v4.png)
 
 Click on the "Tags" icon and select if you have a presetted tag or **Create tag** button if you need a new one.
 
-![](images/status_report/select_tag.png)
+![](images/status_report/select_tag-v4.png)
 
 If you are going to create one just put a relevant name and a dialogue will be displayed.
 
-![](images/status_report/create_tag.png)
+![](images/status_report/create_tag-v4.png)
 
 Now the vulnerabiliy has tags that you can use for filtering, searching or reporting
 
-![](images/status_report/vulns_tagged.png)
+![](images/status_report/vulns_tagged-v4.png)
 
 
 
@@ -120,7 +120,7 @@ In order to perform a search by one field, follow these steps:
 
 Examples:
 
-![](images/status_report/search.png)
+![](images/status_report/search-v4.png)
 
 You can also click on blue fields of the vulnerablity like Service, Hostnames, Target, Owner, etc to trigger a search on the specific field
 
@@ -135,7 +135,7 @@ To perform a search, follow the next steps:
 
 Examples:
 
-![](images/status_report/search_many.png)
+![](images/status_report/search_many-v4.png)
 
 ### Filter Fields
 Now, let's take a look at which fields are available for filtering with an example. All of them are searched through the search field
@@ -166,4 +166,4 @@ Now, let's take a look at which fields are available for filtering with an examp
 From the Vulns view you will be able to find the information using the `tags` parameter  
 For example: **tags:"MY TAG"** as shown in the image below
 
-![](images/status_report/search_tags.png)
+![](images/status_report/search_tags-v4.png)
